@@ -1,0 +1,275 @@
+{
+  "id": "s8-09",
+  "subject": "science",
+  "grade": 8,
+  "order": 9,
+  "title": "靜電與重力",
+  "codes": [
+    {
+      "code": "Kc-Ⅳ-1",
+      "text": "摩擦可以產生靜電，電荷有正負之別。"
+    },
+    {
+      "code": "Kc-Ⅳ-2",
+      "text": "靜止帶電物體之間有靜電力，同號電荷會相斥，異號電荷則會相吸。"
+    },
+    {
+      "code": "Kb-Ⅳ-1",
+      "text": "物體在地球或月球等星體上因為星體的引力作用而具有重量；物體之質量與其重量是不同的物理量。"
+    },
+    {
+      "code": "Kb-Ⅳ-2",
+      "text": "帶質量的兩物體之間有重力，例如：萬有引力，此力大小與兩物體各自的質量成正比、與物體間距離的平方成反比。"
+    }
+  ],
+  "intro": "這個單元學摩擦起電、靜電力與驗電器，以及質量與重量的差別和萬有引力。會考常考電性判斷、帶電體吸引不帶電物體的原因、質量與重量的區分，以及引力與距離平方成反比的比例計算。",
+  "sections": [
+    {
+      "title": "摩擦起電",
+      "points": [
+        "兩種物體互相摩擦後，電子會從一個物體轉移到另一個物體：得到電子的帶負電，失去電子的帶正電。",
+        "移動的是電子，質子在原子核內不會移動；所以物體帶負電是因為多了電子，不是多了質子。",
+        "摩擦起電時，兩個物體會帶等量異號的電荷，總電荷量不變（電荷守恆）。",
+        "金屬等導體中電荷容易移動；塑膠、橡膠等絕緣體中電荷不易移動，所以絕緣體容易靠摩擦累積電荷。"
+      ]
+    },
+    {
+      "title": "靜電力",
+      "points": [
+        "同號電荷互相排斥，異號電荷互相吸引；兩帶電體靠得愈近、電量愈大，靜電力愈大。",
+        "帶電體靠近不帶電的輕小物體時，物體內的電荷重新分布，靠近的一側出現異號電荷，吸引力大於排斥力，所以能吸起紙屑。",
+        "驗電器：帶電體接近或接觸金屬球，金屬箔因帶同號電荷互相排斥而張開，電量愈多張開愈大。",
+        "接觸起電：帶電體接觸導體後，兩者帶同號電荷；感應起電不需要接觸。"
+      ],
+      "svg": "<svg viewBox=\"0 0 360 190\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"35\" r=\"16\" class=\"soft\"/><circle cx=\"240\" cy=\"35\" r=\"16\" class=\"soft2\"/><text x=\"120\" y=\"40\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"16\">+</text><text x=\"240\" y=\"40\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"16\">−</text><line x1=\"138\" y1=\"35\" x2=\"160.0\" y2=\"35.0\" class=\"hl\" stroke-width=\"2.5\"/><polygon points=\"168,35 160.0,38.6 160.0,31.4\" class=\"hl\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"222\" y1=\"35\" x2=\"200.0\" y2=\"35.0\" class=\"hl\" stroke-width=\"2.5\"/><polygon points=\"192,35 200.0,31.4 200.0,38.6\" class=\"hl\" fill=\"currentColor\" stroke=\"none\"/><text x=\"8\" y=\"40\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">相吸</text><circle cx=\"120\" cy=\"95\" r=\"16\" class=\"soft\"/><circle cx=\"240\" cy=\"95\" r=\"16\" class=\"soft2\"/><text x=\"120\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"16\">+</text><text x=\"240\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"16\">+</text><line x1=\"102\" y1=\"95\" x2=\"80.0\" y2=\"95.0\" class=\"hl2\" stroke-width=\"2.5\"/><polygon points=\"72,95 80.0,91.4 80.0,98.6\" class=\"hl2\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"258\" y1=\"95\" x2=\"280.0\" y2=\"95.0\" class=\"hl2\" stroke-width=\"2.5\"/><polygon points=\"288,95 280.0,98.6 280.0,91.4\" class=\"hl2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"8\" y=\"100\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">相斥</text><circle cx=\"120\" cy=\"155\" r=\"16\" class=\"soft\"/><circle cx=\"240\" cy=\"155\" r=\"16\" class=\"soft2\"/><text x=\"120\" y=\"160\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"16\">−</text><text x=\"240\" y=\"160\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"16\">−</text><line x1=\"102\" y1=\"155\" x2=\"80.0\" y2=\"155.0\" class=\"hl2\" stroke-width=\"2.5\"/><polygon points=\"72,155 80.0,151.4 80.0,158.6\" class=\"hl2\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"258\" y1=\"155\" x2=\"280.0\" y2=\"155.0\" class=\"hl2\" stroke-width=\"2.5\"/><polygon points=\"288,155 280.0,158.6 280.0,151.4\" class=\"hl2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"8\" y=\"160\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">相斥</text></svg>",
+      "caption": "同號電荷互相排斥，異號電荷互相吸引。"
+    },
+    {
+      "title": "質量與重量",
+      "points": [
+        "質量：物體所含物質的多寡，單位 $\\mathrm{kg}$、$\\mathrm{g}$，不因地點改變，用天平測量。",
+        "重量：物體受到星體吸引的重力大小，是力，單位 $\\mathrm{N}$，隨地點改變，用彈簧秤測量。",
+        "$W=mg$：地球表面 $g$ 約為 $9.8\\ \\mathrm{N/kg}$（計算常取 $10\\ \\mathrm{N/kg}$）；月球表面的重力約為地球的 $\\frac{1}{6}$。",
+        "迷思：到了月球，物體的質量不變，變的是重量。"
+      ],
+      "svg": "<svg viewBox=\"0 0 360 192\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"180\" y1=\"10\" x2=\"180\" y2=\"190\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><rect x=\"68\" y=\"35\" width=\"44\" height=\"30\" class=\"soft2\" stroke-width=\"2\"/><text x=\"90\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">6 kg</text><line x1=\"90\" y1=\"65\" x2=\"90.0\" y2=\"118.0\" class=\"hl\" stroke-width=\"3\"/><polygon points=\"90,125 86.8,118.0 93.2,118.0\" class=\"hl\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"248\" y=\"35\" width=\"44\" height=\"30\" class=\"soft2\" stroke-width=\"2\"/><text x=\"270\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">6 kg</text><line x1=\"270\" y1=\"65\" x2=\"270.0\" y2=\"69.0\" class=\"hl\" stroke-width=\"3\"/><polygon points=\"270,75 267.3,69.0 272.7,69.0\" class=\"hl\" fill=\"currentColor\" stroke=\"none\"/><text x=\"90\" y=\"160\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">地球</text><text x=\"90\" y=\"180\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">重量 60 N</text><text x=\"270\" y=\"160\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">月球</text><text x=\"270\" y=\"180\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">重量 10 N</text></svg>",
+      "caption": "同一物體質量不變，重量因地點不同而改變。"
+    },
+    {
+      "title": "萬有引力",
+      "points": [
+        "任何兩個有質量的物體之間都有互相吸引的萬有引力。",
+        "引力大小與兩物體質量的乘積成正比，與距離的平方成反比：$F\\propto\\frac{m_1m_2}{r^2}$。",
+        "質量變 2 倍，引力變 2 倍；距離變 2 倍，引力變成 $\\frac{1}{4}$；距離變 3 倍，引力變成 $\\frac{1}{9}$。",
+        "兩物體互相吸引的力大小相等、方向相反（地球吸引月球和月球吸引地球一樣大）。",
+        "物體的重量就是地球對它的引力；離地心愈遠，引力愈小。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "摩擦起電",
+      "body": "得到電子帶負電，失去電子帶正電；移動的是電子"
+    },
+    {
+      "name": "靜電力",
+      "body": "同號相斥，異號相吸；靠得愈近、電量愈大力愈大"
+    },
+    {
+      "name": "驗電器",
+      "body": "金屬箔張開代表帶電，箔片帶同號電荷互斥"
+    },
+    {
+      "name": "質量與重量",
+      "body": "質量不隨地點變（天平）；重量隨地點變（彈簧秤），單位 N"
+    },
+    {
+      "name": "重量公式",
+      "body": "$W=mg$，地球 $g\\approx10\\ \\mathrm{N/kg}$，月球約為其 $\\frac{1}{6}$"
+    },
+    {
+      "name": "萬有引力",
+      "body": "$F\\propto\\frac{m_1m_2}{r^2}$"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "s8-09-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "摩擦起電",
+      "q": "用毛皮摩擦塑膠棒後，塑膠棒帶負電。這是因為什麼？",
+      "choices": [
+        "塑膠棒失去電子",
+        "塑膠棒得到質子",
+        "塑膠棒得到電子",
+        "塑膠棒失去質子"
+      ],
+      "answer": 2,
+      "explain": "摩擦起電時移動的是電子，得到電子的物體帶負電，所以塑膠棒是得到電子。失去電子會帶正電；質子在原子核內，摩擦時不會轉移，所以「得到質子」和「失去質子」都不對。答案是 塑膠棒得到電子。",
+      "codes": [
+        "Kc-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "s8-09-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "靜電力",
+      "q": "帶負電的塑膠棒靠近一顆已知有帶電的輕質小球，兩者互相吸引。這顆小球帶什麼電？",
+      "choices": [
+        "負電",
+        "正電",
+        "不帶電",
+        "正電、負電都有可能"
+      ],
+      "answer": 1,
+      "explain": "異號電荷互相吸引，塑膠棒帶負電，且小球已知帶電，所以小球帶正電。若小球帶負電會與塑膠棒互相排斥；題目已說明小球有帶電，所以不可能不帶電；因為互相吸引，電性是確定的，不是兩種都有可能。答案是 正電。",
+      "codes": [
+        "Kc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s8-09-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "質量與重量",
+      "q": "一個在地球上質量 12 kg 的物體，被帶到月球（月球表面的重力約為地球的 $\\frac{1}{6}$），它的質量與重量如何變化？",
+      "choices": [
+        "質量與重量都不變",
+        "質量變為原來的 $\\frac{1}{6}$，重量不變",
+        "質量與重量都變為原來的 $\\frac{1}{6}$",
+        "質量不變，重量變為原來的 $\\frac{1}{6}$"
+      ],
+      "answer": 3,
+      "explain": "質量是物體含有物質的多寡，不因地點改變，所以仍是 12 kg；重量是重力大小，月球的重力約為地球的 $\\frac{1}{6}$，重量變為原來的 $\\frac{1}{6}$。「都不變」忽略了重力不同；「質量變小」錯在物質並未減少；「質量與重量都變小」同樣錯在質量。答案是 質量不變，重量變為原來的 $\\frac{1}{6}$。",
+      "codes": [
+        "Kb-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "s8-09-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "月球重量計算",
+      "q": "質量 6 kg 的物體在地球上的重量是 $60\\ \\mathrm{N}$（$g=10\\ \\mathrm{N/kg}$）。月球表面的重力約為地球的 $\\frac{1}{6}$，把這個物體帶到月球上，它的重量約為多少？",
+      "choices": [
+        "$10\\ \\mathrm{N}$",
+        "$6\\ \\mathrm{N}$",
+        "$60\\ \\mathrm{N}$",
+        "$360\\ \\mathrm{N}$"
+      ],
+      "answer": 0,
+      "explain": "月球重量 $=60\\times\\frac{1}{6}=10\\ \\mathrm{N}$（也可用 $g_{月}=\\frac{10}{6}\\ \\mathrm{N/kg}$，$W=6\\times\\frac{10}{6}=10\\ \\mathrm{N}$）。$6\\ \\mathrm{N}$ 是把質量 6 直接當成重量；$60\\ \\mathrm{N}$ 是忽略月球重力較小；$360\\ \\mathrm{N}$ 是誤乘以 6。答案是 $10\\ \\mathrm{N}$。",
+      "codes": [
+        "Kb-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "s8-09-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "靜電感應",
+      "q": "帶負電的氣球靠近桌上不帶電的小紙屑，紙屑被吸起來。下列何者是最合理的原因？",
+      "choices": [
+        "紙屑原本就帶正電，所以被氣球吸引",
+        "氣球使紙屑得到質子而帶正電",
+        "紙屑內的電荷重新分布，靠近氣球的一側出現正電荷，吸引力大於排斥力",
+        "氣球與紙屑之間的萬有引力大於紙屑的重量"
+      ],
+      "answer": 2,
+      "explain": "紙屑原本不帶電，帶負電的氣球靠近時，紙屑內的電荷重新分布，靠近氣球的一側出現正電荷、遠側出現負電荷，因為正電荷離氣球較近，吸引力大於排斥力，所以被吸起。題目說紙屑原本不帶電，不是原本帶正電；質子在原子核內不會轉移；氣球與紙屑的萬有引力極小，遠小於紙屑的重量，不可能把紙屑吸起。答案是 紙屑內的電荷重新分布，靠近氣球的一側出現正電荷，吸引力大於排斥力。",
+      "codes": [
+        "Kc-Ⅳ-2",
+        "Kc-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "s8-09-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "驗電器接觸起電",
+      "q": "一根帶正電的玻璃棒接觸不帶電驗電器的金屬球後，移開玻璃棒。接下來驗電器會出現什麼現象？",
+      "choices": [
+        "金屬箔張開，且金屬箔帶正電（驗電器的電子移向玻璃棒）",
+        "金屬箔張開，且金屬箔帶負電",
+        "金屬箔不張開，因為玻璃棒沒有碰到金屬箔",
+        "金屬箔先張開，玻璃棒一移開就必定閉合"
+      ],
+      "answer": 0,
+      "explain": "帶正電的玻璃棒缺少電子，接觸時驗電器的電子會流向玻璃棒，使驗電器整體帶正電；金屬箔帶同號的正電，互相排斥而張開，玻璃棒移開後仍帶電，維持張開。金屬箔不可能帶負電，因為驗電器是失去電子；導體上的電荷會分布到金屬箔，不用碰到金屬箔也會張開；接觸起電後驗電器已帶電，移開玻璃棒不會立刻閉合。答案是 金屬箔張開，且金屬箔帶正電（驗電器的電子移向玻璃棒）。",
+      "codes": [
+        "Kc-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "s8-09-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "萬有引力比例",
+      "q": "兩個物體間的萬有引力大小為 $F$。若其中一個物體的質量變為 2 倍，且兩物體間的距離變為 3 倍，則引力變為多少？",
+      "choices": [
+        "$6F$",
+        "$\\frac{2}{9}F$",
+        "$\\frac{2}{3}F$",
+        "$\\frac{4}{9}F$"
+      ],
+      "answer": 1,
+      "explain": "引力與質量乘積成正比、與距離平方成反比：新引力 $=F\\times2\\times\\frac{1}{3^2}=\\frac{2}{9}F$。$6F$ 是把距離也當成正比（$2\\times3$）；$\\frac{2}{3}F$ 是把距離當成反比但沒有平方；$\\frac{4}{9}F$ 是把質量的倍數也平方了，但只有距離才平方。答案是 $\\frac{2}{9}F$。",
+      "codes": [
+        "Kb-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s8-09-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "靜電力推理",
+      "q": "甲、乙、丙是三顆都有帶電的輕質小球。實驗發現：帶負電的塑膠棒靠近甲時，甲被排斥；甲、乙互相排斥；乙、丙互相吸引。下列何者正確？",
+      "choices": [
+        "甲帶負電、乙帶正電、丙帶正電",
+        "甲帶正電、乙帶正電、丙帶負電",
+        "甲帶負電、乙帶負電、丙帶負電",
+        "甲帶負電、乙帶負電、丙帶正電"
+      ],
+      "answer": 3,
+      "explain": "塑膠棒帶負電，排斥甲，代表同號，甲帶負電；甲、乙互相排斥，乙與甲同號，乙帶負電；乙、丙互相吸引，丙與乙異號（且丙有帶電），丙帶正電。第一項乙帶正電會與甲吸引；第二項甲帶正電會被負電塑膠棒吸引；第三項丙帶負電會和乙排斥，都與實驗不符。答案是 甲帶負電、乙帶負電、丙帶正電。",
+      "codes": [
+        "Kc-Ⅳ-2"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "114 年自然科第 7 題",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view",
+        "note": "考點：立蛋說法 引力反駁 對照實驗（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年自然科第 10 題",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view",
+        "note": "考點：靜電力 與距離平方反比（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年自然科第 26 題",
+        "url": "https://drive.google.com/file/d/1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR/view",
+        "note": "考點：感應起電後接地 電荷轉移（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「靜電」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%9D%9C%E9%9B%BB"
+    },
+    {
+      "label": "均一教育平台：搜尋「重量與質量」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%87%8D%E9%87%8F%E8%88%87%E8%B3%AA%E9%87%8F"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

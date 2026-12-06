@@ -5,7 +5,7 @@
  "icon": "🔬",
  "color": "#1f8a4c",
  "status": "ready",
- "blurb": "九年級理化與地科、遺傳生態（七、八年級即將推出）",
+ "blurb": "七、八、九年級生物、理化、地科、遺傳生態",
  "curriculum": {
   "title": "十二年國教課綱 自然科學領域（第四學習階段）",
   "url": "https://www.naer.edu.tw/upload/1/16/doc/820/十二年國民基本教育課程綱要國民中小學暨普通型高級中等校-自然科學領域.pdf",
@@ -36,6 +36,259 @@
   }
  ],
  "units": [
+  {
+   "id": "s7-01",
+   "title": "科學探究與基本測量",
+   "grade": 7,
+   "order": 1,
+   "codes": [
+    "Ea-Ⅳ-1",
+    "Ea-Ⅳ-2",
+    "Ea-Ⅳ-3"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-02",
+   "title": "生命世界與生物分類",
+   "grade": 7,
+   "order": 2,
+   "codes": [
+    "Gc-Ⅳ-1",
+    "Gc-Ⅳ-2",
+    "Fc-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-03",
+   "title": "細胞與生物體的組成層次",
+   "grade": 7,
+   "order": 3,
+   "codes": [
+    "Fc-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-04",
+   "title": "養分、酵素與消化",
+   "grade": 7,
+   "order": 4,
+   "codes": [
+    "Bc-Ⅳ-1",
+    "Bc-Ⅳ-2",
+    "Db-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-05",
+   "title": "循環與運輸",
+   "grade": 7,
+   "order": 5,
+   "codes": [
+    "Db-Ⅳ-2",
+    "Db-Ⅳ-6"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-06",
+   "title": "呼吸與排泄",
+   "grade": 7,
+   "order": 6,
+   "codes": [
+    "Db-Ⅳ-3",
+    "Bc-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-07",
+   "title": "光合作用與植物體",
+   "grade": 7,
+   "order": 7,
+   "codes": [
+    "Ba-Ⅳ-2",
+    "Bc-Ⅳ-3",
+    "Db-Ⅳ-6"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-08",
+   "title": "生物的協調與防禦",
+   "grade": 7,
+   "order": 8,
+   "codes": [
+    "Dc-Ⅳ-1",
+    "Dc-Ⅳ-2",
+    "Dc-Ⅳ-3",
+    "Dc-Ⅳ-4",
+    "Dc-Ⅳ-5"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-09",
+   "title": "生殖與發育",
+   "grade": 7,
+   "order": 9,
+   "codes": [
+    "Ga-Ⅳ-1",
+    "Db-Ⅳ-4",
+    "Db-Ⅳ-7"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-10",
+   "title": "地球的圈層與岩石",
+   "grade": 7,
+   "order": 10,
+   "codes": [
+    "Fa-Ⅳ-1",
+    "Fa-Ⅳ-2",
+    "Hb-Ⅳ-1",
+    "Hb-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s7-11",
+   "title": "大氣、海洋與水循環",
+   "grade": 7,
+   "order": 11,
+   "codes": [
+    "Fa-Ⅳ-3",
+    "Fa-Ⅳ-4",
+    "Fa-Ⅳ-5",
+    "Ic-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s8-01",
+   "title": "物質的狀態與分類",
+   "grade": 8,
+   "order": 1,
+   "codes": [
+    "Ab-Ⅳ-1",
+    "Ab-Ⅳ-2",
+    "Ab-Ⅳ-3",
+    "Ab-Ⅳ-4"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s8-02",
+   "title": "原子、元素與週期表",
+   "grade": 8,
+   "order": 2,
+   "codes": [
+    "Aa-Ⅳ-1",
+    "Aa-Ⅳ-2",
+    "Aa-Ⅳ-3",
+    "Aa-Ⅳ-4",
+    "Aa-Ⅳ-5"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s8-03",
+   "title": "化學反應與質量守恆",
+   "grade": 8,
+   "order": 3,
+   "codes": [
+    "Ja-Ⅳ-1",
+    "Ja-Ⅳ-2",
+    "Ja-Ⅳ-3",
+    "Ja-Ⅳ-4"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s8-04",
+   "title": "水溶液與濃度",
+   "grade": 8,
+   "order": 4,
+   "codes": [
+    "Jb-Ⅳ-1",
+    "Jb-Ⅳ-2",
+    "Jb-Ⅳ-4"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s8-05",
+   "title": "溫度、熱量與比熱",
+   "grade": 8,
+   "order": 5,
+   "codes": [
+    "Bb-Ⅳ-1",
+    "Bb-Ⅳ-2",
+    "Bb-Ⅳ-3",
+    "Bb-Ⅳ-4",
+    "Bb-Ⅳ-5"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s8-06",
+   "title": "波動與聲音",
+   "grade": 8,
+   "order": 6,
+   "codes": [
+    "Ka-Ⅳ-1",
+    "Ka-Ⅳ-2",
+    "Ka-Ⅳ-3",
+    "Ka-Ⅳ-4",
+    "Ka-Ⅳ-5"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s8-07",
+   "title": "光學",
+   "grade": 8,
+   "order": 7,
+   "codes": [
+    "Ka-Ⅳ-6",
+    "Ka-Ⅳ-7",
+    "Ka-Ⅳ-8",
+    "Ka-Ⅳ-9",
+    "Ka-Ⅳ-10",
+    "Ka-Ⅳ-11"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s8-08",
+   "title": "壓力、浮力與大氣壓力",
+   "grade": 8,
+   "order": 8,
+   "codes": [
+    "Eb-Ⅳ-5",
+    "Eb-Ⅳ-6",
+    "Ec-Ⅳ-1",
+    "Ec-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "s8-09",
+   "title": "靜電與重力",
+   "grade": 8,
+   "order": 9,
+   "codes": [
+    "Kc-Ⅳ-1",
+    "Kc-Ⅳ-2",
+    "Kb-Ⅳ-1",
+    "Kb-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
   {
    "id": "s9-01",
    "title": "氧化還原與電化學",

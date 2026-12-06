@@ -1,0 +1,309 @@
+{
+  "id": "s8-02",
+  "subject": "science",
+  "grade": 8,
+  "order": 2,
+  "title": "原子、元素與週期表",
+  "codes": [
+    {
+      "code": "Aa-Ⅳ-1",
+      "text": "原子模型的發展。"
+    },
+    {
+      "code": "Aa-Ⅳ-2",
+      "text": "原子量與分子量是原子、分子之間的相對質量。"
+    },
+    {
+      "code": "Aa-Ⅳ-3",
+      "text": "純物質包括元素與化合物。"
+    },
+    {
+      "code": "Aa-Ⅳ-4",
+      "text": "元素的性質有規律性和週期性。"
+    },
+    {
+      "code": "Aa-Ⅳ-5",
+      "text": "元素與化合物有特定的化學符號表示法。"
+    }
+  ],
+  "intro": "這個單元學原子模型怎麼隨實驗證據一步步修正、原子的構造與原子量、元素與化合物的分別，以及週期表的規律。會考常考原子構造的數字關係、分子量計算，以及週期表同族、同週期的判讀。",
+  "sections": [
+    {
+      "title": "原子模型的發展",
+      "points": [
+        "道耳吞：原子是不可再分割的實心小球，同種元素的原子完全相同。",
+        "湯姆森：發現電子，提出原子像「葡萄乾布丁」，帶負電的電子散布在帶正電的球體中。",
+        "拉塞福：用 $\\alpha$ 粒子轟擊金箔，發現多數直線穿過、少數大角度偏折、極少數被反彈，推論原子中心有體積很小、質量集中、帶正電的原子核，原子內大部分是空的。",
+        "波耳：電子在原子核外特定能量的軌道上運行；現代模型以「電子雲」表示電子出現的機率。",
+        "迷思：模型是隨新證據而修正，每一個模型都是「當時證據下最合理的解釋」，不是誰對誰錯的背誦。"
+      ]
+    },
+    {
+      "title": "原子的構造",
+      "points": [
+        "原子由原子核（質子＋中子）與核外的電子組成。",
+        "質子帶 $+1$ 電荷，電子帶 $-1$ 電荷，中子不帶電；質子與中子質量差不多，電子質量小很多。",
+        "中性原子：質子數＝電子數＝原子序。",
+        "質量數＝質子數＋中子數。",
+        "電子依序排在 K、L、M 層，前 20 號元素每層最多容納 2、8、8 個；最外層的電子數決定化學性質。"
+      ],
+      "svg": "<svg viewBox=\"0 0 360 190\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"90\" cy=\"95\" r=\"80\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"95\" r=\"55\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"95\" r=\"30\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"95\" r=\"15\" class=\"soft\"/><text x=\"90\" y=\"99\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">11+</text><circle cx=\"120.0\" cy=\"95.0\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"60.0\" cy=\"95.0\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"145.0\" cy=\"95.0\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"128.9\" cy=\"133.9\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"90.0\" cy=\"150.0\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"51.1\" cy=\"133.9\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"35.0\" cy=\"95.0\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"51.1\" cy=\"56.1\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"90.0\" cy=\"40.0\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"128.9\" cy=\"56.1\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"170\" cy=\"95\" r=\"5\" class=\"hl2 soft2\"/><text x=\"185\" y=\"40\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">鈉原子（原子序 11）</text><text x=\"185\" y=\"78\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">原子核：11 個質子</text><text x=\"185\" y=\"103\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">K 層：2 個電子</text><text x=\"185\" y=\"128\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">L 層：8 個電子</text><text x=\"185\" y=\"153\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"13\">M 層：1 個電子</text></svg>",
+      "caption": "鈉原子的電子排列為 2、8、1，最外層（M 層）有 1 個電子。"
+    },
+    {
+      "title": "原子量與分子量",
+      "points": [
+        "原子量是原子之間的相對質量，以碳原子的質量定為 12 作比較標準，沒有單位。",
+        "常用原子量：H＝1、C＝12、N＝14、O＝16、Na＝23、Mg＝24、S＝32、Cl＝35.5、Ca＝40。",
+        "分子量＝分子中所有原子的原子量總和。例：$\\mathrm{H_2O}$ 為 $1\\times2+16=18$；$\\mathrm{CO_2}$ 為 $12+16\\times2=44$。",
+        "迷思：原子量是「比較出來的比值」，不是一個原子實際有幾公克。"
+      ]
+    },
+    {
+      "title": "元素、化合物與化學符號",
+      "points": [
+        "純物質分成兩類：元素（只含一種原子，如 Fe、$\\mathrm{O_2}$）與化合物（兩種以上的元素以固定比例結合，如 $\\mathrm{H_2O}$、NaCl）。",
+        "混合物不是純物質，沒有固定組成比，各成分保有原來的性質（空氣、海水）。",
+        "元素符號第一個字母大寫、第二個字母小寫，如 Na、Mg；CO（一氧化碳）與 Co（鈷）完全不同。",
+        "化學式的數字表示原子個數：$\\mathrm{CO_2}$ 是 1 個分子含 1 個 C、2 個 O。",
+        "迷思：化合物的性質和組成它的元素不同，水不能燃燒，卻是由氫與氧組成。"
+      ]
+    },
+    {
+      "title": "元素週期表",
+      "points": [
+        "元素依原子序由小到大排列：橫列叫「週期」，直行叫「族」。",
+        "同週期的原子電子層數相同，週期數＝電子層數。",
+        "同族的原子最外層電子數相同，化學性質相似：鹼金屬（Li、Na、K）活潑，鹵素（F、Cl、Br）活潑，惰性氣體（He、Ne、Ar）穩定。",
+        "金屬多在週期表左側，非金屬多在右上側。",
+        "迷思：同一橫列（同週期）的元素性質不一定像，同一直行（同族）才像。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 175\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"36\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">週期</text><text x=\"88\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1</text><text x=\"124\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">2</text><text x=\"160\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">13</text><text x=\"196\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">14</text><text x=\"232\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">15</text><text x=\"268\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">16</text><text x=\"304\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">17</text><text x=\"340\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">18</text><text x=\"52\" y=\"50\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1</text><rect x=\"70\" y=\"30\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"88\" y=\"50\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">H</text><rect x=\"322\" y=\"30\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"340\" y=\"50\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">He</text><text x=\"52\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">2</text><rect x=\"70\" y=\"60\" width=\"36\" height=\"30\" class=\"soft\" stroke-width=\"1.5\"/><text x=\"88\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">Li</text><rect x=\"106\" y=\"60\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"124\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">Be</text><rect x=\"142\" y=\"60\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"160\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">B</text><rect x=\"178\" y=\"60\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"196\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">C</text><rect x=\"214\" y=\"60\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"232\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">N</text><rect x=\"250\" y=\"60\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"268\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">O</text><rect x=\"286\" y=\"60\" width=\"36\" height=\"30\" class=\"soft2\" stroke-width=\"1.5\"/><text x=\"304\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">F</text><rect x=\"322\" y=\"60\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"340\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">Ne</text><text x=\"52\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">3</text><rect x=\"70\" y=\"90\" width=\"36\" height=\"30\" class=\"soft\" stroke-width=\"1.5\"/><text x=\"88\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">Na</text><rect x=\"106\" y=\"90\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"124\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">Mg</text><rect x=\"142\" y=\"90\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"160\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">Al</text><rect x=\"178\" y=\"90\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"196\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">Si</text><rect x=\"214\" y=\"90\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"232\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">P</text><rect x=\"250\" y=\"90\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"268\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">S</text><rect x=\"286\" y=\"90\" width=\"36\" height=\"30\" class=\"soft2\" stroke-width=\"1.5\"/><text x=\"304\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">Cl</text><rect x=\"322\" y=\"90\" width=\"36\" height=\"30\" stroke-width=\"1.5\"/><text x=\"340\" y=\"110\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">Ar</text><text x=\"88\" y=\"145\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">鹼金屬</text><text x=\"304\" y=\"145\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"13\">鹵素</text><text x=\"340\" y=\"163\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">惰性氣體</text></svg>",
+      "caption": "週期表前三週期示意（中間第 3～12 族省略；也有版本把主族寫成 1A～8A）。"
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "質量數",
+      "body": "質子數＋中子數"
+    },
+    {
+      "name": "中性原子",
+      "body": "質子數＝電子數＝原子序"
+    },
+    {
+      "name": "分子量",
+      "body": "分子中各原子的原子量總和"
+    },
+    {
+      "name": "電子排列",
+      "body": "前 20 號元素每層最多 2、8、8"
+    },
+    {
+      "name": "週期",
+      "body": "電子層數相同；橫列"
+    },
+    {
+      "name": "族",
+      "body": "最外層電子數相同，性質相似；直行"
+    },
+    {
+      "name": "原子核的發現",
+      "body": "拉塞福，$\\alpha$ 粒子散射實驗"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "s8-02-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "原子模型發展",
+      "q": "用 $\\alpha$ 粒子射向極薄的金箔，發現絕大多數粒子直線穿過，只有極少數被反彈回來。由這個結果最合理的推論是什麼？",
+      "choices": [
+        "原子中心有一個體積很小、質量集中且帶正電的核",
+        "原子是實心且不可再分割的小球",
+        "帶負電的電子均勻散布在帶正電的球體中",
+        "原子核內的質子與中子個數必定相等"
+      ],
+      "answer": 0,
+      "explain": "多數粒子直線穿過，表示原子內大部分是空的；極少數被反彈，表示中心有一個小而重、帶正電的核擋住它們。其他選項：實心不可分割的小球（道耳吞）無法解釋粒子能穿過；葡萄乾布丁模型（湯姆森）中正電均勻分布，不可能把粒子反彈；質子與中子的個數並不一定相等，且這個實驗也看不出來。答案是 原子中心有一個體積很小、質量集中且帶正電的核。",
+      "codes": [
+        "Aa-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "s8-02-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "原子構造數字",
+      "q": "某中性原子含有 11 個質子與 12 個中子，下列敘述何者正確？",
+      "choices": [
+        "原子序為 12",
+        "電子數為 12",
+        "質量數為 23",
+        "質量數為 11"
+      ],
+      "answer": 2,
+      "explain": "質量數＝質子數＋中子數＝$11+12=23$。中性原子的電子數＝質子數＝原子序＝11。其他選項：原子序是質子數 11，不是 12；電子數是 11，不是 12；質量數 11 只算了質子，漏了中子。答案是 質量數為 23。",
+      "codes": [
+        "Aa-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s8-02-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "分子量計算",
+      "q": "已知原子量 C＝12、O＝16，二氧化碳 $\\mathrm{CO_2}$ 的分子量為何？",
+      "choices": [
+        "28",
+        "44",
+        "60",
+        "32"
+      ],
+      "answer": 1,
+      "explain": "$\\mathrm{CO_2}$ 含 1 個 C 與 2 個 O，分子量 $=12+16\\times2=44$。其他選項：28 是 CO（$12+16$）的分子量，只算了一個 O；60 是 $12+16\\times3$，多算了一個 O；32 是 $\\mathrm{O_2}$ 的分子量，漏了 C。答案是 44。",
+      "codes": [
+        "Aa-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s8-02-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "同族性質相似",
+      "q": "下列哪一組元素在週期表中屬於同一族，化學性質最相似？",
+      "choices": [
+        "鈉、鎂、鋁",
+        "氧、氟、氖",
+        "碳、氮、氧",
+        "氟、氯、溴"
+      ],
+      "answer": 3,
+      "explain": "同族元素最外層電子數相同，性質相似。氟、氯、溴都是鹵素，最外層各有 7 個電子。其他選項：鈉、鎂、鋁是同在第三週期的元素（最外層 1、2、3 個電子）；氧、氟、氖與碳、氮、氧都是第二週期，最外層電子數各不相同，性質差異大。答案是 氟、氯、溴。",
+      "codes": [
+        "Aa-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "s8-02-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "電子排列與週期族",
+      "q": "某中性原子的電子排列依序為：K 層 2 個、L 層 8 個、M 層 7 個。下列推論何者正確？",
+      "choices": [
+        "它位於第二週期",
+        "它的最外層已填滿，性質穩定、與氖相似",
+        "它位於第三週期，最外層電子數與氟相同，性質與氟相似",
+        "它的原子序為 7"
+      ],
+      "answer": 2,
+      "explain": "電子分布在 3 層，所以是第三週期；最外層有 7 個電子，與氟（排列 2、7）相同，性質相似。質子數＝電子數＝$2+8+7=17$。其他選項：有 3 層電子不是第二週期；氖的排列是 2、8，最外層才填滿，這個原子最外層是 7 個、沒有填滿；原子序是 17，不是 7。答案是 它位於第三週期，最外層電子數與氟相同，性質與氟相似。",
+      "codes": [
+        "Aa-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "s8-02-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "元素與化合物",
+      "q": "下列哪一組物質全部都是化合物？",
+      "choices": [
+        "水、二氧化碳、氯化鈉",
+        "水、氧氣、氯化鈉",
+        "鐵、二氧化碳、氯化鈉",
+        "海水、水、二氧化碳"
+      ],
+      "answer": 0,
+      "explain": "化合物是由兩種以上元素以固定比例結合的純物質。水（氫、氧）、二氧化碳（碳、氧）、氯化鈉（鈉、氯）都是。其他選項：氧氣只含氧原子，是元素；鐵是元素；海水含水與多種鹽，是混合物。答案是 水、二氧化碳、氯化鈉。",
+      "codes": [
+        "Aa-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "s8-02-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "分子量計算",
+      "q": "已知原子量 C＝12、H＝1、O＝16。某分子由 C、H、O 三種原子組成，分子量為 46，且 1 個分子含 2 個 C 原子與 6 個 H 原子，則 1 個分子含幾個 O 原子？",
+      "choices": [
+        "4 個",
+        "3 個",
+        "2 個",
+        "1 個"
+      ],
+      "answer": 3,
+      "explain": "C、H 的部分為 $12\\times2+1\\times6=30$，剩下 $46-30=16$ 要由 O 提供，$16\\div16=1$，所以有 1 個 O 原子。其他選項：2 個 O 會使分子量變成 62，3 個變 78，4 個變 94，都不是 46。答案是 1 個。",
+      "codes": [
+        "Aa-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s8-02-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "同族同週期判讀",
+      "q": "下列是四種中性原子的電子排列（由內層到外層）：\nW：2、1　X：2、8、1　Y：2、8、7　Z：2、7\n下列敘述何者正確？",
+      "choices": [
+        "W 與 Z 同族，性質相似",
+        "W 與 X 同族，且 X 的週期數較大",
+        "X 與 Y 同族，性質相似",
+        "Y 與 Z 位於同一週期"
+      ],
+      "answer": 1,
+      "explain": "同族看最外層電子數，同週期看電子層數。W 與 X 最外層都是 1 個電子，同族；W 有 2 層（第二週期），X 有 3 層（第三週期），所以 X 的週期數較大。其他選項：W 最外層 1 個，Z 是 7 個，不同族；X 是 1 個，Y 是 7 個，不同族；Y 有 3 層，Z 有 2 層，不同週期。答案是 W 與 X 同族，且 X 的週期數較大。",
+      "codes": [
+        "Aa-Ⅳ-4"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年自然科第 2 題",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view",
+        "note": "考點：金屬元素性質 導電延展（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年自然科第 3 題",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view",
+        "note": "考點：鈍氣 第18族 化學性質相似（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年自然科第 19 題",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view",
+        "note": "考點：甲烷燃燒 CO2 質量 分子量（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年自然科第 4 題",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view",
+        "note": "考點：元素化合物混合物 原子種類（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年自然科第 17 題",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view",
+        "note": "考點：離子質子數電子數比較（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年自然科第 4 題",
+        "url": "https://drive.google.com/file/d/1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR/view",
+        "note": "考點：週期表資訊判讀（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「原子與元素」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%8E%9F%E5%AD%90%E8%88%87%E5%85%83%E7%B4%A0"
+    },
+    {
+      "label": "均一教育平台：搜尋「週期表」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%80%B1%E6%9C%9F%E8%A1%A8"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "s8-05",
+  "subject": "science",
+  "grade": 8,
+  "order": 5,
+  "title": "溫度、熱量與比熱",
+  "codes": [
+    {
+      "code": "Bb-Ⅳ-1",
+      "text": "熱具有從高溫處傳到低溫處的趨勢。"
+    },
+    {
+      "code": "Bb-Ⅳ-2",
+      "text": "透過水升高溫度所吸收的熱能定義熱量單位。"
+    },
+    {
+      "code": "Bb-Ⅳ-3",
+      "text": "不同物質受熱後，其溫度的變化可能不同，比熱就是此特性的定量化描述。"
+    },
+    {
+      "code": "Bb-Ⅳ-4",
+      "text": "熱的傳播方式包含傳導、對流與輻射。"
+    },
+    {
+      "code": "Bb-Ⅳ-5",
+      "text": "熱會改變物質形態，例如：狀態產生變化、體積發生脹縮。"
+    }
+  ],
+  "intro": "這個單元學溫度與熱的差別、熱量與比熱的計算、熱平衡、熱的三種傳播方式，以及熱脹冷縮。會考常考比熱與混合溫度的計算、加熱數據判讀與生活中的傳播方式辨識。",
+  "sections": [
+    {
+      "title": "溫度與熱",
+      "points": [
+        "溫度表示物體的冷熱程度；熱是一種能量，會自動由高溫處傳向低溫處，直到溫度相同（熱平衡）。",
+        "熱傳的方向由「溫度」決定：手摸冰塊覺得冷，是手的熱傳給冰塊，不是冰塊把「冷」傳給手。",
+        "熱量的單位是卡（cal）：1 cal 是使 1 g 的水溫度上升 $1\\ \\mathrm{^\\circ C}$ 所需的熱量。",
+        "迷思：溫度高的物體熱量不一定比較多，一大桶 50°C 的水能放出的熱，可能比一小杯 80°C 的水還多。"
+      ]
+    },
+    {
+      "title": "比熱與熱量計算",
+      "points": [
+        "比熱 $s$：使 1 g 的物質溫度上升 $1\\ \\mathrm{^\\circ C}$ 所吸收的熱量，單位 $\\mathrm{cal/(g\\cdot ^\\circ C)}$；水的比熱為 1，比大多數物質大。",
+        "熱量公式：$Q=m\\,s\\,\\Delta T$（$m$ 為質量，$\\Delta T$ 為溫度變化）。",
+        "質量、吸收的熱量相同時，比熱大的物質溫度升得慢、降得也慢；海邊日夜溫差小就是因為水的比熱大。",
+        "比熱是物質的特性，與質量大小、形狀無關；同一物質的固態與液態比熱不同。"
+      ],
+      "svg": "<svg viewBox=\"0 0 320 185\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"150\"/><line x1=\"50\" y1=\"150\" x2=\"260\" y2=\"150\"/><line x1=\"50\" y1=\"150\" x2=\"230\" y2=\"52\" class=\"hl\" stroke-width=\"3\"/><line x1=\"50\" y1=\"150\" x2=\"230\" y2=\"112\" class=\"hl2\" stroke-width=\"3\"/><text x=\"50\" y=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">溫度</text><text x=\"255\" y=\"172\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">加熱時間</text><text x=\"238\" y=\"56\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" class=\"hl\" font-size=\"13\">比熱小</text><text x=\"238\" y=\"116\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"13\">比熱大</text><text x=\"40\" y=\"166\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">0</text></svg>",
+      "caption": "質量相同、用相同熱源加熱：比熱小的升溫較快。"
+    },
+    {
+      "title": "熱平衡與混合",
+      "points": [
+        "不考慮散熱時：高溫物體放出的熱量＝低溫物體吸收的熱量。",
+        "同種液體混合：$T=\\frac{m_1T_1+m_2T_2}{m_1+m_2}$。",
+        "不同物質：$m_1s_1(T_1-T)=m_2s_2(T-T_2)$，$T$ 是最後的平衡溫度。",
+        "迷思：平衡溫度不是兩個溫度的平均，除非兩者的質量（與比熱）相同。"
+      ]
+    },
+    {
+      "title": "熱的傳播方式",
+      "points": [
+        "傳導：熱沿著物體由高溫處傳向低溫處，物質本身不移動；金屬傳導最好，空氣與保麗龍傳導差。",
+        "對流：流體（液體、氣體）受熱後上升，冷的下沉，形成循環。",
+        "輻射：不需要介質，真空也能傳，太陽的熱就是以輻射傳到地球。",
+        "實例：烤火時臉感覺暖是輻射；水壺燒水靠對流；鐵湯匙的把手變熱是傳導；保溫瓶的真空夾層減少傳導與對流，鍍銀的內壁反射熱輻射。"
+      ],
+      "svg": "<svg viewBox=\"0 0 300 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 30 V130 H200 V30\"/><rect x=\"61\" y=\"60\" width=\"138\" height=\"69\" class=\"soft\" stroke=\"none\"/><ellipse cx=\"130\" cy=\"148\" rx=\"14\" ry=\"10\" class=\"hl2 soft2\"/><line x1=\"130\" y1=\"120\" x2=\"130\" y2=\"52\" class=\"hl2\" stroke-width=\"3\"/><polyline points=\"124,60 130,52 136,60\" class=\"hl2\" stroke-width=\"3\"/><line x1=\"78\" y1=\"52\" x2=\"78\" y2=\"118\" class=\"hl\" stroke-width=\"3\"/><polyline points=\"72,110 78,118 84,110\" class=\"hl\" stroke-width=\"3\"/><line x1=\"182\" y1=\"52\" x2=\"182\" y2=\"118\" class=\"hl\" stroke-width=\"3\"/><polyline points=\"176,110 182,118 188,110\" class=\"hl\" stroke-width=\"3\"/><text x=\"215\" y=\"70\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"13\">熱水上升</text><text x=\"215\" y=\"115\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" class=\"hl\" font-size=\"13\">冷水下沉</text></svg>",
+      "caption": "燒水時，中間熱水上升，兩側冷水下沉，形成對流。"
+    },
+    {
+      "title": "熱脹冷縮與狀態變化",
+      "points": [
+        "一般物質受熱體積膨脹、遇冷體積收縮；同樣升溫，氣體脹得最多，液體次之，固體最少。",
+        "應用：溫度計的液柱升降、鋼軌與橋梁預留伸縮縫、電線夏天比冬天鬆。",
+        "固體熔化、液體汽化時需要吸熱；狀態變化期間，吸收的熱用來改變狀態，溫度保持不變（熔點、沸點）。",
+        "迷思：加熱時溫度「不升」不代表沒有吸熱，可能正在熔化或沸騰。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "熱量公式",
+      "body": "$Q=m\\,s\\,\\Delta T$"
+    },
+    {
+      "name": "1 卡（cal）",
+      "body": "使 1 g 的水升高 $1\\ \\mathrm{^\\circ C}$ 所需的熱量"
+    },
+    {
+      "name": "水的比熱",
+      "body": "$1\\ \\mathrm{cal/(g\\cdot ^\\circ C)}$"
+    },
+    {
+      "name": "熱平衡",
+      "body": "放熱＝吸熱，熱由高溫傳向低溫"
+    },
+    {
+      "name": "傳導",
+      "body": "固體傳熱，物質不移動"
+    },
+    {
+      "name": "對流",
+      "body": "流體受熱上升、冷的下沉"
+    },
+    {
+      "name": "輻射",
+      "body": "不需介質，真空也能傳"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "s8-05-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "熱脹冷縮",
+      "q": "鐵路的鋼軌每隔一段距離會留下一小段空隙，主要原因為何？",
+      "choices": [
+        "方便日後拆換鋼軌",
+        "鋼軌受熱會膨脹，空隙提供伸長的空間",
+        "讓火車通過時減少摩擦",
+        "鋼軌遇冷會向外膨脹，空隙用來散熱"
+      ],
+      "answer": 1,
+      "explain": "鋼軌夏天受熱會膨脹變長，預留空隙可避免擠壓彎曲。其他選項：預留空隙不是為了拆換；空隙也不是為了減少摩擦；鋼軌是「遇冷收縮」，不是遇冷膨脹，空隙也不是用來散熱。答案是 鋼軌受熱會膨脹，空隙提供伸長的空間。",
+      "codes": [
+        "Bb-Ⅳ-5"
+      ]
+    },
+    {
+      "id": "s8-05-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "熱量計算",
+      "q": "把 100 g、20°C 的水加熱到 40°C，需要吸收多少熱量？",
+      "choices": [
+        "120 cal",
+        "200 cal",
+        "2000 cal",
+        "20000 cal"
+      ],
+      "answer": 2,
+      "explain": "$Q=m\\,s\\,\\Delta T=100\\times1\\times(40-20)=2000\\ \\mathrm{cal}$。其他選項：120 cal 是把質量與溫度相加；200 cal 漏乘了質量 100；20000 cal 把 $\\Delta T$ 算成 200。答案是 2000 cal。",
+      "codes": [
+        "Bb-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s8-05-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "熱的傳播方式",
+      "q": "坐在營火旁的人，臉朝向火堆時感覺臉上暖暖的，即使火堆與臉之間隔著一段空氣。這主要是熱的哪一種傳播方式？",
+      "choices": [
+        "輻射",
+        "傳導",
+        "對流",
+        "蒸發"
+      ],
+      "answer": 0,
+      "explain": "火堆發出的熱以輻射的方式直接傳到人的臉上，不需要靠空氣傳導或移動。其他選項：空氣傳導熱的能力很差，不是主因；對流使熱空氣向上，不會往側面吹向臉；蒸發是狀態變化，不是熱的傳播方式。答案是 輻射。",
+      "codes": [
+        "Bb-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "s8-05-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "比熱計算",
+      "q": "質量 200 g 的金屬塊吸收 1800 cal 的熱量後，溫度由 20°C 升高到 50°C，這種金屬的比熱為多少 $\\mathrm{cal/(g\\cdot ^\\circ C)}$？",
+      "choices": [
+        "60",
+        "9",
+        "0.03",
+        "0.3"
+      ],
+      "answer": 3,
+      "explain": "$\\Delta T=50-20=30$，$s=\\frac{Q}{m\\Delta T}=\\frac{1800}{200\\times30}=0.3$。其他選項：60 是 $\\frac{1800}{30}$，漏除質量；9 是 $\\frac{1800}{200}$，漏除溫度變化；0.03 是小數點位置算錯。答案是 0.3。",
+      "codes": [
+        "Bb-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "s8-05-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "熱平衡混合溫度",
+      "q": "將 200 g、60°C 的水與 100 g、15°C 的水在絕熱容器中混合，達到熱平衡後的溫度為何？",
+      "choices": [
+        "30°C",
+        "37.5°C",
+        "45°C",
+        "50°C"
+      ],
+      "answer": 2,
+      "explain": "$T=\\frac{200\\times60+100\\times15}{200+100}=\\frac{13500}{300}=45\\ \\mathrm{^\\circ C}$（驗算：熱水降 15°C 放 3000 cal，冷水升 30°C 吸 3000 cal）。其他選項：37.5°C 是兩個溫度直接平均，忽略質量不同；30°C 是把兩杯質量的權重弄反；50°C 比正確值高，沒有任何計算依據。答案是 45°C。",
+      "codes": [
+        "Bb-Ⅳ-1",
+        "Bb-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "s8-05-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "比熱與升溫關係",
+      "q": "質量相同的液體甲、乙，用功率相同的加熱器加熱相同的時間（兩者吸收的熱量相同，不考慮散熱），結果甲溫度上升 40°C，乙溫度上升 20°C。下列何者正確？",
+      "choices": [
+        "乙的比熱是甲的 2 倍",
+        "甲的比熱是乙的 2 倍",
+        "兩者比熱相同，只是吸收的熱量不同",
+        "甲吸收的熱量是乙的 2 倍"
+      ],
+      "answer": 0,
+      "explain": "$Q=m\\,s\\,\\Delta T$，$Q$、$m$ 相同時，比熱 $s$ 與 $\\Delta T$ 成反比：乙的 $\\Delta T$ 是甲的一半，所以乙的比熱是甲的 2 倍。其他選項：甲的比熱是乙的一半，不是 2 倍；加熱器功率與時間相同，吸熱相同，兩者比熱不同才造成升溫不同；題目已說明吸收熱量相同。答案是 乙的比熱是甲的 2 倍。",
+      "codes": [
+        "Bb-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "s8-05-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "比熱計算",
+      "q": "將 100 g、100°C 的金屬塊迅速投入 140 g、20°C 的水中（絕熱，水的比熱為 1 cal/(g·°C)），最後平衡溫度為 30°C。這種金屬的比熱為多少 $\\mathrm{cal/(g\\cdot ^\\circ C)}$？",
+      "choices": [
+        "0.14",
+        "0.2",
+        "0.7",
+        "1.4"
+      ],
+      "answer": 1,
+      "explain": "水吸熱：$140\\times1\\times(30-20)=1400\\ \\mathrm{cal}$。金屬放熱：$100\\times s\\times(100-30)=7000s$。放熱＝吸熱，$7000s=1400$，$s=0.2$。其他選項：0.14 是用 $\\Delta T=100$（沒扣掉平衡溫度）算出的；1.4 是忘了除以金屬的質量與溫度變化；0.7 沒有合理的算法。答案是 0.2。",
+      "codes": [
+        "Bb-Ⅳ-1",
+        "Bb-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "s8-05-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "保溫瓶與熱傳播",
+      "q": "保溫瓶的內層是雙層玻璃，兩層之間抽成真空，且玻璃內壁鍍了一層銀。這兩種設計主要分別減少哪一種熱傳播？",
+      "choices": [
+        "真空減少輻射，鍍銀減少傳導",
+        "真空減少輻射，鍍銀減少對流",
+        "真空減少傳導與對流，鍍銀反射熱輻射",
+        "真空與鍍銀都只減少傳導"
+      ],
+      "answer": 2,
+      "explain": "真空夾層中沒有物質，傳導與對流都需要物質，所以大幅減少；輻射不需要介質，真空擋不住，要靠鍍銀的光亮表面把熱輻射反射回去。其他選項：真空減少的不是輻射（輻射在真空中仍能進行）；鍍銀針對輻射，不是傳導或對流；只減少傳導會忽略對流與輻射。答案是 真空減少傳導與對流，鍍銀反射熱輻射。",
+      "codes": [
+        "Bb-Ⅳ-4"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年自然科第 30 題",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view",
+        "note": "考點：金屬塊加熱 溫度時間圖 比熱（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年自然科第 26 題",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view",
+        "note": "考點：比熱比較 實驗設計（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年自然科第 40 題",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view",
+        "note": "考點：冰塊降溫 瓶內水蒸氣凝結沸騰（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年自然科第 27 題",
+        "url": "https://drive.google.com/file/d/1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR/view",
+        "note": "考點：冰加熱曲線 熔點與沸點（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「比熱與熱量」",
+      "url": "https://www.junyiacademy.org/search?q=%E6%AF%94%E7%86%B1%E8%88%87%E7%86%B1%E9%87%8F"
+    },
+    {
+      "label": "均一教育平台：搜尋「熱的傳播」",
+      "url": "https://www.junyiacademy.org/search?q=%E7%86%B1%E7%9A%84%E5%82%B3%E6%92%AD"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

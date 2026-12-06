@@ -1,0 +1,272 @@
+{
+  "id": "s8-04",
+  "subject": "science",
+  "grade": 8,
+  "order": 4,
+  "title": "水溶液與濃度",
+  "codes": [
+    {
+      "code": "Jb-Ⅳ-1",
+      "text": "由水溶液導電的實驗認識電解質與非電解質。"
+    },
+    {
+      "code": "Jb-Ⅳ-2",
+      "text": "電解質在水溶液中會解離出陰離子和陽離子而導電。"
+    },
+    {
+      "code": "Jb-Ⅳ-4",
+      "text": "溶液的概念及重量百分濃度（P%）、百萬分點的表示法（ppm）。"
+    }
+  ],
+  "intro": "這個單元學溶液的組成、重量百分濃度與 ppm 的計算、稀釋與混合，以及電解質在水中解離出離子而導電。會考常考濃度計算、導電實驗判讀與離子電荷關係。",
+  "sections": [
+    {
+      "title": "溶液的組成",
+      "points": [
+        "溶液由溶質（被溶解的物質）與溶劑（把它溶解的物質）組成；溶質溶於水形成水溶液，水是溶劑。",
+        "溶液是均勻混合物，澄清透明，靜置不分層，溶質粒子很小，不會被濾紙濾掉。",
+        "飽和溶液：在一定溫度下，溶質已經溶到最多、不能再溶；溶解度表示 100 g 的水最多能溶的溶質克數。",
+        "迷思：溶液不一定無色（硫酸銅溶液是藍色），「澄清透明」不等於「無色」。"
+      ]
+    },
+    {
+      "title": "濃度的表示與計算",
+      "points": [
+        "重量百分濃度：$P\\%=\\frac{\\text{溶質質量}}{\\text{溶液質量}}\\times100\\%$，溶液質量＝溶質質量＋溶劑質量。",
+        "百萬分點濃度：$\\mathrm{ppm}=\\frac{\\text{溶質質量}}{\\text{溶液質量}}\\times10^6$，對稀的水溶液約等於 1 kg 溶液中含溶質幾 mg。",
+        "稀釋：加水前後溶質質量不變，溶液質量變大，濃度變小。",
+        "混合：總溶質質量除以總溶液質量，不能把兩個濃度直接平均（除非溶液質量相同）。",
+        "濃度計算要注意分母是「溶液」，不是「溶劑」。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 130\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"30\" width=\"100\" height=\"50\" class=\"soft\"/><text x=\"60\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">溶質 20 g</text><text x=\"125\" y=\"61\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"18\">+</text><rect x=\"140\" y=\"30\" width=\"120\" height=\"50\" class=\"soft2\"/><text x=\"200\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">溶劑 80 g</text><text x=\"275\" y=\"61\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"18\">=</text><rect x=\"290\" y=\"30\" width=\"100\" height=\"50\"/><text x=\"340\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">溶液 100 g</text><text x=\"200\" y=\"112\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">濃度 = 20 ÷ 100 × 100% = 20%</text></svg>",
+      "caption": "濃度的分母是整杯溶液，不是水。"
+    },
+    {
+      "title": "電解質與非電解質",
+      "points": [
+        "電解質：溶於水後能導電的物質，如食鹽（NaCl）、鹽酸（HCl）、氫氧化鈉（NaOH）。",
+        "非電解質：溶於水後不能導電的物質，如糖、酒精、尿素。",
+        "導電實驗：把電極放入溶液並接上電池與燈泡，燈泡亮表示溶液中有可自由移動的離子。",
+        "固態食鹽不導電，因為離子不能移動；純水只有極微量離子，導電性極弱。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 195\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M240 90 V165 H360 V90\" stroke-width=\"2\"/><rect x=\"241\" y=\"100\" width=\"118\" height=\"64\" class=\"soft\" stroke=\"none\"/><line x1=\"265\" y1=\"60\" x2=\"265\" y2=\"140\" stroke-width=\"3\"/><line x1=\"335\" y1=\"60\" x2=\"335\" y2=\"140\" stroke-width=\"3\"/><polyline points=\"265,60 265,35 209,35\"/><circle cx=\"195\" cy=\"35\" r=\"14\" class=\"soft2\"/><line x1=\"185\" y1=\"25\" x2=\"205\" y2=\"45\" stroke-width=\"1.5\"/><line x1=\"205\" y1=\"25\" x2=\"185\" y2=\"45\" stroke-width=\"1.5\"/><polyline points=\"181,35 108,35\"/><line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"45\" stroke-width=\"2\"/><line x1=\"108\" y1=\"30\" x2=\"108\" y2=\"40\" stroke-width=\"5\"/><polyline points=\"100,35 60,35 60,12 335,12 335,60\"/><text x=\"104\" y=\"63\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">電池</text><text x=\"195\" y=\"66\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">燈泡</text><text x=\"285\" y=\"118\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl\" font-size=\"18\">+</text><text x=\"312\" y=\"145\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl\" font-size=\"18\">+</text><text x=\"288\" y=\"152\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl\" font-size=\"18\">+</text><text x=\"312\" y=\"118\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"18\">−</text><text x=\"286\" y=\"135\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"18\">−</text><text x=\"314\" y=\"128\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"18\">−</text><text x=\"300\" y=\"184\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">電解質水溶液</text></svg>",
+      "caption": "電解質水溶液中有可移動的離子，電路接通，燈泡才會亮。"
+    },
+    {
+      "title": "解離與離子",
+      "points": [
+        "電解質溶於水時，離子彼此分開，變成可以自由移動的陽離子（帶正電）與陰離子（帶負電），稱為解離。",
+        "例：$\\mathrm{NaCl\\to Na^++Cl^-}$；$\\mathrm{HCl\\to H^++Cl^-}$；$\\mathrm{CaCl_2\\to Ca^{2+}+2Cl^-}$。",
+        "整杯電解質溶液仍是電中性：全部陽離子的正電荷總數等於全部陰離子的負電荷總數。",
+        "離子濃度愈大，導電性愈好；導電的是離子，不是電子在溶液中流動。",
+        "迷思：溶液導電不是因為通電才產生離子，離子在溶解時就已經解離出來。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "重量百分濃度",
+      "body": "$P\\%=\\frac{\\text{溶質質量}}{\\text{溶液質量}}\\times100\\%$"
+    },
+    {
+      "name": "ppm",
+      "body": "$\\frac{\\text{溶質質量}}{\\text{溶液質量}}\\times10^6$，約等於 1 kg 溶液含幾 mg 溶質"
+    },
+    {
+      "name": "稀釋",
+      "body": "溶質質量不變，溶液質量變大"
+    },
+    {
+      "name": "電解質",
+      "body": "溶於水可導電，因為解離出可移動的離子"
+    },
+    {
+      "name": "非電解質",
+      "body": "糖、酒精等，溶於水不解離，不導電"
+    },
+    {
+      "name": "電中性",
+      "body": "總正電荷數＝總負電荷數"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "s8-04-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "重量百分濃度",
+      "q": "將 10 g 的糖溶於 90 g 的水中，所得糖水的重量百分濃度為何？",
+      "choices": [
+        "90%",
+        "11.1%",
+        "10%",
+        "9%"
+      ],
+      "answer": 2,
+      "explain": "溶液質量＝$10+90=100\\ \\mathrm{g}$，濃度＝$\\frac{10}{100}\\times100\\%=10\\%$。其他選項：90% 把水當成溶質；11.1% 是 $\\frac{10}{90}$，分母錯用溶劑；9% 是 $\\frac{9}{100}$，把溶質與溶劑弄反。答案是 10%。",
+      "codes": [
+        "Jb-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "s8-04-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "電解質判斷",
+      "q": "下列哪一種水溶液可以導電？",
+      "choices": [
+        "食鹽水",
+        "蔗糖水溶液",
+        "酒精水溶液",
+        "葡萄糖水溶液"
+      ],
+      "answer": 0,
+      "explain": "食鹽（NaCl）是電解質，溶於水解離出 $\\mathrm{Na^+}$ 與 $\\mathrm{Cl^-}$，所以導電。其他選項：蔗糖、酒精、葡萄糖都是非電解質，溶於水以分子狀態存在，沒有離子，不能導電。答案是 食鹽水。",
+      "codes": [
+        "Jb-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "s8-04-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "ppm 計算",
+      "q": "某水溶液 2 kg 中含有溶質 6 mg，其濃度為多少 ppm？",
+      "choices": [
+        "0.003 ppm",
+        "0.3 ppm",
+        "30 ppm",
+        "3 ppm"
+      ],
+      "answer": 3,
+      "explain": "$6\\ \\mathrm{mg}=6\\times10^{-3}\\ \\mathrm{g}$，溶液 $2\\ \\mathrm{kg}=2000\\ \\mathrm{g}$，$\\frac{6\\times10^{-3}}{2000}\\times10^6=3\\ \\mathrm{ppm}$（也就是每 1 kg 溶液含 3 mg）。其他選項：30 ppm、0.3 ppm、0.003 ppm 都是小數點位置算錯。答案是 3 ppm。",
+      "codes": [
+        "Jb-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "s8-04-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "稀釋計算",
+      "q": "取濃度 20% 的糖水 100 g，加入 100 g 的水攪拌均勻，所得糖水的濃度為何？",
+      "choices": [
+        "5%",
+        "10%",
+        "15%",
+        "20%"
+      ],
+      "answer": 1,
+      "explain": "溶質質量不變：$100\\times20\\%=20\\ \\mathrm{g}$，加水後溶液 $200\\ \\mathrm{g}$，濃度＝$\\frac{20}{200}=10\\%$。其他選項：5% 把溶質也減半兩次；15% 是亂猜的中間值；20% 是忘了加水會使濃度變小。答案是 10%。",
+      "codes": [
+        "Jb-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "s8-04-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "混合濃度計算",
+      "q": "將濃度 10% 的食鹽水 200 g 與濃度 20% 的食鹽水 300 g 混合，所得溶液的濃度為何？",
+      "choices": [
+        "15%",
+        "12%",
+        "18%",
+        "16%"
+      ],
+      "answer": 3,
+      "explain": "溶質總質量＝$200\\times10\\%+300\\times20\\%=20+60=80\\ \\mathrm{g}$，溶液總質量＝$500\\ \\mathrm{g}$，濃度＝$\\frac{80}{500}=16\\%$。其他選項：15% 是兩個濃度直接平均，忽略兩杯質量不同；12% 與 18% 都不等於 $\\frac{80}{500}$。答案是 16%。",
+      "codes": [
+        "Jb-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "s8-04-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "導電實驗判讀",
+      "q": "同學用相同裝置測試四杯水溶液，結果如下：\n甲：食鹽水，燈泡亮\n乙：糖水，燈泡不亮\n丙：稀鹽酸，燈泡亮\n丁：酒精水溶液，燈泡不亮\n下列推論何者正確？",
+      "choices": [
+        "甲、丙的溶質在水中解離出可自由移動的離子",
+        "乙不亮是因為糖不能溶在水中",
+        "丁不亮，表示酒精在水中解離出大量離子，只是燈泡太暗",
+        "甲、丙亮是因為溶液中有可自由移動的電子"
+      ],
+      "answer": 0,
+      "explain": "燈泡亮表示溶液中有可自由移動的離子，甲（NaCl）與丙（HCl）都是電解質，會解離。其他選項：糖水確實有糖溶在水中，只是糖是非電解質，不解離；酒精也是非電解質，水溶液中沒有離子；水溶液導電靠離子移動，不是自由電子。答案是 甲、丙的溶質在水中解離出可自由移動的離子。",
+      "codes": [
+        "Jb-Ⅳ-1",
+        "Jb-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s8-04-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "飽和溶液濃度",
+      "q": "某鹽類在 20°C 時的溶解度為 25 g（每 100 g 水最多溶解 25 g）。在 20°C 取 20 g 這種鹽放入 50 g 的水中，充分攪拌後，上層澄清溶液的重量百分濃度為何？",
+      "choices": [
+        "25%",
+        "28.6%",
+        "20%",
+        "40%"
+      ],
+      "answer": 2,
+      "explain": "50 g 的水最多溶解 $25\\times\\frac{50}{100}=12.5\\ \\mathrm{g}$，20 g 的鹽只溶了 12.5 g，其餘沉在底部。溶液是飽和溶液，質量 $=50+12.5=62.5\\ \\mathrm{g}$，濃度＝$\\frac{12.5}{62.5}=20\\%$（也可用 $\\frac{25}{125}=20\\%$）。其他選項：40% 是 $\\frac{20}{50}$，把沒溶解的鹽也算進去且分母用水；28.6% 是 $\\frac{20}{70}$，把沒溶解的鹽算進溶質與溶液；25% 是溶解度的數字，分母誤用水量 100 g。答案是 20%。",
+      "codes": [
+        "Jb-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "s8-04-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "溶液電中性",
+      "q": "某水溶液只含 $\\mathrm{Na^+}$、$\\mathrm{Mg^{2+}}$ 與 $\\mathrm{Cl^-}$ 三種離子。已知溶液呈電中性，其中 $\\mathrm{Na^+}$ 有 100 個、$\\mathrm{Mg^{2+}}$ 有 50 個，則 $\\mathrm{Cl^-}$ 應有幾個？",
+      "choices": [
+        "100 個",
+        "200 個",
+        "150 個",
+        "300 個"
+      ],
+      "answer": 1,
+      "explain": "電中性：正電荷總數＝負電荷總數。正電荷＝$100\\times1+50\\times2=200$，每個 $\\mathrm{Cl^-}$ 帶 1 個負電荷，所以需要 200 個。其他選項：100 個只平衡了 $\\mathrm{Na^+}$；150 個是把離子個數相加（$100+50$），忘了 $\\mathrm{Mg^{2+}}$ 帶 2 個正電荷；300 個多算了。答案是 200 個。",
+      "codes": [
+        "Jb-Ⅳ-2"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年自然科第 36 題",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view",
+        "note": "考點：重量百分濃度 計算比值（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年自然科第 11 題",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view",
+        "note": "考點：ppm 濃度概念（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年自然科第 32 題",
+        "url": "https://drive.google.com/file/d/1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR/view",
+        "note": "考點：安賽蜜濃度換算 尿液量（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「溶液濃度」",
+      "url": "https://www.junyiacademy.org/search?q=%E6%BA%B6%E6%B6%B2%E6%BF%83%E5%BA%A6"
+    },
+    {
+      "label": "均一教育平台：搜尋「電解質」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%9B%BB%E8%A7%A3%E8%B3%AA"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

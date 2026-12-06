@@ -1,0 +1,293 @@
+{
+  "id": "s8-08",
+  "subject": "science",
+  "grade": 8,
+  "order": 8,
+  "title": "壓力、浮力與大氣壓力",
+  "codes": [
+    {
+      "code": "Eb-Ⅳ-5",
+      "text": "壓力的定義與帕斯卡原理。"
+    },
+    {
+      "code": "Eb-Ⅳ-6",
+      "text": "物體在靜止液體中所受浮力，等於排開液體的重量。"
+    },
+    {
+      "code": "Ec-Ⅳ-1",
+      "text": "大氣壓力是因為大氣層中空氣的重量所造成。"
+    },
+    {
+      "code": "Ec-Ⅳ-2",
+      "text": "定溫下，定量氣體在密閉容器內，其壓力與體積的定性關係。"
+    }
+  ],
+  "intro": "這個單元學壓力、帕斯卡原理、浮力、大氣壓力，以及定溫下氣體壓力與體積的關係。會考常考壓力計算、油壓機、浮力與沈浮判斷，以及托里切利實驗的觀念。",
+  "sections": [
+    {
+      "title": "壓力",
+      "points": [
+        "壓力是單位面積所受的垂直作用力：$P=\\frac{F}{A}$，單位是帕（$\\mathrm{Pa}$），$1\\ \\mathrm{Pa}=1\\ \\mathrm{N/m^2}$。",
+        "受力面積相同，力愈大壓力愈大；力相同，接觸面積愈小，壓力愈大（刀刃、圖釘）。",
+        "要減小壓力就要增大受力面積，例如滑雪板、寬履帶。",
+        "重量 $W=mg$（本單元取 $g=10\\ \\mathrm{N/kg}$）；物體靜止在水平面上時，對面的垂直作用力才等於物體的重量。",
+        "迷思：壓力和重量不同，同一物體平放、立放，重量相同但壓力不同。"
+      ]
+    },
+    {
+      "title": "液體壓力與帕斯卡原理",
+      "points": [
+        "靜止液體內部的壓力隨深度增加而變大，同一深度各方向的壓力相等，與容器形狀無關；$P=\\rho gh$。",
+        "帕斯卡原理：密閉容器內的靜止液體，某處增加的壓力會等值傳到液體的各個部分。",
+        "油壓機利用此原理：$\\frac{F_1}{A_1}=\\frac{F_2}{A_2}$，小活塞施小力，大活塞可得到大力。",
+        "油壓機雖然省力，但小活塞需移動較長的距離，並沒有省功。"
+      ],
+      "svg": "<svg viewBox=\"0 0 360 155\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,80 90,80 90,110 200,110 200,80 320,80 320,140 50,140\" class=\"soft\" stroke=\"none\"/><path d=\"M50 50 V140 H320 V50\" stroke-width=\"2.5\"/><path d=\"M90 50 V110 H200 V50\" stroke-width=\"2.5\"/><rect x=\"52\" y=\"68\" width=\"36\" height=\"10\" class=\"soft2\" stroke-width=\"2\"/><rect x=\"202\" y=\"68\" width=\"116\" height=\"10\" class=\"soft2\" stroke-width=\"2\"/><line x1=\"70\" y1=\"28\" x2=\"70.0\" y2=\"56.0\" class=\"hl\" stroke-width=\"3\"/><polygon points=\"70,64 66.4,56.0 73.6,56.0\" class=\"hl\" fill=\"currentColor\" stroke=\"none\"/><text x=\"70\" y=\"20\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl\" font-size=\"13\">F1</text><line x1=\"260\" y1=\"64\" x2=\"260.0\" y2=\"36.0\" class=\"hl2\" stroke-width=\"3\"/><polygon points=\"260,28 263.6,36.0 256.4,36.0\" class=\"hl2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"260\" y=\"20\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"13\">F2</text><text x=\"70\" y=\"102\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">A1</text><text x=\"260\" y=\"102\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">A2</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">密閉液體各處壓力相等</text></svg>",
+      "caption": "油壓機：密閉液體各處壓力相等，面積愈大的活塞輸出的力愈大。"
+    },
+    {
+      "title": "浮力",
+      "points": [
+        "阿基米德原理：物體在靜止液體中所受浮力，等於它排開的液體的重量，方向向上；$B=\\rho_{液}\\,g\\,V_{排}$。",
+        "物體完全浸入時，$V_{排}=V_{物}$；只有一部分浸入（漂浮）時，$V_{排}$ 等於浸在液面下的體積。",
+        "物體漂浮或懸浮時，浮力等於物體的重量；物體密度小於液體密度會浮、等於會懸浮、大於會下沉。",
+        "完全浸入後，浮力與深度無關，只與排開液體的體積和液體密度有關。",
+        "用彈簧秤吊物體放入水中，讀數＝空氣中的重量－浮力。"
+      ],
+      "svg": "<svg viewBox=\"0 0 360 182\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60,80 260,80 260,150 60,150\" class=\"soft\" stroke=\"none\"/><path d=\"M60 40 V150 H260 V40\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"80\" x2=\"260\" y2=\"80\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><rect x=\"120\" y=\"60\" width=\"80\" height=\"40\" class=\"soft2\" stroke-width=\"2\"/><line x1=\"140\" y1=\"80\" x2=\"140.0\" y2=\"36.0\" class=\"hl\" stroke-width=\"3\"/><polygon points=\"140,28 143.6,36.0 136.4,36.0\" class=\"hl\" fill=\"currentColor\" stroke=\"none\"/><text x=\"140\" y=\"20\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" class=\"hl\" font-size=\"13\">B（浮力）</text><line x1=\"180\" y1=\"80\" x2=\"180.0\" y2=\"122.0\" class=\"hl2\" stroke-width=\"3\"/><polygon points=\"180,130 176.4,122.0 183.6,122.0\" class=\"hl2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"192\" y=\"128\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"13\">W（重量）</text><text x=\"160\" y=\"172\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">漂浮時 B 與 W 大小相等</text></svg>",
+      "caption": "漂浮的物體受到向上的浮力與向下的重量，兩者平衡。"
+    },
+    {
+      "title": "大氣壓力",
+      "points": [
+        "大氣壓力是大氣層中空氣的重量造成的，各個方向都有。",
+        "托里切利實驗：管內水銀柱高約 $76\\ \\mathrm{cm}$，即 $1\\ \\mathrm{atm}=76\\ \\mathrm{cmHg}\\approx1.0\\times10^{5}\\ \\mathrm{Pa}$。",
+        "水銀柱高度只由外界大氣壓力決定，與玻璃管粗細、傾斜程度、管內水銀多少無關。",
+        "若改用水，水柱高度約 $10\\ \\mathrm{m}$，因為水比水銀輕得多。",
+        "高度愈高，空氣愈稀薄，大氣壓力愈小。吸管、吸盤都是利用大氣壓力。"
+      ]
+    },
+    {
+      "title": "氣體的壓力與體積",
+      "points": [
+        "定溫、定量的氣體，壓力與體積成反比：$P_1V_1=P_2V_2$。",
+        "體積變小，單位體積內氣體分子變多，撞擊容器壁的次數變多，壓力變大。",
+        "氣體壓力是指氣體本身的壓力；它和外界大氣壓力的差，才是活塞兩側實際差異。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "壓力公式",
+      "body": "$P=\\frac{F}{A}$，單位 $\\mathrm{Pa}=\\mathrm{N/m^2}$"
+    },
+    {
+      "name": "液體壓力",
+      "body": "$P=\\rho gh$，深度愈深壓力愈大"
+    },
+    {
+      "name": "帕斯卡原理",
+      "body": "$\\frac{F_1}{A_1}=\\frac{F_2}{A_2}$"
+    },
+    {
+      "name": "阿基米德原理",
+      "body": "浮力＝排開液體的重量"
+    },
+    {
+      "name": "浮沈判斷",
+      "body": "物體密度 < 液體密度 浮；= 懸浮；> 沉"
+    },
+    {
+      "name": "大氣壓力",
+      "body": "$1\\ \\mathrm{atm}=76\\ \\mathrm{cmHg}\\approx1.0\\times10^{5}\\ \\mathrm{Pa}$"
+    },
+    {
+      "name": "波以耳定律",
+      "body": "定溫定量：$P_1V_1=P_2V_2$"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "s8-08-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "壓力與接觸面積",
+      "q": "一塊長方體磚頭分別以平放、側放、立放三種方式放在水平地面上，哪一種放法對地面產生的壓力（$P=\\frac{F}{A}$，即單位面積所受的力）最大？",
+      "choices": [
+        "平放",
+        "側放",
+        "三種放法壓力相同",
+        "立放"
+      ],
+      "answer": 3,
+      "explain": "磚頭重量不變，對地面的垂直作用力相同，但壓力 $P=\\frac{F}{A}$，接觸面積愈小壓力愈大，立放的接觸面積最小，壓力最大。平放的面積最大，壓力最小；側放介於兩者之間；三種放法的力相同但面積不同，所以壓力並不相同。答案是 立放。",
+      "codes": [
+        "Eb-Ⅳ-5"
+      ]
+    },
+    {
+      "id": "s8-08-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "阿基米德原理",
+      "q": "物體浸在靜止的液體中所受的浮力，大小等於下列何者？",
+      "choices": [
+        "物體排開的液體的重量",
+        "物體本身的重量",
+        "容器內液體的總重量",
+        "物體的體積"
+      ],
+      "answer": 0,
+      "explain": "阿基米德原理：浮力等於物體排開的液體的重量。物體本身的重量只有在漂浮或懸浮時才等於浮力，一般情形並不成立；容器內液體的總重量與物體排開多少液體無關；體積是長度三次方的量，單位不同，不能等於力。答案是 物體排開的液體的重量。",
+      "codes": [
+        "Eb-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "s8-08-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "托里切利實驗",
+      "q": "在海平面附近做托里切利實驗，玻璃管內水銀柱的高度約為多少？",
+      "choices": [
+        "約 7.6 cm",
+        "約 760 cm",
+        "約 76 cm",
+        "約 10 m"
+      ],
+      "answer": 2,
+      "explain": "標準大氣壓力等於 $76\\ \\mathrm{cmHg}$，所以水銀柱高約 76 cm。7.6 cm 與 760 cm 差了 10 倍；約 10 m 是改用水做同樣的實驗時水柱的高度，水銀密度大，柱高不會那麼高。答案是 約 76 cm。",
+      "codes": [
+        "Ec-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "s8-08-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "壓力計算",
+      "q": "一位質量 60 kg 的同學雙腳站立在水平地面上，兩腳與地面接觸的總面積為 $0.04\\ \\mathrm{m^2}$。取 $g=10\\ \\mathrm{N/kg}$，他對地面的壓力為多少帕（$\\mathrm{Pa}$）？",
+      "choices": [
+        "$24\\ \\mathrm{Pa}$",
+        "$15000\\ \\mathrm{Pa}$",
+        "$1500\\ \\mathrm{Pa}$",
+        "$30000\\ \\mathrm{Pa}$"
+      ],
+      "answer": 1,
+      "explain": "重量 $F=mg=60\\times10=600\\ \\mathrm{N}$，壓力 $P=\\frac{F}{A}=\\frac{600}{0.04}=15000\\ \\mathrm{Pa}$。$24$ 是把力與面積相乘；$1500$ 是直接用質量 60 代入，沒有換成重量；$30000$ 是誤用 $0.02\\ \\mathrm{m^2}$ 當作面積。答案是 $15000\\ \\mathrm{Pa}$。",
+      "codes": [
+        "Eb-Ⅳ-5"
+      ]
+    },
+    {
+      "id": "s8-08-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "帕斯卡原理計算",
+      "q": "油壓機的小活塞面積為 $10\\ \\mathrm{cm^2}$，大活塞面積為 $200\\ \\mathrm{cm^2}$。在小活塞上施力 $50\\ \\mathrm{N}$，大活塞最多可以產生多大的向上力？",
+      "choices": [
+        "$2.5\\ \\mathrm{N}$",
+        "$1000\\ \\mathrm{N}$",
+        "$250\\ \\mathrm{N}$",
+        "$500\\ \\mathrm{N}$"
+      ],
+      "answer": 1,
+      "explain": "壓力相等：$\\frac{F_1}{A_1}=\\frac{F_2}{A_2}$，$\\frac{50}{10}=\\frac{F_2}{200}$，$F_2=1000\\ \\mathrm{N}$。$2.5\\ \\mathrm{N}$ 是把面積比顛倒（$50\\times\\frac{10}{200}$）；$250\\ \\mathrm{N}$ 是把 50 與 200 相加；$500\\ \\mathrm{N}$ 是 $50\\times10$，用了小活塞的面積而不是面積比。答案是 $1000\\ \\mathrm{N}$。",
+      "codes": [
+        "Eb-Ⅳ-5"
+      ]
+    },
+    {
+      "id": "s8-08-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "浮力求體積",
+      "q": "一個物體在空氣中用彈簧秤測得重 $5\\ \\mathrm{N}$，完全浸入水中後，彈簧秤讀數變為 $3\\ \\mathrm{N}$。水的密度為 $1\\ \\mathrm{g/cm^3}$，取 $g=10\\ \\mathrm{N/kg}$，物體的體積為多少？",
+      "choices": [
+        "$100\\ \\mathrm{cm^3}$",
+        "$300\\ \\mathrm{cm^3}$",
+        "$500\\ \\mathrm{cm^3}$",
+        "$200\\ \\mathrm{cm^3}$"
+      ],
+      "answer": 3,
+      "explain": "浮力 $B=5-3=2\\ \\mathrm{N}$，排開水的重量為 $2\\ \\mathrm{N}$，質量 $0.2\\ \\mathrm{kg}=200\\ \\mathrm{g}$，水密度 $1\\ \\mathrm{g/cm^3}$，所以排開水的體積為 $200\\ \\mathrm{cm^3}$；完全浸入時物體體積等於排開水的體積。$300\\ \\mathrm{cm^3}$ 是用讀數 $3\\ \\mathrm{N}$ 換算；$500\\ \\mathrm{cm^3}$ 是用空氣中的重量 $5\\ \\mathrm{N}$ 換算；$100\\ \\mathrm{cm^3}$ 對應浮力 $1\\ \\mathrm{N}$，不合。答案是 $200\\ \\mathrm{cm^3}$。",
+      "codes": [
+        "Eb-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "s8-08-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "漂浮物密度",
+      "q": "一塊體積為 $100\\ \\mathrm{cm^3}$ 的均勻木塊漂浮在水面上，水面下的體積為 $60\\ \\mathrm{cm^3}$。水的密度為 $1\\ \\mathrm{g/cm^3}$，木塊的密度為多少？",
+      "choices": [
+        "$0.6\\ \\mathrm{g/cm^3}$",
+        "$0.4\\ \\mathrm{g/cm^3}$",
+        "$1.0\\ \\mathrm{g/cm^3}$",
+        "$1.6\\ \\mathrm{g/cm^3}$"
+      ],
+      "answer": 0,
+      "explain": "漂浮時浮力等於重量：$\\rho_{水}gV_{排}=\\rho_{木}gV_{木}$，所以 $\\rho_{木}=1\\times\\frac{60}{100}=0.6\\ \\mathrm{g/cm^3}$。$0.4$ 是用露出水面的體積（40）算的；$1.0$ 是水的密度，若木塊密度等於水會懸浮而非只浸入 60%；$1.6$ 是 $1+0.6$，沒有物理依據，且密度大於水的物體會下沉，不可能漂浮。答案是 $0.6\\ \\mathrm{g/cm^3}$。",
+      "codes": [
+        "Eb-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "s8-08-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "波以耳定律應用",
+      "q": "定溫下，一個針筒內密閉了 $60\\ \\mathrm{mL}$ 的空氣，壓力等於外界大氣壓力 $1\\ \\mathrm{atm}$。將活塞推入，使空氣體積變為 $20\\ \\mathrm{mL}$（溫度不變）。此時筒內氣體的壓力比外界大氣壓力多了多少？",
+      "choices": [
+        "$3\\ \\mathrm{atm}$",
+        "$1\\ \\mathrm{atm}$",
+        "$2\\ \\mathrm{atm}$",
+        "$\\frac{1}{3}\\ \\mathrm{atm}$"
+      ],
+      "answer": 2,
+      "explain": "定溫定量時 $P_1V_1=P_2V_2$：$1\\times60=P_2\\times20$，$P_2=3\\ \\mathrm{atm}$。外界是 $1\\ \\mathrm{atm}$，所以多了 $3-1=2\\ \\mathrm{atm}$。$3\\ \\mathrm{atm}$ 是筒內的總壓力，題目問的是比外界多出的量；$1\\ \\mathrm{atm}$ 是外界大氣壓力本身；$\\frac{1}{3}\\ \\mathrm{atm}$ 是把壓力與體積當成正比（$1\\times\\frac{20}{60}$）。答案是 $2\\ \\mathrm{atm}$。",
+      "codes": [
+        "Ec-Ⅳ-2"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年自然科第 32 題",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view",
+        "note": "考點：截去木塊 壓力與受力面積（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年自然科第 33 題",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view",
+        "note": "考點：陶瓷碗浮沉 水面高度 浮力（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年自然科第 16 題",
+        "url": "https://drive.google.com/file/d/1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR/view",
+        "note": "考點：psi 單位判斷為壓力（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年自然科第 34 題",
+        "url": "https://drive.google.com/file/d/1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR/view",
+        "note": "考點：浮力 沉浮 體積比較（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「壓力與浮力」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%A3%93%E5%8A%9B%E8%88%87%E6%B5%AE%E5%8A%9B"
+    },
+    {
+      "label": "均一教育平台：搜尋「大氣壓力」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%A4%A7%E6%B0%A3%E5%A3%93%E5%8A%9B"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

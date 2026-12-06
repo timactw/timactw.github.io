@@ -1,0 +1,256 @@
+{
+  "id": "s7-03",
+  "subject": "science",
+  "grade": 7,
+  "order": 3,
+  "title": "細胞與生物體的組成層次",
+  "codes": [
+    {
+      "code": "Fc-Ⅳ-2",
+      "text": "組成生物體的基本層次是細胞，而細胞則由醣類、蛋白質及脂質等分子所組成，這些分子則由更小的粒子所組成。"
+    }
+  ],
+  "intro": "這單元在學細胞的構造與功能、用顯微鏡觀察細胞，以及生物體由細胞到個體的層次。會考常考動植物細胞比較、顯微鏡倍率與視野的變化、組織器官系統的辨認。",
+  "sections": [
+    {
+      "title": "細胞的構造",
+      "points": [
+        "**細胞膜**：包住細胞內容物，控制物質進出。**細胞質**：細胞膜內、細胞核外的膠狀物質，許多反應在此進行。",
+        "**細胞核**：含有遺傳物質，控制細胞的活動。**粒線體**：進行呼吸作用、釋放能量。",
+        "植物細胞才有（動物細胞通常沒有）：**細胞壁**（支持、保護）、**葉綠體**（行光合作用）、大型**液胞**（儲存水分與物質）。",
+        "常見迷思：不是所有植物細胞都有葉綠體，例如洋蔥表皮細胞和根的細胞就沒有；細胞壁在細胞膜之外，兩者不同。",
+        "細菌的細胞沒有細胞核（原核細胞），這和動物、植物細胞不同。",
+        "細胞由醣類、蛋白質、脂質、水等分子組成，其中水的含量最多。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 215\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"95\" cy=\"100\" rx=\"70\" ry=\"55\"/><circle cx=\"85\" cy=\"92\" r=\"16\" class=\"soft\"/><ellipse cx=\"122\" cy=\"122\" rx=\"11\" ry=\"6\" class=\"soft2\"/><text x=\"55\" y=\"138\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\">細胞質</text><line x1=\"55\" y1=\"24\" x2=\"78\" y2=\"78\" stroke-width=\"1.5\"/><text x=\"55\" y=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">細胞核</text><line x1=\"150\" y1=\"24\" x2=\"146\" y2=\"68\" stroke-width=\"1.5\"/><text x=\"150\" y=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">細胞膜</text><line x1=\"125\" y1=\"128\" x2=\"130\" y2=\"164\" stroke-width=\"1.5\"/><text x=\"130\" y=\"180\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">粒線體</text><text x=\"95\" y=\"208\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">動物細胞</text><rect x=\"230\" y=\"40\" width=\"170\" height=\"120\" rx=\"10\" class=\"hl\" stroke-width=\"4\"/><rect x=\"236\" y=\"46\" width=\"158\" height=\"108\" rx=\"7\"/><ellipse cx=\"318\" cy=\"100\" rx=\"40\" ry=\"28\" class=\"soft\"/><circle cx=\"262\" cy=\"72\" r=\"12\" class=\"soft2\"/><ellipse cx=\"370\" cy=\"68\" rx=\"13\" ry=\"8\" class=\"soft2\"/><ellipse cx=\"368\" cy=\"136\" rx=\"13\" ry=\"8\" class=\"soft2\"/><line x1=\"250\" y1=\"24\" x2=\"252\" y2=\"40\" stroke-width=\"1.5\"/><text x=\"250\" y=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">細胞壁</text><line x1=\"370\" y1=\"24\" x2=\"370\" y2=\"58\" stroke-width=\"1.5\"/><text x=\"370\" y=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">葉綠體</text><line x1=\"252\" y1=\"166\" x2=\"260\" y2=\"86\" stroke-width=\"1.5\"/><text x=\"252\" y=\"180\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">細胞核</text><line x1=\"330\" y1=\"166\" x2=\"322\" y2=\"126\" stroke-width=\"1.5\"/><text x=\"330\" y=\"180\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">大液胞</text><text x=\"315\" y=\"208\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">植物細胞</text></svg>",
+      "caption": "動物細胞與植物細胞的比較（植物細胞多了細胞壁、葉綠體與大液胞）。"
+    },
+    {
+      "title": "顯微鏡的使用",
+      "points": [
+        "總放大倍率 = 目鏡倍率 × 物鏡倍率。例：目鏡 10×、物鏡 40×，總放大 400 倍。",
+        "先用低倍物鏡找到物像，再換高倍；高倍時只能用細調節輪對焦。",
+        "看到的物像上下左右都顛倒：物像偏右上方，玻片就要往右上方移，才能把它移到中央。",
+        "低倍換成高倍：物像變大、視野範圍變小、看到的細胞數變少、視野變暗。",
+        "製作洋蔥表皮玻片：撕下薄表皮、鋪平、滴染劑（如碘液）使細胞核更清楚，蓋玻片要由一側慢慢放下，避免產生氣泡。",
+        "口腔皮膜細胞：用牙籤刮下口腔內壁的細胞，同樣染色後觀察；它是動物細胞，沒有細胞壁。"
+      ]
+    },
+    {
+      "title": "生物體的組成層次",
+      "points": [
+        "動物：細胞 → 組織 → 器官 → 系統 → 個體；植物：細胞 → 組織 → 器官 → 個體（沒有系統這一層）。",
+        "**組織**：形態相似、功能相同的細胞聚在一起（如肌肉組織）；**器官**：由數種組織組成，有特定功能（如心臟、胃、葉）；**系統**：數個器官合作完成一項生理工作（如循環系統）。",
+        "動物的四大基本組織：上皮組織、結締組織、肌肉組織、神經組織。",
+        "單細胞生物（如草履蟲、酵母菌）一個細胞就是一個完整的個體，沒有組織、器官、系統的分工。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 115\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"19\" y=\"10\" width=\"62\" height=\"34\" rx=\"5\" class=\"soft\"/><text x=\"50\" y=\"33\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">細胞</text><line x1=\"83\" y1=\"27\" x2=\"97\" y2=\"27\"/><path d=\"M92 22 L97 27 L92 32\"/><text x=\"50\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">肌肉細胞</text><text x=\"50\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">保衛細胞</text><rect x=\"99\" y=\"10\" width=\"62\" height=\"34\" rx=\"5\" class=\"soft\"/><text x=\"130\" y=\"33\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">組織</text><line x1=\"163\" y1=\"27\" x2=\"177\" y2=\"27\"/><path d=\"M172 22 L177 27 L172 32\"/><text x=\"130\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">肌肉組織</text><text x=\"130\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">表皮組織</text><rect x=\"179\" y=\"10\" width=\"62\" height=\"34\" rx=\"5\" class=\"soft\"/><text x=\"210\" y=\"33\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">器官</text><line x1=\"243\" y1=\"27\" x2=\"257\" y2=\"27\"/><path d=\"M252 22 L257 27 L252 32\"/><text x=\"210\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">心臟</text><text x=\"210\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">葉</text><rect x=\"259\" y=\"10\" width=\"62\" height=\"34\" rx=\"5\" class=\"soft\"/><text x=\"290\" y=\"33\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">系統</text><line x1=\"323\" y1=\"27\" x2=\"337\" y2=\"27\"/><path d=\"M332 22 L337 27 L332 32\"/><text x=\"290\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">循環系統</text><text x=\"290\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">（沒有）</text><rect x=\"339\" y=\"10\" width=\"62\" height=\"34\" rx=\"5\" class=\"soft\"/><text x=\"370\" y=\"33\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">個體</text><text x=\"370\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">人體</text><text x=\"370\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" stroke=\"none\" fill=\"currentColor\">玫瑰</text></svg>",
+      "caption": "上排：人體的例子；下排：植物的例子（植物沒有系統）。"
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "細胞核",
+      "body": "含遺傳物質，控制細胞活動"
+    },
+    {
+      "name": "粒線體",
+      "body": "進行呼吸作用，釋放能量"
+    },
+    {
+      "name": "植物細胞特有",
+      "body": "細胞壁、葉綠體、大液胞"
+    },
+    {
+      "name": "總放大倍率",
+      "body": "目鏡倍率 × 物鏡倍率"
+    },
+    {
+      "name": "動物體層次",
+      "body": "細胞 → 組織 → 器官 → 系統 → 個體"
+    },
+    {
+      "name": "植物體層次",
+      "body": "細胞 → 組織 → 器官 → 個體"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "s7-03-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "植物細胞特有構造",
+      "q": "下列哪一種構造，通常只有植物細胞才有、動物細胞沒有？",
+      "choices": [
+        "細胞膜",
+        "細胞核",
+        "粒線體",
+        "葉綠體"
+      ],
+      "answer": 3,
+      "explain": "葉綠體是行光合作用的構造，動物細胞沒有。細胞膜、細胞核、粒線體在動物細胞與植物細胞中都有。答案是葉綠體。",
+      "codes": [
+        "Fc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s7-03-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "細胞核功能",
+      "q": "細胞核的主要功能是下列何者？",
+      "choices": [
+        "進行光合作用製造養分",
+        "含有遺傳物質，控制細胞的活動",
+        "進行呼吸作用釋放能量",
+        "控制物質進出細胞"
+      ],
+      "answer": 1,
+      "explain": "細胞核含有遺傳物質，並控制細胞的活動。進行光合作用的是葉綠體；進行呼吸作用的是粒線體；控制物質進出的是細胞膜。答案是含有遺傳物質，控制細胞的活動。",
+      "codes": [
+        "Fc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s7-03-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "組成層次",
+      "q": "人體的胃是由多種組織組成、具有消化功能的構造，它屬於哪一個組成層次？",
+      "choices": [
+        "組織",
+        "系統",
+        "器官",
+        "個體"
+      ],
+      "answer": 2,
+      "explain": "由數種組織構成、有特定功能的構造是器官，胃就是器官。組織是形態功能相似的細胞群；系統由多個器官合作組成（如消化系統）；個體是整個生物。答案是器官。",
+      "codes": [
+        "Fc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s7-03-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "總放大倍率",
+      "q": "某細胞實際長度是 0.05 mm。用目鏡 10×、物鏡 40× 的顯微鏡觀察，細胞在視野中被放大後的像大約有多長？",
+      "choices": [
+        "20 mm",
+        "2 mm",
+        "2.5 mm",
+        "0.5 mm"
+      ],
+      "answer": 0,
+      "explain": "總放大倍率 = $10\\times40=400$ 倍，像長 = $0.05\\times400=20$ mm。2 mm 是只乘了物鏡 40 倍而漏掉目鏡；2.5 mm 是把兩個倍率相加（50 倍）；0.5 mm 是只乘了目鏡 10 倍。答案是 20 mm。",
+      "codes": [
+        "Fc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s7-03-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "移動玻片方向",
+      "q": "用顯微鏡觀察時，發現想看的細胞位在視野的右上方。要把它移到視野正中央，玻片應該往哪個方向移動？",
+      "choices": [
+        "往左下方移動",
+        "往右上方移動",
+        "往右下方移動",
+        "往左上方移動"
+      ],
+      "answer": 1,
+      "explain": "顯微鏡看到的物像上下左右都顛倒，但物像偏哪一邊，玻片就往同一個方向移動才能把它移回中央，所以往右上方移。往左下方會使物像更偏右上；往右下或左上移動只修正了一個方向，物像仍然偏離中央。答案是往右上方移動。",
+      "codes": [
+        "Fc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s7-03-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "植物與動物細胞比較",
+      "q": "同學用顯微鏡分別觀察洋蔥表皮細胞與人類口腔皮膜細胞。下列敘述何者正確？",
+      "choices": [
+        "洋蔥表皮細胞含有葉綠體，所以呈綠色",
+        "口腔皮膜細胞沒有細胞核",
+        "兩種細胞都沒有細胞膜",
+        "洋蔥表皮細胞有細胞壁，口腔皮膜細胞沒有細胞壁"
+      ],
+      "answer": 3,
+      "explain": "植物細胞有細胞壁，動物細胞（口腔皮膜細胞）沒有。洋蔥表皮細胞位於不見光的部位，沒有葉綠體；口腔皮膜細胞有細胞核（染色後明顯）；兩者都有細胞膜。答案是洋蔥表皮細胞有細胞壁，口腔皮膜細胞沒有細胞壁。",
+      "codes": [
+        "Fc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s7-03-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "單細胞生物層次",
+      "q": "草履蟲是單細胞生物。比較草履蟲與一棵玫瑰樹的組成，下列哪一項敘述正確？",
+      "choices": [
+        "草履蟲一個細胞就是一個個體，不需要組織、器官等分工層次",
+        "草履蟲由多種組織組成器官，再由器官組成個體",
+        "玫瑰樹的組成層次與動物相同，也有系統這一層",
+        "兩者都由組織直接組成個體，不需要細胞這一層"
+      ],
+      "answer": 0,
+      "explain": "單細胞生物只有一個細胞，這個細胞就能完成所有生命活動，沒有組織、器官。玫瑰樹是植物，層次為細胞、組織、器官、個體，沒有系統。細胞是生物最基本的組成單位，任何生物的組成都包含細胞這一層。答案是草履蟲一個細胞就是一個個體，不需要組織、器官等分工層次。",
+      "codes": [
+        "Fc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "s7-03-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "倍率與視野",
+      "q": "用總放大倍率 100 倍觀察時，視野的直徑為 1600 微米，剛好一排排列了 20 個相同大小的細胞。換成總放大倍率 400 倍後，視野直徑會變成原來的 $\\frac{1}{4}$，同一排大約可以看到幾個細胞？",
+      "choices": [
+        "80 個",
+        "20 個",
+        "5 個",
+        "10 個"
+      ],
+      "answer": 2,
+      "explain": "100 倍時每個細胞約 $1600\\div20=80$ 微米。400 倍時視野直徑為 $1600\\div4=400$ 微米，細胞大小不變，所以可看到 $400\\div80=5$ 個。80 是把數量乘 4（誤認倍率越大看到越多）；20 是以為數量不變；10 是只縮小一半。答案是 5 個。",
+      "codes": [
+        "Fc-Ⅳ-2"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年自然科第 6 題",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view",
+        "note": "考點：斑馬魚 細胞大小比較（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年自然科第 27 題",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view",
+        "note": "考點：古今複式顯微鏡構造功能（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年自然科第 9 題",
+        "url": "https://drive.google.com/file/d/1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR/view",
+        "note": "考點：鹽醃高麗菜細胞滲透失水（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「細胞構造」",
+      "url": "https://www.junyiacademy.org/search?q=%E7%B4%B0%E8%83%9E%E6%A7%8B%E9%80%A0"
+    },
+    {
+      "label": "均一教育平台：搜尋「顯微鏡」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%A1%AF%E5%BE%AE%E9%8F%A1"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "s8-07",
+  "subject": "science",
+  "grade": 8,
+  "order": 7,
+  "title": "光學",
+  "codes": [
+    {
+      "code": "Ka-Ⅳ-6",
+      "text": "由針孔成像、影子實驗驗證與說明光的直進性。"
+    },
+    {
+      "code": "Ka-Ⅳ-7",
+      "text": "光速的大小和影響光速的因素。"
+    },
+    {
+      "code": "Ka-Ⅳ-8",
+      "text": "透過實驗探討光的反射與折射規律。"
+    },
+    {
+      "code": "Ka-Ⅳ-9",
+      "text": "生活中有許多運用光學原理的實例或儀器，例如：透鏡、面鏡、眼睛、眼鏡及顯微鏡等。"
+    },
+    {
+      "code": "Ka-Ⅳ-10",
+      "text": "陽光經過三稜鏡可以分散成各種色光。"
+    },
+    {
+      "code": "Ka-Ⅳ-11",
+      "text": "物體的顏色是光選擇性反射的結果。"
+    }
+  ],
+  "intro": "這個單元學光的直進、反射、折射、透鏡成像與色光。會考常考反射角計算、凸透鏡成像位置與性質、折射生活現象，以及物體顏色的判斷。",
+  "sections": [
+    {
+      "title": "光的直進與影",
+      "points": [
+        "光在均勻介質中沿直線前進；影子、日食月食、針孔成像都是光直進的證據。",
+        "光在真空中的速率約為 $3\\times10^{8}\\ \\mathrm{m/s}$，是目前已知最快的速率；在水、玻璃中比在空氣中慢。",
+        "針孔成像：小孔使光線各走直線，成像為倒立的實像；孔愈小像愈清楚，物體離孔愈近像愈大。",
+        "影子是光被不透明物體擋住後，後方出現的暗區。"
+      ]
+    },
+    {
+      "title": "反射與平面鏡",
+      "points": [
+        "反射定律：入射角等於反射角；入射光、反射光與法線在同一平面上。",
+        "入射角、反射角是光線與「法線」的夾角，不是與鏡面的夾角（這是常見迷思）。",
+        "平面鏡成像：正立的虛像，像與物大小相同，像到鏡面的距離等於物到鏡面的距離，左右相反。",
+        "粗糙表面上的反射叫漫反射，每一條光線仍遵守反射定律。"
+      ],
+      "svg": "<svg viewBox=\"0 0 360 165\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"40\" y1=\"130\" x2=\"320\" y2=\"130\" stroke-width=\"4\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"130\" stroke-dasharray=\"5 4\" stroke-width=\"1.5\"/><line x1=\"96\" y1=\"30\" x2=\"174.2\" y2=\"123.1\" class=\"hl\" stroke-width=\"3\"/><polygon points=\"180,130 171.1,125.7 177.3,120.5\" class=\"hl\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"180\" y1=\"130\" x2=\"258.2\" y2=\"36.9\" class=\"hl2\" stroke-width=\"3\"/><polygon points=\"264,30 261.3,39.5 255.1,34.3\" class=\"hl2\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M180 85 A45 45 0 0 0 151.1 95.5\" stroke-width=\"1.5\"/><path d=\"M180 85 A45 45 0 0 1 208.9 95.5\" stroke-width=\"1.5\"/><text x=\"118\" y=\"92\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">入射角</text><text x=\"242\" y=\"92\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">反射角</text><text x=\"92\" y=\"26\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" class=\"hl\" font-size=\"13\">入射光</text><text x=\"268\" y=\"26\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" class=\"hl2\" font-size=\"13\">反射光</text><text x=\"186\" y=\"24\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">法線</text><text x=\"180\" y=\"154\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">平面鏡</text></svg>",
+      "caption": "反射定律：入射角與反射角都從法線量起，兩角相等。"
+    },
+    {
+      "title": "折射",
+      "points": [
+        "光從一種介質斜射入另一種介質，速率改變，傳播方向會偏折，這個現象叫折射。",
+        "光由空氣斜射入水或玻璃：折射角小於入射角，光線偏向法線；由水或玻璃斜射入空氣則相反，偏離法線。",
+        "光垂直射入介質表面時，方向不改變。",
+        "生活例子：池水看起來比實際淺、吸管插入水中看起來像折斷。"
+      ]
+    },
+    {
+      "title": "透鏡與成像",
+      "points": [
+        "凸透鏡使平行光會聚於焦點 $F$；凹透鏡使平行光發散。焦點到透鏡的距離為焦距 $f$。",
+        "物距大於 $2f$：倒立、縮小的實像，像在 $f$ 與 $2f$ 之間（照相機）。",
+        "物距等於 $2f$：倒立、等大的實像，像距也是 $2f$。",
+        "物距在 $f$ 與 $2f$ 之間：倒立、放大的實像，像在 $2f$ 之外（投影機）。",
+        "物距等於 $f$：不成像；物距小於 $f$：正立、放大的虛像（放大鏡）。",
+        "凹透鏡永遠成正立、縮小的虛像。實像可以投在屏幕上，虛像不能。"
+      ],
+      "svg": "<svg viewBox=\"0 0 360 200\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"10\" y1=\"100\" x2=\"350\" y2=\"100\" stroke-width=\"1.5\"/><path d=\"M200 40 Q222 100 200 160 Q178 100 200 40\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"100\" x2=\"80\" y2=\"172\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><line x1=\"140\" y1=\"100\" x2=\"140\" y2=\"172\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><line x1=\"260\" y1=\"100\" x2=\"260\" y2=\"172\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><line x1=\"320\" y1=\"100\" x2=\"320\" y2=\"172\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><text x=\"80\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">2F</text><text x=\"140\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">F</text><text x=\"260\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">F</text><text x=\"320\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">2F</text><line x1=\"50\" y1=\"100\" x2=\"50.0\" y2=\"63.0\" stroke-width=\"3\"/><polygon points=\"50,55 53.6,63.0 46.4,63.0\" fill=\"currentColor\" stroke=\"none\"/><text x=\"50\" y=\"46\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">物</text><line x1=\"300\" y1=\"100\" x2=\"300.0\" y2=\"122.0\" stroke-width=\"3\"/><polygon points=\"300,130 296.4,122.0 303.6,122.0\" fill=\"currentColor\" stroke=\"none\"/><text x=\"300\" y=\"150\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">像</text><line x1=\"50\" y1=\"55\" x2=\"200\" y2=\"55\" class=\"hl\" stroke-width=\"2\"/><line x1=\"200\" y1=\"55\" x2=\"300\" y2=\"130\" class=\"hl\" stroke-width=\"2\"/><line x1=\"50\" y1=\"55\" x2=\"300\" y2=\"130\" class=\"hl2\" stroke-width=\"2\"/><text x=\"200\" y=\"28\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">凸透鏡</text></svg>",
+      "caption": "物距大於 2F 時，凸透鏡成倒立縮小實像；紅線為平行光經過焦點的光線，橘線為通過透鏡中心的光線。"
+    },
+    {
+      "title": "眼睛與色光",
+      "points": [
+        "近視眼的像成在視網膜前，用凹透鏡矯正；遠視眼的像成在視網膜後，用凸透鏡矯正。",
+        "白光通過三稜鏡會分散成紅、橙、黃、綠、藍、靛、紫等色光，這是色散；紅光偏折最小，紫光偏折最大。",
+        "色光三原色是紅、綠、藍，三色等量混合為白光。",
+        "物體的顏色是選擇性反射的結果：紅色物體主要反射紅光、吸收其他色光；白色物體反射所有色光；黑色物體幾乎吸收所有色光。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "反射定律",
+      "body": "入射角＝反射角（皆從法線量起）"
+    },
+    {
+      "name": "平面鏡成像",
+      "body": "正立虛像、等大、像距＝物距、左右相反"
+    },
+    {
+      "name": "折射方向",
+      "body": "空氣進入水或玻璃偏向法線；反之偏離法線"
+    },
+    {
+      "name": "凸透鏡成像",
+      "body": "物距 $>2f$ 倒立縮小；$=2f$ 倒立等大；$f\\sim2f$ 倒立放大；$<f$ 正立放大虛像"
+    },
+    {
+      "name": "光速",
+      "body": "真空中約 $3\\times10^{8}\\ \\mathrm{m/s}$"
+    },
+    {
+      "name": "近視與遠視",
+      "body": "近視配凹透鏡；遠視配凸透鏡"
+    },
+    {
+      "name": "物體顏色",
+      "body": "選擇性反射：只有被反射的色光進入眼睛"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "s8-07-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "針孔成像",
+      "q": "針孔成像所得到的像有什麼特性？",
+      "choices": [
+        "倒立的實像",
+        "正立的實像",
+        "倒立的虛像",
+        "正立的虛像"
+      ],
+      "answer": 0,
+      "explain": "光沿直線前進，通過小孔後上方的光線到達屏幕下方、下方的光線到達屏幕上方，所以像是倒立的；光線真的到達屏幕，是實像。「正立」與光直進的路徑不符；虛像不能呈現在屏幕上，針孔成像的像能在屏幕上看到，所以不是虛像。答案是 倒立的實像。",
+      "codes": [
+        "Ka-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "s8-07-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "反射定律",
+      "q": "一道光線以入射角 $30^\\circ$ 射向平面鏡，反射角為何？",
+      "choices": [
+        "$15^\\circ$",
+        "$60^\\circ$",
+        "$30^\\circ$",
+        "$90^\\circ$"
+      ],
+      "answer": 2,
+      "explain": "反射定律：反射角等於入射角，所以反射角是 $30^\\circ$。$60^\\circ$ 是入射光與反射光的夾角（$30^\\circ+30^\\circ$），不是反射角；$15^\\circ$ 是誤把角度取一半；$90^\\circ$ 沒有依據。答案是 $30^\\circ$。",
+      "codes": [
+        "Ka-Ⅳ-8"
+      ]
+    },
+    {
+      "id": "s8-07-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "物體的顏色",
+      "q": "在白光下，紅色蘋果看起來是紅色，主要的原因是什麼？",
+      "choices": [
+        "蘋果表面主要吸收紅光，反射其他色光",
+        "蘋果表面主要反射紅光，吸收其他色光",
+        "蘋果表面本身會發出紅光",
+        "蘋果表面把所有色光都反射"
+      ],
+      "answer": 1,
+      "explain": "物體的顏色是選擇性反射的結果：紅色蘋果主要反射紅光、吸收其他色光，所以只有紅光進入眼睛。若吸收紅光就會看到紅色以外的顏色；蘋果不是光源，不會自己發光；若所有色光都被反射，看起來會是白色。答案是 蘋果表面主要反射紅光，吸收其他色光。",
+      "codes": [
+        "Ka-Ⅳ-11"
+      ]
+    },
+    {
+      "id": "s8-07-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "反射夾角計算",
+      "q": "一道光線與平面鏡的鏡面夾 $40^\\circ$ 射入，則入射光線與反射光線之間的夾角為何？",
+      "choices": [
+        "$50^\\circ$",
+        "$80^\\circ$",
+        "$130^\\circ$",
+        "$100^\\circ$"
+      ],
+      "answer": 3,
+      "explain": "入射角是從法線量起：$90^\\circ-40^\\circ=50^\\circ$。反射角也是 $50^\\circ$，入射光與反射光的夾角為 $50^\\circ+50^\\circ=100^\\circ$。$50^\\circ$ 只是入射角；$80^\\circ$ 是把與鏡面的夾角加倍，誤用了鏡面夾角；$130^\\circ$ 是 $90^\\circ+40^\\circ$，沒有物理意義。答案是 $100^\\circ$。",
+      "codes": [
+        "Ka-Ⅳ-8"
+      ]
+    },
+    {
+      "id": "s8-07-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "凸透鏡成像計算",
+      "q": "一支高 4 cm 的蠟燭放在焦距 10 cm 的凸透鏡前 20 cm 處，在透鏡另一側的屏幕上得到清晰的像。下列何者正確？",
+      "choices": [
+        "倒立，高 4 cm，像距透鏡 20 cm",
+        "倒立，高 8 cm，像距透鏡 20 cm",
+        "正立，高 4 cm，像距透鏡 20 cm",
+        "倒立，高 2 cm，像距透鏡 10 cm"
+      ],
+      "answer": 0,
+      "explain": "焦距 $f=10\\ \\mathrm{cm}$，物距 $20\\ \\mathrm{cm}=2f$，成倒立、等大的實像，像距也是 $2f=20\\ \\mathrm{cm}$，像高等於物高 4 cm。「高 8 cm」需要物距在 $f$ 到 $2f$ 之間才會放大；「正立」是虛像的特性，但屏幕上能得到像，必為實像；「高 2 cm、像距 10 cm」是把像縮成一半，只有物距遠大於 $2f$ 才可能縮小，且像距不會等於 $f$。答案是 倒立，高 4 cm，像距透鏡 20 cm。",
+      "codes": [
+        "Ka-Ⅳ-9"
+      ]
+    },
+    {
+      "id": "s8-07-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "折射現象",
+      "q": "站在岸邊看清澈的池底，覺得池水比實際深度淺。主要原因是什麼？",
+      "choices": [
+        "光由水射入空氣時沿直線前進，所以池底的位置不變",
+        "光在水面發生反射，所以看到變淺的池底",
+        "光由水射入空氣時發生折射，眼睛逆著折射光看到的池底位置變高",
+        "光經過水發生色散，使池底看起來偏移"
+      ],
+      "answer": 2,
+      "explain": "池底反射的光從水射向空氣，在水面發生折射，折射光偏離法線；眼睛沿著折射光反向延伸去看，認為池底在較高的位置，所以池水看起來較淺。若光沿直線前進，位置就不會變；反射光是回到水中，眼睛看不到池底；色散只造成顏色分離，不是看起來變淺的主因。答案是 光由水射入空氣時發生折射，眼睛逆著折射光看到的池底位置變高。",
+      "codes": [
+        "Ka-Ⅳ-8"
+      ]
+    },
+    {
+      "id": "s8-07-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "色光與物體顏色",
+      "q": "在暗室中用純紅光照射白紙、紅紙、綠紙各一張。假設白紙能反射所有色光，紅紙只反射紅光，綠紙只反射綠光，則三張紙看起來的顏色依序是什麼？",
+      "choices": [
+        "白色、紅色、黑色",
+        "紅色、紅色、黑色",
+        "紅色、紅色、綠色",
+        "白色、紅色、綠色"
+      ],
+      "answer": 1,
+      "explain": "光源只有紅光。白紙反射所有入射的色光，但入射的只有紅光，所以反射出紅光，看起來是紅色；紅紙反射紅光，也是紅色；綠紙只反射綠光，紅光被吸收，沒有光進入眼睛，看起來是黑色。「白色」是誤以為白紙一定是白色，但沒有其他色光可反射；「綠色」是忽略綠紙吸收紅光。答案是 紅色、紅色、黑色。",
+      "codes": [
+        "Ka-Ⅳ-11",
+        "Ka-Ⅳ-10"
+      ]
+    },
+    {
+      "id": "s8-07-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "光速計算",
+      "q": "雷射光從地球射向月球，再被月球上的反射鏡反射回地球。若地月距離約 $3.9\\times10^{8}\\ \\mathrm{m}$，光速為 $3\\times10^{8}\\ \\mathrm{m/s}$，則雷射光從發出到回到地球約需多少秒？",
+      "choices": [
+        "$1.3$ 秒",
+        "$3.9$ 秒",
+        "$5.2$ 秒",
+        "$2.6$ 秒"
+      ],
+      "answer": 3,
+      "explain": "光走的路程是來回，共 $2\\times3.9\\times10^{8}=7.8\\times10^{8}\\ \\mathrm{m}$，時間 $t=\\frac{s}{v}=\\frac{7.8\\times10^{8}}{3\\times10^{8}}=2.6$ 秒。$1.3$ 秒是只算單程；$3.9$ 秒是直接把距離的係數當成秒數；$5.2$ 秒是把來回的路程又乘了一次 2。答案是 $2.6$ 秒。",
+      "codes": [
+        "Ka-Ⅳ-7"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年自然科第 5 題",
+        "url": "https://drive.google.com/file/d/1ZJNPG9Wz3zuI8UkPGUY50URejxxZYmQ8/view",
+        "note": "考點：平面鏡反射 雷射光路徑（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年自然科第 14 題",
+        "url": "https://drive.google.com/file/d/18_lHom7zYhyOoMvxHt4hKJS_CynFOoZ1/view",
+        "note": "考點：色光照射下物體顏色（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年自然科第 36 題",
+        "url": "https://drive.google.com/file/d/1lO1_3Iq62BmTHR8m29or7I8VtS8qZdDR/view",
+        "note": "考點：透鏡焦距 光線偏折（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「光的反射與折射」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%85%89%E7%9A%84%E5%8F%8D%E5%B0%84%E8%88%87%E6%8A%98%E5%B0%84"
+    },
+    {
+      "label": "均一教育平台：搜尋「透鏡成像」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%80%8F%E9%8F%A1%E6%88%90%E5%83%8F"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}
