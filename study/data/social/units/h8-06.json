@@ -1,0 +1,318 @@
+{
+  "id": "h8-06",
+  "subject": "social",
+  "grade": 8,
+  "order": 6,
+  "title": "東北亞、東南亞與南亞",
+  "codes": [
+    {
+      "code": "地 Bd-Ⅳ-1",
+      "text": "自然環境背景。"
+    },
+    {
+      "code": "地 Bd-Ⅳ-2",
+      "text": "產業與文化發展的特色。"
+    },
+    {
+      "code": "地 Bd-Ⅳ-3",
+      "text": "東北亞經濟發展的成就與挑戰。"
+    },
+    {
+      "code": "地 Be-Ⅳ-1",
+      "text": "自然環境背景。"
+    },
+    {
+      "code": "地 Be-Ⅳ-2",
+      "text": "多元文化的發展。"
+    },
+    {
+      "code": "地 Be-Ⅳ-3",
+      "text": "經濟發展與區域結盟。"
+    }
+  ],
+  "intro": "這個單元學季風亞洲的氣候，以及東北亞（日本、南韓）、東南亞與南亞的自然環境、文化與經濟。會考常考季風風向與雨量、日本的加工貿易、東協、東南亞宗教與南亞地形。",
+  "sections": [
+    {
+      "title": "季風亞洲的氣候",
+      "points": [
+        "亞洲東部與南部受季風影響很深，風向隨季節改變：夏季風從海洋吹向陸地，暖濕多雨；冬季風從陸地吹向海洋，冷乾少雨。",
+        "東亞：夏季吹東南季風，冬季吹西北季風。南亞：夏季吹西南季風（約 6 至 9 月，為雨季），冬季吹東北季風（較乾）。",
+        "氣候類型：東北亞多屬溫帶季風氣候；東南亞靠近赤道，以熱帶雨林與熱帶季風氣候為主；南亞為熱帶季風氣候，夏雨冬乾明顯。",
+        "季風雨水與稻作配合，所以季風亞洲多稻作，人口稠密；若季風強弱不穩，也容易造成水災或乾旱。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 165\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"105\" y=\"20\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">夏季（海洋吹向陸地）</text><text x=\"315\" y=\"20\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">冬季（陸地吹向海洋）</text><rect x=\"10\" y=\"60\" width=\"100\" height=\"50\" rx=\"4\" class=\"soft\"/><text x=\"60\" y=\"90\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">海洋</text><rect x=\"110\" y=\"60\" width=\"90\" height=\"50\" rx=\"4\" class=\"soft2\"/><text x=\"155\" y=\"90\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">陸地</text><line x1=\"40\" y1=\"45\" x2=\"170\" y2=\"45\" class=\"hl\"/><polygon points=\"170,45 163,40 163,50\" class=\"soft2\"/><rect x=\"220\" y=\"60\" width=\"90\" height=\"50\" rx=\"4\" class=\"soft2\"/><text x=\"265\" y=\"90\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">陸地</text><rect x=\"310\" y=\"60\" width=\"100\" height=\"50\" rx=\"4\" class=\"soft\"/><text x=\"360\" y=\"90\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">海洋</text><line x1=\"250\" y1=\"45\" x2=\"380\" y2=\"45\" class=\"hl\"/><polygon points=\"380,45 373,40 373,50\" class=\"soft2\"/><text x=\"105\" y=\"140\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">暖濕，多雨</text><text x=\"315\" y=\"140\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">冷乾，少雨</text></svg>",
+      "caption": "季風：風向隨季節改變，決定雨季與乾季。"
+    },
+    {
+      "title": "東北亞：日本與南韓",
+      "points": [
+        "日本由北海道、本州、四國、九州四大島與許多小島組成，山地丘陵廣布、平原狹小；位於環太平洋地震帶，多地震與火山，也有許多溫泉。",
+        "日本氣候屬溫帶季風氣候；冬季西北季風越過日本海帶來水氣，日本海側多雪。",
+        "日本與南韓國內資源有限，煤、石油、鐵礦等多靠進口，發展「進口原料、加工後出口製品」的加工貿易；日本工業集中在太平洋沿岸，形成東京、名古屋、大阪等工業地帶。",
+        "南韓自 1960 年代起推動出口導向工業化，被稱為「漢江奇蹟」，電子、汽車與造船等產業發展突出。",
+        "東北亞經濟成就大，但也面臨少子化與人口老化、能源與資源依賴進口、人口與產業過度集中大都市等挑戰。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 140\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"20\" width=\"110\" height=\"60\" rx=\"4\" class=\"soft\"/><text x=\"65\" y=\"45\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">進口原料</text><text x=\"65\" y=\"65\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">石油、鐵礦</text><rect x=\"155\" y=\"20\" width=\"110\" height=\"60\" rx=\"4\" class=\"soft2\"/><text x=\"210\" y=\"45\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">工廠加工</text><text x=\"210\" y=\"65\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">技術與勞力</text><rect x=\"300\" y=\"20\" width=\"110\" height=\"60\" rx=\"4\" class=\"soft\"/><text x=\"355\" y=\"45\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">出口製品</text><text x=\"355\" y=\"65\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">汽車、電子</text><line x1=\"122\" y1=\"50\" x2=\"152\" y2=\"50\" class=\"hl\"/><polygon points=\"152,50 145,45 145,55\" class=\"soft2\"/><line x1=\"267\" y1=\"50\" x2=\"297\" y2=\"50\" class=\"hl\"/><polygon points=\"297,50 290,45 290,55\" class=\"soft2\"/><text x=\"210\" y=\"115\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">資源少的日本、南韓：加工貿易（示意）</text></svg>",
+      "caption": "加工貿易：進口原料，加工後出口製品。"
+    },
+    {
+      "title": "東南亞的自然環境與多元文化",
+      "points": [
+        "東南亞分為中南半島與馬來群島：中南半島有湄公河、伊洛瓦底江、湄南河等大河與三角洲平原；馬來群島有印尼、菲律賓等島國。",
+        "赤道通過印尼，大部分地區終年高溫多雨，熱帶雨林廣布；中南半島受季風影響，有明顯的雨季與乾季。",
+        "印尼與菲律賓位於環太平洋地震帶，火山與地震多；馬六甲海峽是連接印度洋與太平洋的重要航道。",
+        "農業：三角洲與平原種稻，是重要的稻米生產地；熱帶栽培園種橡膠、棕櫚、椰子等，供出口。",
+        "文化多元：中南半島的泰國、緬甸等以佛教為主；印尼與馬來西亞以伊斯蘭教為主；菲律賓因西班牙殖民歷史，多數人信天主教。華人與印度人移民也使文化更多元。"
+      ]
+    },
+    {
+      "title": "東南亞的經濟與區域結盟",
+      "points": [
+        "新加坡位於海峽要衝，港口優良，發展轉口貿易、金融與高科技，是東南亞高度開發的城市國家。",
+        "泰國、馬來西亞、越南等國近年吸引外資設廠，發展電子與製造業，並與臺灣產業有密切往來；也有些國家仍以農業、礦產與熱帶作物出口為主，發展程度不一。",
+        "1967 年印尼、馬來西亞、菲律賓、新加坡、泰國五國成立東南亞國家協會（簡稱東協，ASEAN），目的是促進經濟、社會、文化合作與區域穩定；後來陸續有其他東南亞國家加入。",
+        "東協推動自由貿易與區域整合，但它是政府間的合作組織，並不是單一國家，也不是軍事同盟。"
+      ]
+    },
+    {
+      "title": "南亞的自然環境與文化",
+      "points": [
+        "南亞包含印度、巴基斯坦、孟加拉、斯里蘭卡、尼泊爾等國。北側有喜馬拉雅山脈，山南有恆河平原，南部是德干高原，三面環海。",
+        "恆河平原土壤肥沃、水源充足，是稻米與小麥產區，也是人口最稠密的地區之一；德干高原有玄武岩風化成的黑土，適合種棉花。",
+        "氣候屬熱帶季風：夏季西南季風帶來雨季，冬季較乾；孟加拉等低地容易有洪水與氣旋災害。",
+        "宗教與文化多元：印度以印度教為主，巴基斯坦與孟加拉以伊斯蘭教為主，斯里蘭卡以佛教為主，也有錫克教等。",
+        "經濟：農業人口多，茶（阿薩姆、斯里蘭卡）、棉花、黃麻是特色作物；印度的資訊服務業與軟體外包近年發展迅速，班加羅爾有「印度矽谷」之稱。1985 年成立南亞區域合作聯盟，推動區域合作。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 205\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"15\" width=\"380\" height=\"45\" rx=\"4\" class=\"soft2\"/><text x=\"210\" y=\"43\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">甲</text><rect x=\"20\" y=\"65\" width=\"380\" height=\"45\" rx=\"4\" class=\"soft\"/><text x=\"210\" y=\"93\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">乙</text><polygon points=\"80,115 340,115 210,185\" class=\"soft2\"/><text x=\"210\" y=\"142\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丙</text><text x=\"45\" y=\"160\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丁</text><text x=\"375\" y=\"160\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丁</text><text x=\"395\" y=\"32\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">北↑</text></svg>",
+      "caption": "南亞示意圖：北為山脈，其南是大河平原，再南為半島高原。"
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "季風",
+      "body": "夏季風海→陸（暖濕多雨）；冬季風陸→海（冷乾少雨）"
+    },
+    {
+      "name": "南亞季風",
+      "body": "夏季西南季風（約 6–9 月雨季），冬季東北季風"
+    },
+    {
+      "name": "日本地形",
+      "body": "四大島；環太平洋地震帶，多地震火山，山地多平原少"
+    },
+    {
+      "name": "加工貿易",
+      "body": "日本、南韓：進口原料、加工後出口製品"
+    },
+    {
+      "name": "東南亞範圍",
+      "body": "中南半島＋馬來群島；赤道通過印尼"
+    },
+    {
+      "name": "東南亞宗教",
+      "body": "泰國佛教為主、印尼與馬來西亞伊斯蘭教為主、菲律賓天主教為主"
+    },
+    {
+      "name": "東協",
+      "body": "1967 年成立，創始五國：印尼、馬來西亞、菲律賓、新加坡、泰國"
+    },
+    {
+      "name": "南亞地形",
+      "body": "喜馬拉雅山脈（北）、恆河平原（中）、德干高原（南）"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "h8-06-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "夏季風特色",
+      "q": "亞洲東部與南部的夏季風，有下列何種特色？",
+      "choices": [
+        "從陸地吹向海洋，寒冷乾燥",
+        "從北極吹向赤道，氣溫很低",
+        "只在沙漠地區出現，帶來沙塵暴",
+        "從海洋吹向陸地，暖濕多雨"
+      ],
+      "answer": 3,
+      "explain": "夏季陸地升溫快，氣壓低，海洋氣壓較高，風從海洋吹向陸地，帶來大量水氣與降雨。從陸地吹向海洋、寒冷乾燥的是冬季風；風向不是來自北極；季風是大範圍的季節性風向變化，不限於沙漠。答案是 從海洋吹向陸地，暖濕多雨。",
+      "codes": [
+        "地 Bd-Ⅳ-1",
+        "地 Be-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-06-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "日本自然環境",
+      "q": "日本多地震與火山，最主要的原因是下列何者？",
+      "choices": [
+        "位於赤道附近，終年高溫",
+        "位於環太平洋地震帶上，板塊交界活動頻繁",
+        "位於歐亞大陸內陸，離海很遠",
+        "位於沙漠邊緣，降水稀少"
+      ],
+      "answer": 1,
+      "explain": "日本列島位在環太平洋地震帶，是板塊交界處，地殼活動頻繁，火山與地震多。位於赤道附近會影響氣溫，與地震無關；日本是島國，不在內陸；沙漠邊緣會影響降水，也與地震無關。答案是 位於環太平洋地震帶上，板塊交界活動頻繁。",
+      "codes": [
+        "地 Bd-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-06-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "東協",
+      "q": "東南亞國家協會（東協）成立的主要目的為何？",
+      "choices": [
+        "組成聯合軍隊，建立共同的軍事同盟",
+        "取消各國政府，成立單一的東南亞國家",
+        "促進會員國的經濟、社會與文化合作，維持區域穩定",
+        "禁止會員國與區域外國家進行貿易"
+      ],
+      "answer": 2,
+      "explain": "東協是東南亞國家的政府間合作組織，目標是促進經濟、社會、文化合作與區域穩定。組成單一軍隊、取消各國政府，都不是東協的性質；禁止與區域外貿易與東協推動自由貿易、對外開放的方向相反。答案是 促進會員國的經濟、社會與文化合作，維持區域穩定。",
+      "codes": [
+        "地 Be-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "h8-06-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "氣候資料判讀",
+      "q": "下表為四地各月降水量（單位：毫米，1 月至 12 月）。哪一地的降水型態最符合南亞「夏季西南季風帶來雨季，冬季乾燥」的特徵？\n甲：2、1、3、8、20、520、610、480、330、50、10、3\n乙：200、210、220、230、200、150、160、170、200、220、230、210\n丙：5、4、6、3、2、1、1、2、3、4、5、6\n丁：120、100、90、50、20、5、3、4、20、60、100、130",
+      "choices": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "answer": 0,
+      "explain": "季風雨季集中在夏季 6 至 9 月，冬季雨量極少。甲 6 至 9 月雨量都在 300 毫米以上，其餘月份很少，符合。乙各月都很多，屬全年多雨的熱帶雨林型；丙全年都很少，屬乾燥型；丁冬季雨多、夏季雨少，是夏乾冬雨型，與季風夏雨相反。答案是 甲。",
+      "codes": [
+        "地 Be-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-06-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "加工貿易",
+      "q": "日本的煤、石油與鐵礦大多依賴進口，卻是工業大國。日本主要發展的貿易型態為何？",
+      "choices": [
+        "出口原料，進口大量工業製品",
+        "不與其他國家貿易，完全自給自足",
+        "進口原料，加工成工業製品後再出口",
+        "以出口稻米與水果為主要收入"
+      ],
+      "answer": 2,
+      "explain": "日本資源少，利用先進技術與沿海港口，進口原料後加工成汽車、電子等製品出口，這就是加工貿易。出口原料、進口製品的方向正好相反；自給自足與日本資源缺乏的條件不符；日本農業規模有限，主要收入來自工業製品出口。答案是 進口原料，加工成工業製品後再出口。",
+      "codes": [
+        "地 Bd-Ⅳ-2",
+        "地 Bd-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "h8-06-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "東南亞國家判斷",
+      "q": "某國位於赤道附近，由上萬座島嶼組成，多數居民信仰伊斯蘭教。這個國家最可能是下列何者？",
+      "choices": [
+        "泰國",
+        "菲律賓",
+        "越南",
+        "印尼"
+      ],
+      "answer": 3,
+      "explain": "赤道通過、由上萬座島嶼組成、多數人信伊斯蘭教，符合印尼。泰國位於中南半島，以佛教為主；菲律賓是群島國，但因西班牙殖民歷史，多數人信天主教；越南位於中南半島東側，不是上萬座島嶼組成的國家。答案是 印尼。",
+      "codes": [
+        "地 Be-Ⅳ-1",
+        "地 Be-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h8-06-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "南亞地形判讀",
+      "q": "下圖是南亞南北向示意圖：甲是北側高大山脈，乙是山脈南方的大河沖積平原，丙是南部半島上的高原，丁是半島周圍的海洋。南亞人口最稠密、稻米與小麥的重要產區，最可能是哪一區？",
+      "svg": "<svg viewBox=\"0 0 420 205\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"15\" width=\"380\" height=\"45\" rx=\"4\" class=\"soft2\"/><text x=\"210\" y=\"43\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">甲</text><rect x=\"20\" y=\"65\" width=\"380\" height=\"45\" rx=\"4\" class=\"soft\"/><text x=\"210\" y=\"93\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">乙</text><polygon points=\"80,115 340,115 210,185\" class=\"soft2\"/><text x=\"210\" y=\"142\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丙</text><text x=\"45\" y=\"160\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丁</text><text x=\"375\" y=\"160\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丁</text><text x=\"395\" y=\"32\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">北↑</text></svg>",
+      "choices": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "answer": 1,
+      "explain": "大河沖積平原地勢低平、土壤肥沃、水源充足，加上夏季季風雨水，適合稻作與小麥，人口因此稠密，對應乙（恆河平原）。甲是高山，氣候寒冷、地形陡峻，人口稀少；丙是高原，多為黑土與棉花產區，人口不如平原稠密；丁是海洋，不是農耕地區。答案是 乙。",
+      "codes": [
+        "地 Be-Ⅳ-1",
+        "地 Be-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h8-06-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "東南亞經濟比較",
+      "q": "下表是東南亞四國的經濟特色。\n甲：港口優良，位於海峽要衝，轉口貿易、金融與高科技發達。\n乙：稻米與橡膠出口為主，近年吸引外資設廠。\n丙：成衣與農產品出口，近年外資設廠增加。\n丁：內陸國家，沒有海岸線，靠水力發電與農業。\n依據表中資訊，甲國最可能是下列何者？",
+      "choices": [
+        "新加坡",
+        "越南",
+        "柬埔寨",
+        "寮國"
+      ],
+      "answer": 0,
+      "explain": "轉口貿易、金融與高科技，加上位於海峽要衝、港口優良，符合新加坡。越南與柬埔寨靠農產品與製造出口，沒有以金融、高科技為主的特色；寮國是表中丁描述的內陸國，沒有海岸線，不可能以港口轉口貿易為主。答案是 新加坡。",
+      "codes": [
+        "地 Be-Ⅳ-3"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年社會科第 44 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：五腳基與東南亞氣候（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 1 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：東亞地震颱風與自然災害（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 4 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：世界語言分布與南亞東亞（圖表題，推測；對應最近單元）（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 17 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：日本冬季季風與豪雪（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 42 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：恆河三角洲沙洲島成因（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「東南亞」",
+      "url": "https://www.junyiacademy.org/search?q=%E6%9D%B1%E5%8D%97%E4%BA%9E"
+    },
+    {
+      "label": "均一教育平台：搜尋「季風亞洲」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%AD%A3%E9%A2%A8%E4%BA%9E%E6%B4%B2"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

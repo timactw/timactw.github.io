@@ -1,0 +1,311 @@
+{
+  "id": "h8-01",
+  "subject": "social",
+  "grade": 8,
+  "order": 1,
+  "title": "從古典到傳統時代的東亞",
+  "codes": [
+    {
+      "code": "歷 Ha-Ⅳ-1",
+      "text": "商周至隋唐時期國家與社會的重要變遷。"
+    },
+    {
+      "code": "歷 Ha-Ⅳ-2",
+      "text": "商周至隋唐時期民族與文化的互動。"
+    },
+    {
+      "code": "歷 Hb-Ⅳ-1",
+      "text": "宋、元時期的國際互動。"
+    },
+    {
+      "code": "歷 Hb-Ⅳ-2",
+      "text": "宋、元時期的商貿與文化交流。"
+    }
+  ],
+  "intro": "這個單元學商周到宋元的國家制度、民族互動與經濟文化，會考常考制度比較、年代排序與史料判讀。",
+  "sections": [
+    {
+      "title": "商周與春秋戰國",
+      "points": [
+        "商朝以甲骨文與青銅器聞名；周朝實施封建制度（天子分封親族功臣為諸侯）與宗法制度，用血緣與禮制維繫統治。",
+        "前770年周平王東遷，王室衰弱，進入春秋時代；諸侯以「尊王攘夷」為名爭霸，之後進入戰國，七雄競逐、各國變法圖強。",
+        "春秋戰國是思想活躍的時代，出現百家爭鳴：孔子（儒家）、老子與莊子（道家）、墨子（墨家）、韓非（法家）。",
+        "迷思：周的封建靠血緣分封，與歐洲中世紀以契約結合的封建關係並不相同。"
+      ]
+    },
+    {
+      "title": "秦漢帝國",
+      "points": [
+        "前221年秦統一中國，創「皇帝」稱號，廢封建、行郡縣制，由中央派官員治理地方。",
+        "秦統一文字、度量衡與貨幣，利於政令與商業流通；但刑罰嚴苛、徭役繁重，不久滅亡。",
+        "前202年劉邦建立漢朝，初期郡國並行；漢武帝時採納儒家思想作為統治的主要依據，設太學培養人才，並派張騫通西域，促進絲路交流。",
+        "東漢時佛教傳入中國，蔡倫改良造紙術；後期外戚與宦官爭權，政治混亂。"
+      ],
+      "svg": "<svg viewBox=\"0 0 440 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"80\" x2=\"428\" y2=\"80\"/><circle cx=\"45\" cy=\"80\" r=\"5\" class=\"hl\"/><text x=\"45\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">前221</text><text x=\"45\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">秦統一</text><text x=\"45\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">中國</text><circle cx=\"132\" cy=\"80\" r=\"5\" class=\"hl2\"/><text x=\"132\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">前202</text><text x=\"132\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">漢朝</text><text x=\"132\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">建立</text><circle cx=\"220\" cy=\"80\" r=\"5\" class=\"hl\"/><text x=\"220\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">220</text><text x=\"220\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">魏建立</text><text x=\"220\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">三國始</text><circle cx=\"308\" cy=\"80\" r=\"5\" class=\"hl2\"/><text x=\"308\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">589</text><text x=\"308\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">隋統一</text><text x=\"308\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">南北</text><circle cx=\"395\" cy=\"80\" r=\"5\" class=\"hl\"/><text x=\"395\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">618</text><text x=\"395\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">唐朝</text><text x=\"395\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">建立</text></svg>",
+      "caption": "由秦漢到隋唐的重要年代：統一與建立朝代。"
+    },
+    {
+      "title": "魏晉南北朝",
+      "points": [
+        "220年漢亡，魏、蜀、吳三國鼎立；西晉短暫統一後，北方出現胡人政權並立的局面。",
+        "西晉末年北方動亂，大批士族與百姓南遷，江南因此得到開發，經濟逐漸發展。",
+        "北魏孝文帝推行漢化：遷都洛陽、禁穿胡服、改說漢語、改姓氏（拓跋氏改姓元）、鼓勵胡漢通婚，促進民族融合。",
+        "佛教在動亂時期盛行，留下雲岡石窟、龍門石窟等藝術；用人制度上，士族壟斷官位，形成門第社會。"
+      ]
+    },
+    {
+      "title": "隋唐盛世",
+      "points": [
+        "581年隋建立，589年統一南北；隋開鑿大運河溝通南北，並創科舉制度，打破士族壟斷。",
+        "618年唐朝建立；中央設三省六部：中書省決策、門下省審議、尚書省執行，下轄吏戶禮兵刑工六部。",
+        "經濟制度：均田制、租庸調制與府兵制；唐太宗時有「貞觀之治」，唐玄宗開元年間國力達到高峰。",
+        "755年安史之亂後，國力轉衰，藩鎮割據；780年改行兩稅法（依財產多寡徵稅），907年唐亡。",
+        "對外交流：長安是國際都會，日本派遣唐使學習制度與文化；玄奘西行取經；新羅統一朝鮮半島大部分地區。"
+      ],
+      "svg": "<svg viewBox=\"0 0 440 200\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"165\" y=\"8\" width=\"110\" height=\"30\" rx=\"6\" class=\"soft2\"/><text x=\"220.0\" y=\"27.5\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">皇帝</text><rect x=\"10\" y=\"80\" width=\"120\" height=\"52\" rx=\"6\" class=\"soft\"/><text x=\"70.0\" y=\"102.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">中書省</text><text x=\"70.0\" y=\"119.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">決策、草擬詔令</text><rect x=\"160\" y=\"80\" width=\"120\" height=\"52\" rx=\"6\" class=\"soft\"/><text x=\"220.0\" y=\"102.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">門下省</text><text x=\"220.0\" y=\"119.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">審議，可封還詔令</text><rect x=\"310\" y=\"80\" width=\"120\" height=\"52\" rx=\"6\" class=\"soft\"/><text x=\"370.0\" y=\"102.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">尚書省</text><text x=\"370.0\" y=\"119.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">執行政令</text><line x1=\"220\" y1=\"38\" x2=\"220\" y2=\"58\"/><line x1=\"70\" y1=\"58\" x2=\"370\" y2=\"58\"/><line x1=\"70\" y1=\"58\" x2=\"70\" y2=\"80\"/><line x1=\"220\" y1=\"58\" x2=\"220\" y2=\"80\"/><line x1=\"370\" y1=\"58\" x2=\"370\" y2=\"80\"/><line x1=\"130\" y1=\"106\" x2=\"160\" y2=\"106\"/><polyline points=\"151.7,109.5 160,106 151.7,102.5\"/><line x1=\"280\" y1=\"106\" x2=\"310\" y2=\"106\"/><polyline points=\"301.7,109.5 310,106 301.7,102.5\"/><line x1=\"370\" y1=\"132\" x2=\"370\" y2=\"156\"/><rect x=\"250\" y=\"156\" width=\"180\" height=\"34\" rx=\"6\" class=\"soft2\"/><text x=\"340.0\" y=\"177.5\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">吏戶禮兵刑工六部</text></svg>",
+      "caption": "唐朝三省六部的分工：決策、審議、執行。"
+    },
+    {
+      "title": "宋朝與北方民族",
+      "points": [
+        "960年趙匡胤建立宋朝，為避免武將專權，採「重文輕武」，以文官取代武將並擴大科舉，加強中央集權。",
+        "北方有遼、西夏、金等政權：1005年宋遼訂澶淵之盟，宋每年給遼歲幣換取和平；1127年金軍攻陷開封（靖康之難），北宋亡，宋室南遷建立南宋。",
+        "經濟：江南開發、經濟重心南移；政府設市舶司管理海外貿易；四川出現紙幣「交子」。",
+        "文化與科技：活字印刷術（畢昇）、火藥與指南針的應用；南宋朱熹整理儒學，形成理學。"
+      ]
+    },
+    {
+      "title": "蒙古與元朝",
+      "points": [
+        "1206年成吉思汗統一蒙古各部，之後多次西征，建立橫跨歐亞的蒙古帝國，歐亞交流擴大。",
+        "忽必烈1271年定國號為元，1279年滅南宋；元朝設行省制度，成為後世地方行政區劃的基礎。",
+        "元朝把人民分為蒙古人、色目人、漢人、南人四等，色目人多為西域各族；驛站制度便利交通，義大利人馬可波羅曾來到東亞並留下遊記。",
+        "1368年明朝建立，元朝勢力退回北方草原。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "秦統一",
+      "body": "前221年；皇帝稱號、郡縣制、統一文字度量衡貨幣"
+    },
+    {
+      "name": "三省六部",
+      "body": "唐制：中書省決策、門下省審議、尚書省執行；下轄吏戶禮兵刑工"
+    },
+    {
+      "name": "隋朝要點",
+      "body": "589年統一南北；開大運河；創科舉"
+    },
+    {
+      "name": "孝文帝漢化",
+      "body": "遷都洛陽、改姓元、禁胡服、通婚（北魏）"
+    },
+    {
+      "name": "安史之亂",
+      "body": "755年起，唐由盛轉衰，藩鎮割據；780年兩稅法"
+    },
+    {
+      "name": "宋與遼金",
+      "body": "1005年澶淵之盟（歲幣）；1127年靖康之難，北宋亡"
+    },
+    {
+      "name": "宋代經濟",
+      "body": "經濟重心南移、市舶司、交子、活字印刷術"
+    },
+    {
+      "name": "元朝",
+      "body": "1271年國號元、1279年滅南宋；行省制；四等人制"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "h8-01-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "秦的統一措施",
+      "q": "下列何者是秦統一中國後推行的措施？",
+      "choices": [
+        "實施科舉取士",
+        "統一文字、度量衡與貨幣",
+        "設立三省六部",
+        "頒布均田制"
+      ],
+      "answer": 1,
+      "explain": "秦統一後為了讓政令與商業暢通，統一文字、度量衡與貨幣。其他選項：科舉由隋朝創立；三省六部是隋唐的中央制度；均田制出現在北魏並為隋唐沿用。答案是統一文字、度量衡與貨幣。",
+      "codes": [
+        "歷 Ha-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-01-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "孝文帝漢化",
+      "q": "北魏孝文帝為促進胡漢融合，採取下列哪一項措施？",
+      "choices": [
+        "禁止胡人與漢人通婚",
+        "要求官員一律改說鮮卑語",
+        "堅持定都平城以保存鮮卑舊俗",
+        "遷都洛陽並將拓跋氏改姓元"
+      ],
+      "answer": 3,
+      "explain": "孝文帝的漢化包含遷都洛陽、改姓、改說漢語、禁穿胡服、鼓勵通婚。其他選項：禁止通婚、改說鮮卑語、堅守平城都與漢化方向相反。答案是遷都洛陽並將拓跋氏改姓元。",
+      "codes": [
+        "歷 Ha-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h8-01-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "宋代重文輕武",
+      "q": "宋太祖為避免武將專權，採取「重文輕武」的政策。下列何者最符合此政策？",
+      "choices": [
+        "以文官擔任地方與軍政要職，並擴大科舉取士",
+        "廢除科舉，改由武將推薦官員",
+        "設立錦衣衛監視百官",
+        "設行省交給蒙古貴族治理"
+      ],
+      "answer": 0,
+      "explain": "宋朝鑒於唐末五代武人專權，提高文官地位並擴大科舉，以加強中央集權。其他選項：宋朝沒有廢科舉；錦衣衛是明朝設立；行省制度與蒙古貴族治理屬元朝。答案是以文官擔任地方與軍政要職，並擴大科舉取士。",
+      "codes": [
+        "歷 Hb-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-01-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "隋朝大運河",
+      "q": "某朝皇帝下令開鑿水道，連接北方的黃河流域與南方的長江流域，使南方糧食與物資能運往北方。這個朝代與這項工程的影響，最可能是下列何者？",
+      "choices": [
+        "秦朝，加強統一後的邊境防禦",
+        "漢朝，方便張騫前往西域",
+        "隋朝，促進南北經濟與交通的聯繫",
+        "宋朝，發展市舶司管理海外貿易"
+      ],
+      "answer": 2,
+      "explain": "開鑿大運河的是隋朝，溝通南北，使南方經濟與北方政治中心連結。其他選項：秦朝修築長城主要為防禦；張騫通西域靠陸路；市舶司是宋朝管理海外貿易的機構，與運河開鑿無關。答案是隋朝，促進南北經濟與交通的聯繫。",
+      "codes": [
+        "歷 Ha-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-01-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "三省六部",
+      "q": "下圖為唐朝中央政府的簡圖，甲、乙、丙各代表一個機構。其中乙負責審議詔令，如果認為不妥可以封還。乙在唐朝稱為什麼？",
+      "svg": "<svg viewBox=\"0 0 440 150\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"165\" y=\"8\" width=\"110\" height=\"30\" rx=\"6\" class=\"soft2\"/><text x=\"220.0\" y=\"27.5\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">皇帝</text><rect x=\"10\" y=\"80\" width=\"120\" height=\"52\" rx=\"6\" class=\"soft\"/><text x=\"70.0\" y=\"102.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">甲</text><text x=\"70.0\" y=\"119.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">草擬詔令</text><rect x=\"160\" y=\"80\" width=\"120\" height=\"52\" rx=\"6\" class=\"soft\"/><text x=\"220.0\" y=\"102.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">乙</text><text x=\"220.0\" y=\"119.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">審議詔令，可封還</text><rect x=\"310\" y=\"80\" width=\"120\" height=\"52\" rx=\"6\" class=\"soft\"/><text x=\"370.0\" y=\"102.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丙</text><text x=\"370.0\" y=\"119.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">執行政令</text><line x1=\"220\" y1=\"38\" x2=\"220\" y2=\"58\"/><line x1=\"70\" y1=\"58\" x2=\"370\" y2=\"58\"/><line x1=\"70\" y1=\"58\" x2=\"70\" y2=\"80\"/><line x1=\"220\" y1=\"58\" x2=\"220\" y2=\"80\"/><line x1=\"370\" y1=\"58\" x2=\"370\" y2=\"80\"/><line x1=\"130\" y1=\"106\" x2=\"160\" y2=\"106\"/><polyline points=\"151.7,109.5 160,106 151.7,102.5\"/><line x1=\"280\" y1=\"106\" x2=\"310\" y2=\"106\"/><polyline points=\"301.7,109.5 310,106 301.7,102.5\"/></svg>",
+      "choices": [
+        "中書省",
+        "門下省",
+        "尚書省",
+        "御史臺"
+      ],
+      "answer": 1,
+      "explain": "唐朝三省中，中書省草擬詔令（甲），門下省審議並可封還不當的詔令（乙），尚書省負責執行（丙）。其他選項：中書省負責草擬；尚書省負責執行並下轄六部；御史臺主要是監察機構，不在三省之列。答案是門下省。",
+      "codes": [
+        "歷 Ha-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-01-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "元朝統治特色",
+      "q": "十三世紀末，一位義大利旅行者來到東亞，後來寫下遊記介紹當地見聞。當時東亞的統治政權有下列哪一項特色？",
+      "choices": [
+        "以九品中正制選官，士族壟斷高官",
+        "設錦衣衛監察百官，並廢除宰相",
+        "實施郡國並行，同姓王各自統治封國",
+        "把人民分為蒙古人、色目人、漢人、南人四等，並設行省治理地方"
+      ],
+      "answer": 3,
+      "explain": "十三世紀末的東亞由蒙古建立的元朝統治，馬可波羅就是此時來到東亞的旅行者。元朝有四等人制並設行省。其他選項：九品中正制屬魏晉南北朝；錦衣衛與廢宰相屬明朝；郡國並行是漢初制度。答案是把人民分為蒙古人、色目人、漢人、南人四等，並設行省治理地方。",
+      "codes": [
+        "歷 Hb-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h8-01-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "澶淵之盟",
+      "q": "史料（改寫）：「宋與遼訂約，雙方約為兄弟之國，不再互相攻戰，宋每年送給遼銀與絹。」根據這段內容，下列推論何者最合理？",
+      "choices": [
+        "宋以每年送出歲幣的方式換取邊境和平，顯示宋在軍事上較難壓制遼",
+        "遼向宋稱臣並每年納貢",
+        "宋因此條約而滅亡遼",
+        "條約約定以後由遼統治整個中原"
+      ],
+      "answer": 0,
+      "explain": "史料說宋「每年送」銀絹給遼，是以歲幣換取和平，反映宋軍事上相對弱勢。其他選項：史料中雙方是兄弟之國，不是遼向宋稱臣；遼並沒有因此被宋滅亡（後來是金滅遼）；史料沒有說中原由遼統治。答案是宋以每年送出歲幣的方式換取邊境和平，顯示宋在軍事上較難壓制遼。",
+      "codes": [
+        "歷 Hb-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-01-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "朝代事件排序",
+      "q": "甲：安史之亂爆發；乙：宋遼訂澶淵之盟；丙：隋統一南北；丁：靖康之難。若依發生先後排列，下列何者正確？",
+      "choices": [
+        "甲→丙→乙→丁",
+        "丙→乙→甲→丁",
+        "丙→甲→乙→丁",
+        "丙→甲→丁→乙"
+      ],
+      "answer": 2,
+      "explain": "丙隋統一南北（589年），甲安史之亂（755年），乙澶淵之盟（1005年），丁靖康之難（1127年）。其他選項把甲排在丙之前、或把乙與甲互換、或把丁排在乙之前，都不符合年代。答案是丙→甲→乙→丁。",
+      "codes": [
+        "歷 Ha-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年社會科第 20 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：唐代胡漢交流（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年社會科第 33 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：宋代科舉（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 8 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：宋代市舶司與海外貿易（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 21 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：郡縣制度與中央集權（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 32 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：魏晉九品官人法（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「唐朝」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%94%90%E6%9C%9D"
+    },
+    {
+      "label": "均一教育平台：搜尋「宋元」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%AE%8B%E5%85%83"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

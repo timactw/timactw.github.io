@@ -1,0 +1,323 @@
+{
+  "id": "h7-05",
+  "subject": "social",
+  "grade": 7,
+  "order": 5,
+  "title": "經緯度、海陸與臺灣地形",
+  "codes": [
+    {
+      "code": "地 Aa-Ⅳ-1",
+      "text": "全球經緯度座標系統。"
+    },
+    {
+      "code": "地 Aa-Ⅳ-2",
+      "text": "全球海陸分布。"
+    },
+    {
+      "code": "地 Aa-Ⅳ-3",
+      "text": "臺灣地理位置的特性及其影響。"
+    },
+    {
+      "code": "地 Ab-Ⅳ-1",
+      "text": "地形與海岸的分類。"
+    },
+    {
+      "code": "地 Ab-Ⅳ-2",
+      "text": "臺灣主要地形的分布與特色。"
+    },
+    {
+      "code": "地 Ab-Ⅳ-3",
+      "text": "臺灣的領海與經濟海域。"
+    }
+  ],
+  "intro": "這個單元學經緯度與海陸分布，並認識臺灣的位置、主要地形、海岸類型，以及領海與經濟海域。會考常考經緯度判讀、位置與氣候帶、地形剖面圖與海域範圍。",
+  "sections": [
+    {
+      "title": "經緯度坐標系統",
+      "points": [
+        "緯線是東西向、彼此平行的線，長度不相等：赤道（0°）最長，愈往兩極愈短，到極點縮成一點。",
+        "經線是南北向、連接南北兩極的線，所有經線長度相等；0° 經線稱為本初子午線，通過英國倫敦的格林威治天文臺舊址。",
+        "緯度：赤道以北為北緯，以南為南緯，各分 0°～90°。經度：本初子午線以東為東經，以西為西經，各分 0°～180°。",
+        "緯度分區：0°～30° 為低緯度，30°～60° 為中緯度，60°～90° 為高緯度。",
+        "北回歸線（約 23.5°N）是太陽直射點到達的最北界線；標示位置時「先寫緯度、再寫經度」，例如北緯 30°、東經 60°。",
+        "常見迷思：緯度數字愈大，離赤道愈遠，而不是愈近；經度的數字大小不代表離本初子午線的「南北」遠近。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 205\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"25\" width=\"290\" height=\"150\" rx=\"4\"/><line x1=\"60\" y1=\"50\" x2=\"350\" y2=\"50\" /><text x=\"54\" y=\"55\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">30°N</text><line x1=\"60\" y1=\"100\" x2=\"350\" y2=\"100\" class=\"hl\" /><text x=\"54\" y=\"105\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">0°</text><line x1=\"60\" y1=\"150\" x2=\"350\" y2=\"150\" /><text x=\"54\" y=\"155\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">30°S</text><line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"175\" class=\"hl2\" /><text x=\"100\" y=\"193\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">0°</text><line x1=\"170\" y1=\"25\" x2=\"170\" y2=\"175\" /><text x=\"170\" y=\"193\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">30°E</text><line x1=\"240\" y1=\"25\" x2=\"240\" y2=\"175\" /><text x=\"240\" y=\"193\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">60°E</text><line x1=\"310\" y1=\"25\" x2=\"310\" y2=\"175\" /><text x=\"310\" y=\"193\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">90°E</text><text x=\"356\" y=\"104\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">赤道</text><text x=\"100\" y=\"17\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">本初子午線</text><circle cx=\"240\" cy=\"50\" r=\"4\" class=\"soft2\"/><text x=\"248\" y=\"42\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">甲</text><circle cx=\"170\" cy=\"150\" r=\"4\" class=\"soft2\"/><text x=\"178\" y=\"142\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">乙</text></svg>",
+      "caption": "經緯度格線：橫線是緯線，直線是經線；甲點在 30°N、60°E。"
+    },
+    {
+      "title": "全球海陸分布",
+      "points": [
+        "地球表面有七大洲：亞洲、非洲、北美洲、南美洲、南極洲、歐洲、大洋洲；亞洲是面積最大的洲。",
+        "四大洋是太平洋、大西洋、印度洋、北冰洋；太平洋是面積最大的海洋。",
+        "地表海洋面積大於陸地，海洋約占七成、陸地約占三成。",
+        "陸地多集中在北半球，南半球以海洋為主；這是「陸半球」與「水半球」說法的由來。",
+        "讀世界地圖時，先用經緯度判斷半球與緯度帶，再判斷位於哪個洲、臨哪個洋。"
+      ]
+    },
+    {
+      "title": "臺灣的地理位置",
+      "points": [
+        "臺灣本島大約位於 120°E～122°E、22°N～25°N 之間，在北半球、東半球，屬低緯度地區。",
+        "位在亞洲大陸東南方、太平洋西側：東臨太平洋，西隔臺灣海峽與中國大陸相望，南隔巴士海峽與菲律賓相對。",
+        "北回歸線通過嘉義與花蓮一帶，所以北回歸線以南屬熱帶、以北屬亞熱帶，全島氣候溫暖。",
+        "位置的影響：位於東亞海空運輸要衝；處於季風與颱風路徑上，夏季炎熱多雨；位於板塊交界，多地震與高山。",
+        "臺灣位於歐亞板塊與菲律賓海板塊交界，板塊擠壓使地層抬升，形成高聳山脈，也使地震頻繁。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 240\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"205,20 225,45 240,100 245,150 232,195 215,222 195,205 180,170 165,120 178,70\" class=\"soft\"/><line x1=\"40\" y1=\"140\" x2=\"360\" y2=\"140\" class=\"hl2\" stroke-dasharray=\"6 5\"/><text x=\"205\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">臺灣</text><text x=\"100\" y=\"126\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">亞熱帶</text><text x=\"100\" y=\"163\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">熱帶</text><text x=\"258\" y=\"134\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">北回歸線</text><text x=\"258\" y=\"160\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">約 23.5°N</text><text x=\"40\" y=\"60\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">臺灣海峽</text><text x=\"300\" y=\"60\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">太平洋</text><text x=\"350\" y=\"30\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">N↑</text></svg>",
+      "caption": "臺灣與北回歸線的相對位置（示意，非精確地圖）。"
+    },
+    {
+      "title": "臺灣的地形與海岸",
+      "points": [
+        "臺灣地形以山地和丘陵為主，平原面積較小，且集中在西部；山脈大致呈南北走向。",
+        "五大山脈：中央山脈（縱貫南北，像島的脊梁）、雪山山脈、玉山山脈、阿里山山脈、海岸山脈（在東部）。",
+        "玉山主峰海拔約 3952 公尺，是臺灣第一高峰，位於玉山山脈。",
+        "平原：嘉南平原是臺灣面積最大的平原；另有屏東平原、蘭陽平原、彰化平原。盆地：臺北盆地、臺中盆地。臺地：桃園臺地、林口臺地、大肚臺地、八卦臺地等。",
+        "縱谷：花東縱谷位於中央山脈與海岸山脈之間，呈南北狹長。河川多發源於中央山脈，流向東、西兩側，短而陡，其中濁水溪是臺灣最長的河川。",
+        "海岸類型：西部多沙岸，海岸平直、近岸水淺，常有沙洲與潟湖；北部與東北部多岩岸，岬角與海灣相間、海岸曲折；東部為斷層海岸，海岸陡峭、近岸水深；南端有珊瑚礁海岸。"
+      ],
+      "svg": "<svg viewBox=\"0 0 460 210\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"20,170 20,150 90,148 130,130 170,95 215,60 260,35 300,70 330,125 345,138 365,115 395,98 420,130 430,170\" class=\"soft\"/><line x1=\"10\" y1=\"170\" x2=\"450\" y2=\"170\" /><text x=\"55\" y=\"138\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">西部平原</text><text x=\"260\" y=\"24\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">中央山脈</text><text x=\"345\" y=\"162\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">花東縱谷</text><text x=\"398\" y=\"86\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">海岸山脈</text><text x=\"14\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">西</text><text x=\"446\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">東</text><text x=\"230\" y=\"200\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">臺灣中部東西向地形剖面（示意）</text></svg>",
+      "caption": "東西向剖面：西部低平、中央高聳、東部先有縱谷再有海岸山脈。"
+    },
+    {
+      "title": "領海與經濟海域",
+      "points": [
+        "領海基線向外 12 浬以內是領海：沿海國擁有完整主權，外國船舶通過須遵守沿海國規定。",
+        "領海外側到基線外 24 浬之間是鄰接區：沿海國可針對海關、財政、移民、衛生等事項行使必要的管制。",
+        "到基線外 200 浬的範圍是專屬經濟海域：沿海國享有漁業、礦產與能源等資源的探勘與開發權，其他國家的船舶與飛機仍可依規定通行與飛越。",
+        "專屬經濟海域之外是公海，各國共享；兩國海域相距不足 400 浬時，專屬經濟海域會重疊，需協商劃界。",
+        "單位：1 浬約等於 1.852 公里；12 浬約 22 公里。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 190\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"30\" width=\"60\" height=\"120\" class=\"soft2\"/><text x=\"40\" y=\"95\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">陸地</text><line x1=\"70\" y1=\"25\" x2=\"70\" y2=\"160\" /><text x=\"70\" y=\"18\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">領海基線</text><rect x=\"70\" y=\"40\" width=\"60\" height=\"24\" class=\"soft\"/><text x=\"140\" y=\"57\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">領海（至 12 浬）</text><rect x=\"130\" y=\"80\" width=\"60\" height=\"24\" class=\"soft\"/><text x=\"200\" y=\"97\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">鄰接區（12～24 浬）</text><rect x=\"130\" y=\"120\" width=\"270\" height=\"24\" class=\"soft\"/><text x=\"140\" y=\"137\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">專屬經濟海域（至 200 浬）</text><text x=\"230\" y=\"175\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1 浬約 1.852 公里；長度不依比例</text></svg>",
+      "caption": "三種海域由近到遠：領海、鄰接區、專屬經濟海域（示意）。"
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "緯線與經線",
+      "body": "緯線東西向、平行、長度不等；經線南北向、交於兩極、長度相等"
+    },
+    {
+      "name": "零度線",
+      "body": "赤道＝0° 緯線；本初子午線＝0° 經線（英國格林威治）"
+    },
+    {
+      "name": "北回歸線",
+      "body": "約 23.5°N，通過嘉義、花蓮一帶"
+    },
+    {
+      "name": "臺灣位置",
+      "body": "約 120°E～122°E、22°N～25°N；北半球、東半球、低緯度"
+    },
+    {
+      "name": "五大山脈",
+      "body": "中央、雪山、玉山、阿里山、海岸山脈"
+    },
+    {
+      "name": "地形之最",
+      "body": "玉山約 3952 公尺最高；嘉南平原最大；濁水溪最長"
+    },
+    {
+      "name": "海岸類型",
+      "body": "西沙岸、北與東北岩岸、東斷層海岸、南端珊瑚礁"
+    },
+    {
+      "name": "海域範圍",
+      "body": "領海 12 浬、鄰接區 24 浬、專屬經濟海域 200 浬"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "h7-05-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "緯線的特徵",
+      "q": "下列關於緯線的敘述，何者正確？",
+      "choices": [
+        "緯線呈南北向，所有緯線長度都相等",
+        "緯線呈東西向且互相平行，愈接近兩極，緯線愈短",
+        "緯線都通過南北兩極",
+        "緯線以英國格林威治為 0°"
+      ],
+      "answer": 1,
+      "explain": "緯線是東西向、彼此平行的圓圈，赤道最長，愈往極地愈短。南北向且等長的是經線；通過兩極的是經線，不是緯線；以格林威治為 0° 的是本初子午線，也就是 0° 經線。答案是 緯線呈東西向且互相平行，愈接近兩極，緯線愈短。",
+      "codes": [
+        "地 Aa-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-05-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "本初子午線",
+      "q": "本初子午線（0° 經線）是以下列哪一個國家的格林威治天文臺舊址為基準？",
+      "choices": [
+        "美國",
+        "日本",
+        "英國",
+        "巴西"
+      ],
+      "answer": 2,
+      "explain": "國際上把通過英國倫敦格林威治的經線訂為 0° 經線，作為東西經的分界。美國、日本、巴西都不是本初子午線的基準地。答案是 英國。",
+      "codes": [
+        "地 Aa-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-05-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "北回歸線位置",
+      "q": "北回歸線是臺灣氣候帶的重要分界，下列哪兩個縣最符合北回歸線通過的地區？",
+      "choices": [
+        "臺北市與宜蘭縣",
+        "苗栗縣與臺中市",
+        "新竹縣與桃園市",
+        "嘉義縣與花蓮縣"
+      ],
+      "answer": 3,
+      "explain": "北回歸線約在北緯 23.5 度，通過臺灣中南部的嘉義縣與東部的花蓮縣，兩地都立有北回歸線標誌。臺北、宜蘭、苗栗、臺中、新竹、桃園都在更北的位置，沒有被北回歸線通過。答案是 嘉義縣與花蓮縣。",
+      "codes": [
+        "地 Aa-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "h7-05-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "經緯度判讀",
+      "q": "下圖是經緯度格線示意圖，甲點的位置最接近下列何者？",
+      "svg": "<svg viewBox=\"0 0 400 205\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"25\" width=\"290\" height=\"150\" rx=\"4\"/><line x1=\"60\" y1=\"50\" x2=\"350\" y2=\"50\" /><text x=\"54\" y=\"55\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">30°N</text><line x1=\"60\" y1=\"100\" x2=\"350\" y2=\"100\" class=\"hl\" /><text x=\"54\" y=\"105\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">0°</text><line x1=\"60\" y1=\"150\" x2=\"350\" y2=\"150\" /><text x=\"54\" y=\"155\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">30°S</text><line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"175\" class=\"hl2\" /><text x=\"100\" y=\"193\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">0°</text><line x1=\"170\" y1=\"25\" x2=\"170\" y2=\"175\" /><text x=\"170\" y=\"193\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">30°E</text><line x1=\"240\" y1=\"25\" x2=\"240\" y2=\"175\" /><text x=\"240\" y=\"193\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">60°E</text><line x1=\"310\" y1=\"25\" x2=\"310\" y2=\"175\" /><text x=\"310\" y=\"193\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">90°E</text><text x=\"356\" y=\"104\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">赤道</text><text x=\"100\" y=\"17\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">本初子午線</text><circle cx=\"240\" cy=\"50\" r=\"4\" class=\"soft2\"/><text x=\"248\" y=\"42\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">甲</text><circle cx=\"170\" cy=\"150\" r=\"4\" class=\"soft2\"/><text x=\"178\" y=\"142\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">乙</text></svg>",
+      "choices": [
+        "北緯 30°、東經 60°",
+        "北緯 60°、東經 30°",
+        "南緯 30°、東經 60°",
+        "北緯 30°、西經 60°"
+      ],
+      "answer": 0,
+      "explain": "甲點落在赤道以北的 30° 緯線上，也落在本初子午線以東的 60° 經線上，所以是北緯 30°、東經 60°。把緯度與經度對調會得到「北緯 60°、東經 30°」；甲在赤道以北，所以不是南緯；甲在本初子午線右側（東側），所以不是西經。答案是 北緯 30°、東經 60°。",
+      "codes": [
+        "地 Aa-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-05-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "專屬經濟海域",
+      "q": "一艘漁船在距離我國領海基線 150 浬處作業。這個位置屬於我國哪一種海域範圍？",
+      "choices": [
+        "領海",
+        "鄰接區",
+        "專屬經濟海域",
+        "公海"
+      ],
+      "answer": 2,
+      "explain": "領海是基線外 12 浬以內、鄰接區是 12～24 浬，150 浬都超過了；專屬經濟海域延伸到基線外 200 浬，150 浬在範圍內，所以屬於專屬經濟海域。150 浬還沒到 200 浬，因此不是公海。答案是 專屬經濟海域。",
+      "codes": [
+        "地 Ab-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "h7-05-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "臺灣海岸類型",
+      "q": "甲：海岸線平直，近岸水淺，多沙洲與潟湖；乙：海岸陡峭，山脈與海岸平行，近岸海水很深。臺灣西部與東部海岸最可能分別屬於下列何者？",
+      "choices": [
+        "西部：乙；東部：甲",
+        "西部：甲；東部：乙",
+        "北部：甲；南部：乙",
+        "東北部：甲；東部：乙"
+      ],
+      "answer": 1,
+      "explain": "臺灣西部有河川帶來的泥沙堆積，形成平直的沙岸，常有沙洲與潟湖，符合甲；東部山脈緊鄰海岸，是斷層海岸，陡峭且近岸水深，符合乙。西部與東部不能互換；北部與東北部多為曲折的岩岸，不是平直沙岸，所以「北部：甲」「東北部：甲」都不對。答案是 西部：甲；東部：乙。",
+      "codes": [
+        "地 Ab-Ⅳ-1",
+        "地 Ab-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-05-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "臺灣地形剖面",
+      "q": "下圖為臺灣中部東西向地形剖面示意圖。圖中丙處位於兩條山脈之間，最可能是下列哪一種地形？",
+      "svg": "<svg viewBox=\"0 0 460 210\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"20,170 20,150 90,148 130,130 170,95 215,60 260,35 300,70 330,125 345,138 365,115 395,98 420,130 430,170\" class=\"soft\"/><line x1=\"10\" y1=\"170\" x2=\"450\" y2=\"170\" /><text x=\"55\" y=\"138\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">甲</text><text x=\"260\" y=\"24\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">乙</text><text x=\"345\" y=\"124\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丙</text><text x=\"398\" y=\"86\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丁</text><text x=\"14\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">西</text><text x=\"446\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">東</text><text x=\"230\" y=\"200\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">臺灣中部東西向地形剖面（示意）</text></svg>",
+      "choices": [
+        "花東縱谷，位於中央山脈與海岸山脈之間",
+        "嘉南平原，位於臺灣西南部",
+        "臺北盆地，四周被山地環繞",
+        "恆春臺地，位於臺灣南端"
+      ],
+      "answer": 0,
+      "explain": "圖中由西向東依序是西部平原、高聳的中央山脈、低陷的谷地、較低矮的海岸山脈。丙位於中央山脈（乙）與海岸山脈（丁）之間的低地，就是花東縱谷。嘉南平原在西部；臺北盆地在北部；恆春臺地在南端，位置都不符合這張中部東西向剖面的東部谷地。答案是 花東縱谷，位於中央山脈與海岸山脈之間。",
+      "codes": [
+        "地 Ab-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-05-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "半球與緯度判讀",
+      "q": "下表為出題用的假設地點坐標：\n甲：35°N、60°W\n乙：20°S、120°E\n丙：45°N、100°E\n丁：10°N、150°W\n其中哪一個地點位於北半球、東半球，且屬於中緯度地區？",
+      "choices": [
+        "甲",
+        "乙",
+        "丁",
+        "丙"
+      ],
+      "answer": 3,
+      "explain": "中緯度是 30°～60°；北緯代表北半球，東經 0°～180° 且落在東半球（20°W 以東到 160°E 之間）。丙為 45°N、100°E，北半球、東半球、中緯度，三項都符合。甲在西經，位於西半球；乙是南緯，位於南半球；丁雖在北半球，但緯度 10° 屬低緯度，且在西經。答案是 丙。",
+      "codes": [
+        "地 Aa-Ⅳ-1",
+        "地 Aa-Ⅳ-2"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年社會科第 28 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：地震位置與海嘯警報（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 4 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：聚落地名與地形環境（圖表題，推測）（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 17 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：等高線地形與溪谷危險（圖表題，推測）（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 3 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：等高線地形判讀聚落位置（圖表題，推測）（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 33 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：海底電纜經緯度位置（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「經緯度」",
+      "url": "https://www.junyiacademy.org/search?q=%E7%B6%93%E7%B7%AF%E5%BA%A6"
+    },
+    {
+      "label": "均一教育平台：搜尋「臺灣地形」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%87%BA%E7%81%A3%E5%9C%B0%E5%BD%A2"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

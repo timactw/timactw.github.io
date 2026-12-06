@@ -1,0 +1,361 @@
+{
+  "id": "h8-07",
+  "subject": "social",
+  "grade": 8,
+  "order": 7,
+  "title": "社會組織、團體與公共參與",
+  "codes": [
+    {
+      "code": "公 Ba-Ⅳ-3",
+      "text": "家人間的親屬關係在法律上是如何形成的？親子之間為何互有權利與義務？"
+    },
+    {
+      "code": "公 Ba-Ⅳ-4",
+      "text": "為什麼會產生多樣化的家庭型態？家庭職能如何隨著社會變遷而改變？"
+    },
+    {
+      "code": "公 Ba-Ⅳ-5",
+      "text": "公權力如何介入以協助建立平權的家庭和發揮家庭職能？"
+    },
+    {
+      "code": "公 Bb-Ⅳ-2",
+      "text": "民主社會中的志願結社具有哪些特徵？對公共生活有什麼影響？"
+    },
+    {
+      "code": "公 Ca-Ⅳ-1",
+      "text": "日常生活和公共事務中的爭議，為什麼應該以非暴力的方式來解決？"
+    },
+    {
+      "code": "公 Ca-Ⅳ-2",
+      "text": "行政機關在政策制定前，為什麼應提供人民參與和表達意見的機會？"
+    },
+    {
+      "code": "公 Ca-Ⅳ-3",
+      "text": "中學生如何參與校園公共事務的決策過程？"
+    },
+    {
+      "code": "公 Cb-Ⅳ-1",
+      "text": "民主社會的公共意見是如何形成的？有什麼特性？"
+    },
+    {
+      "code": "公 Cb-Ⅳ-2",
+      "text": "媒體與社群網路在公共意見形成的過程中，扮演什麼角色？閱聽人如何覺察其影響？"
+    }
+  ],
+  "intro": "這個單元學親屬關係與親等、親子的權利義務、志願結社、以非暴力方式解決爭議、公共決策的參與，以及媒體與公共意見。會考常考親等計算、民法基本概念，以及公共參與與媒體識讀的生活情境。",
+  "sections": [
+    {
+      "title": "親屬關係與親等",
+      "points": [
+        "民法上的親屬分為配偶、血親、姻親三種。",
+        "血親有血緣關係：直系血親是己身所從出或從己身所出，例如父母、祖父母、子女、孫；旁系血親是非直系血親、但與己身出於同源，例如兄弟姊妹、叔伯姑、堂表兄弟姊妹。",
+        "姻親是血親之配偶、配偶之血親，以及配偶之血親之配偶（民法第 969 條），例如公婆、岳父母、嫂嫂、姐夫。",
+        "親等計算（民法第 968 條）：直系血親從己身上下數，一世為一親等；旁系血親從己身數到同源的直系血親，再數到對方，總世數就是親等數。",
+        "例子：父母一親等、祖父母二親等、兄弟姊妹二親等、叔伯姑三親等、堂兄弟姊妹四親等。",
+        "姻親的親等依配偶的親系與親等計算（民法第 970 條）：配偶的父母是一親等直系姻親，配偶的兄弟姊妹是二親等旁系姻親。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 236\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"180\" y1=\"36\" x2=\"90\" y2=\"70\" stroke-width=\"2\"/><line x1=\"180\" y1=\"36\" x2=\"320\" y2=\"70\" stroke-width=\"2\"/><line x1=\"90\" y1=\"98\" x2=\"90\" y2=\"132\" stroke-width=\"2\"/><line x1=\"90\" y1=\"98\" x2=\"200\" y2=\"132\" stroke-width=\"2\"/><line x1=\"320\" y1=\"98\" x2=\"320\" y2=\"132\" stroke-width=\"2\"/><line x1=\"90\" y1=\"160\" x2=\"90\" y2=\"194\" stroke-width=\"2\"/><rect x=\"130\" y=\"8\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><text x=\"180\" y=\"27\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">祖父母（2）</text><rect x=\"40\" y=\"70\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><text x=\"90\" y=\"89\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">父母（1）</text><rect x=\"265\" y=\"70\" width=\"110\" height=\"28\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><text x=\"320\" y=\"89\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">叔伯姑（3）</text><rect x=\"40\" y=\"132\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft2\" stroke-width=\"2\"/><text x=\"90\" y=\"151\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">己身</text><rect x=\"145\" y=\"132\" width=\"110\" height=\"28\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><text x=\"200\" y=\"151\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">兄弟姊妹（2）</text><rect x=\"265\" y=\"132\" width=\"110\" height=\"28\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><text x=\"320\" y=\"151\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">堂兄弟姊妹（4）</text><rect x=\"40\" y=\"194\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><text x=\"90\" y=\"213\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">子女（1）</text><text x=\"260\" y=\"200\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">括號內是親等</text></svg>",
+      "caption": "以「己身」為中心的親等，括號內是親等數。"
+    },
+    {
+      "title": "親子的權利義務與多樣的家庭",
+      "points": [
+        "民法第 1084 條：子女應孝敬父母；父母對於未成年子女，有保護及教養的權利義務。",
+        "民法規定滿十八歲為成年（第 12 條），男女未滿十八歲不得結婚（第 980 條）。",
+        "除法律另有規定外，未成年子女的權利義務由父母共同行使或負擔（第 1089 條）。",
+        "子女姓氏：父母在子女出生登記前，以書面約定從父姓或母姓；沒有約定或約定不成，由戶政事務所抽籤決定（第 1059 條）。",
+        "扶養義務：直系血親相互間、兄弟姊妹相互間，互負扶養義務（第 1114 條）。",
+        "家庭型態多樣：核心家庭、單親家庭、隔代教養家庭、重組（繼親）家庭等；家庭職能（照顧、教育、經濟）也會因社會變遷，由學校、托育機構、社會福利分擔一部分。",
+        "公權力的介入：例如家庭暴力防治法，被害人可聲請法院核發保護令；政府也提供托育、補助與社會工作服務，目的是協助建立平權的家庭、發揮家庭職能。"
+      ]
+    },
+    {
+      "title": "志願結社與公共生活",
+      "points": [
+        "志願結社：人民基於共同興趣、理念或目標，自願組成的團體，例如環保協會、動物保護團體、社區發展協會、公益基金會。",
+        "常見特徵：自願加入、自由退出；成員以共同目的結合；自主運作；多以公共利益或共同興趣為目的，而不是以分配利潤為主。",
+        "憲法第 14 條：人民有集會及結社之自由。人民團體法把人民團體分為職業團體、社會團體、政治團體三類。",
+        "對公共生活的影響：培養合作與民主的習慣、集結力量表達意見、提供公共服務、監督政府。",
+        "結社自由不是毫無界線，不能違反法律、侵害他人權利。"
+      ]
+    },
+    {
+      "title": "非暴力解決爭議與公共決策參與",
+      "points": [
+        "為什麼要用非暴力方式解決爭議：保障人身安全與人性尊嚴、尊重彼此平等、較能得到各方可接受的結果；暴力只會製造新的傷害與對立。",
+        "常見方式：協商（雙方直接談）、調解（中立第三人協助，結果須雙方同意）、仲裁（雙方約定由仲裁人作出有拘束力的判斷）、訴訟（由法院依法審判）。",
+        "行政機關擬訂法規命令時，除情況急迫等例外，原則上應公告草案，並讓任何人在期間內陳述意見（行政程序法第 154 條）；實務上常見公聽會、說明會與網路意見平臺。",
+        "先聽意見的好處：資訊更完整、減少日後爭議、提高決策的透明度與正當性。意見是供機關參考，不代表一定全部採納。",
+        "中學生可以透過班會、學生自治組織、學校的意見徵詢或會議，參與校園公共事務的討論與決策。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 150\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"20\" width=\"68\" height=\"50\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><rect x=\"86\" y=\"20\" width=\"68\" height=\"50\" rx=\"6\" class=\"soft2\" stroke-width=\"2\"/><rect x=\"166\" y=\"20\" width=\"68\" height=\"50\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><rect x=\"246\" y=\"20\" width=\"68\" height=\"50\" rx=\"6\" class=\"soft2\" stroke-width=\"2\"/><rect x=\"326\" y=\"20\" width=\"68\" height=\"50\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><text x=\"40\" y=\"42\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">擬訂</text><text x=\"40\" y=\"62\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">草案</text><text x=\"120\" y=\"42\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">公告</text><text x=\"120\" y=\"62\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">預告</text><text x=\"200\" y=\"42\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">公聽會</text><text x=\"200\" y=\"62\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">說明會</text><text x=\"280\" y=\"42\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">蒐集</text><text x=\"280\" y=\"62\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">意見</text><text x=\"360\" y=\"42\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">修正</text><text x=\"360\" y=\"62\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">決定</text><line x1=\"74\" y1=\"45\" x2=\"90\" y2=\"45\" stroke-width=\"2\"/><polygon points=\"90,45 83,41 83,49\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"154\" y1=\"45\" x2=\"170\" y2=\"45\" stroke-width=\"2\"/><polygon points=\"170,45 163,41 163,49\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"234\" y1=\"45\" x2=\"250\" y2=\"45\" stroke-width=\"2\"/><polygon points=\"250,45 243,41 243,49\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"314\" y1=\"45\" x2=\"330\" y2=\"45\" stroke-width=\"2\"/><polygon points=\"330,45 323,41 323,49\" fill=\"currentColor\" stroke=\"none\"/><text x=\"200\" y=\"108\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">人民在決定「之前」就有機會表達意見</text><text x=\"200\" y=\"130\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">意見供機關參考，讓決策更透明</text></svg>",
+      "caption": "政府訂定法規命令時，常見的人民參與流程。"
+    },
+    {
+      "title": "公共意見與媒體",
+      "points": [
+        "公共意見：社會大眾對公共事務的看法與態度，經由討論與傳播逐漸形成，會隨事件與資訊改變。",
+        "特性：多元、會變動，也可能受媒體呈現方式與資訊正確與否影響。",
+        "媒體與社群網路的角色：傳遞資訊、設定議題（提醒大眾關注什麼）、提供討論平臺、監督政府與企業。",
+        "風險：假訊息、斷章取義、標題聳動，以及演算法讓人只看到與自己相近的內容（同溫層）。",
+        "閱聽人的做法：查證來源、比對多方報導、分辨事實與意見、留意是誰發布、轉發前先想一想。",
+        "言論自由受憲法保障，但散布不實訊息、損害他人名譽，可能需負法律責任。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 140\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"14\" width=\"82\" height=\"50\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><rect x=\"108\" y=\"14\" width=\"82\" height=\"50\" rx=\"6\" class=\"soft2\" stroke-width=\"2\"/><rect x=\"210\" y=\"14\" width=\"82\" height=\"50\" rx=\"6\" class=\"soft\" stroke-width=\"2\"/><rect x=\"312\" y=\"14\" width=\"82\" height=\"50\" rx=\"6\" class=\"soft2\" stroke-width=\"2\"/><text x=\"47\" y=\"36\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">個人</text><text x=\"47\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">看法</text><text x=\"149\" y=\"36\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">媒體社群</text><text x=\"149\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">傳播討論</text><text x=\"251\" y=\"36\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">公共</text><text x=\"251\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">意見</text><text x=\"353\" y=\"36\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">影響</text><text x=\"353\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">政策決定</text><line x1=\"88\" y1=\"39\" x2=\"106\" y2=\"39\" stroke-width=\"2\"/><polygon points=\"106,39 99,35 99,43\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"190\" y1=\"39\" x2=\"208\" y2=\"39\" stroke-width=\"2\"/><polygon points=\"208,39 201,35 201,43\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"292\" y1=\"39\" x2=\"310\" y2=\"39\" stroke-width=\"2\"/><polygon points=\"310,39 303,35 303,43\" fill=\"currentColor\" stroke=\"none\"/><text x=\"200\" y=\"96\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">閱聽人要查證來源、分辨事實與意見</text><text x=\"200\" y=\"118\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">媒體可傳遞資訊、設定議題、監督政府</text></svg>",
+      "caption": "公共意見的形成與閱聽人的角色。"
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "直系血親",
+      "body": "己身所從出或從己身所出，如父母、祖父母、子女。"
+    },
+    {
+      "name": "旁系血親",
+      "body": "非直系血親，但與己身出於同源，如兄弟姊妹、叔伯姑。"
+    },
+    {
+      "name": "旁系血親親等",
+      "body": "己身數到同源，再數到對方，總世數即親等（民法第 968 條）。"
+    },
+    {
+      "name": "姻親",
+      "body": "血親之配偶、配偶之血親、配偶之血親之配偶。"
+    },
+    {
+      "name": "父母的權利義務",
+      "body": "對未成年子女有保護及教養的權利義務（民法第 1084 條）。"
+    },
+    {
+      "name": "志願結社",
+      "body": "自願加入、自由退出，為共同目的而組成。"
+    },
+    {
+      "name": "非暴力解決爭議",
+      "body": "協商、調解、仲裁、訴訟。"
+    },
+    {
+      "name": "兒童與少年",
+      "body": "兒童未滿十二歲；少年十二歲以上未滿十八歲。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "h8-07-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "血親分類",
+      "q": "小明的下列親屬中，哪一位是他的旁系血親？",
+      "choices": [
+        "父親",
+        "孫子",
+        "叔叔",
+        "外婆"
+      ],
+      "answer": 2,
+      "explain": "叔叔是父親的兄弟，與小明出於同源（祖父母），不是小明所從出或從小明所出，屬於旁系血親。\n其他選項：「父親」是小明所從出的直系血親；「孫子」是從小明所出的直系血親；「外婆」是母親的母親，也是小明所從出的直系血親。\n答案是「叔叔」。",
+      "codes": [
+        "公 Ba-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "h8-07-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "親子權利義務",
+      "q": "依民法規定，父母對於未成年子女有什麼權利義務？",
+      "choices": [
+        "有保護及教養的權利義務",
+        "可以決定已成年子女的結婚對象",
+        "可以不顧子女的意願，強迫子女從事任何工作",
+        "只需要提供金錢，不需要管教與保護"
+      ],
+      "answer": 0,
+      "explain": "民法第 1084 條規定，父母對於未成年子女有保護及教養的權利義務。\n其他選項：「可以決定已成年子女的結婚對象」不對，成年人的婚姻由本人決定；「可以不顧子女的意願，強迫子女從事任何工作」不對，保護與教養不包括任意強迫；「只需要提供金錢，不需要管教與保護」與條文不符。\n答案是「有保護及教養的權利義務」。",
+      "codes": [
+        "公 Ba-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "h8-07-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "志願結社的特徵",
+      "q": "下列哪一種團體最符合「志願結社」的特徵？",
+      "choices": [
+        "因戶籍所在地而被劃入的里",
+        "依學校編班規定而進入的班級",
+        "出生後就屬於的家庭",
+        "自願加入、可自由退出的動物保護協會"
+      ],
+      "answer": 3,
+      "explain": "志願結社是人民基於共同興趣或理念自願組成的團體，可自願加入、自由退出，動物保護協會符合這些特徵。\n其他選項：「因戶籍所在地而被劃入的里」是依居住地劃分，不是自願組成；「依學校編班規定而進入的班級」是由學校編入；「出生後就屬於的家庭」不是依意願加入的團體。\n答案是「自願加入、可自由退出的動物保護協會」。",
+      "codes": [
+        "公 Bb-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h8-07-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "親等計算",
+      "q": "小華的父親有一位哥哥，這位伯父的兒子（堂哥）與小華，在法律上是什麼關係？",
+      "choices": [
+        "二親等旁系血親",
+        "四親等旁系血親",
+        "三親等旁系血親",
+        "四親等直系血親"
+      ],
+      "answer": 1,
+      "explain": "從小華往上數到同源的直系血親（祖父）：小華到父親一世、父親到祖父二世；再從祖父往下數到對方：祖父到伯父三世、伯父到堂哥四世，總世數為四，所以是四親等旁系血親。\n其他選項：「二親等旁系血親」是兄弟姊妹的親等；「三親等旁系血親」是叔伯姑的親等；「四親等直系血親」不對，堂哥不是小華所從出或從小華所出，是旁系而非直系。\n答案是「四親等旁系血親」。",
+      "codes": [
+        "公 Ba-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "h8-07-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "民主參與",
+      "q": "市政府打算訂定公園夜間使用的新規定，先在網站公告草案，開放民眾在一段期間內提出意見，並舉辦說明會。這樣的做法主要是為了什麼？",
+      "choices": [
+        "讓人民在政策決定前有機會表達意見，使決策更透明",
+        "讓所有民眾提出的意見都必須全部採納",
+        "讓人民不知道政策內容，以減少爭議",
+        "讓政府不必再依照法律執行政策"
+      ],
+      "answer": 0,
+      "explain": "政策定案前公告並徵詢意見，可以讓人民表達看法、讓機關掌握更完整的資訊，也提高決策的透明度與正當性。\n其他選項：「讓所有民眾提出的意見都必須全部採納」不對，意見供機關參考，不代表全部採納；「讓人民不知道政策內容，以減少爭議」與公告的目的相反；「讓政府不必再依照法律執行政策」不對，政府仍須依法行政。\n答案是「讓人民在政策決定前有機會表達意見，使決策更透明」。",
+      "codes": [
+        "公 Ca-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h8-07-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "非暴力解決爭議",
+      "q": "鄰居甲、乙因深夜噪音爭執不下，兩人請一位中立的第三人協助溝通、尋找共識，但最後要不要接受方案，仍由雙方自己決定。這種方式最接近下列何者？",
+      "choices": [
+        "訴訟",
+        "仲裁",
+        "協商",
+        "調解"
+      ],
+      "answer": 3,
+      "explain": "有中立第三人協助、結果須雙方同意，是「調解」的特徵。\n其他選項：「訴訟」是由法院依法審判並作出判決；「仲裁」是雙方約定由仲裁人作出有拘束力的判斷，不是由雙方自己決定；「協商」是雙方直接談，沒有第三人協助。\n答案是「調解」。",
+      "codes": [
+        "公 Ca-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-07-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "媒體識讀",
+      "q": "某則短影片標題寫著「某社區明年將蓋垃圾場」，但沒有說明消息來源，留言卻有很多人在轉發。依媒體識讀的原則，閱聽人最適當的做法是什麼？",
+      "choices": [
+        "因為轉發的人很多，所以先相信它",
+        "先轉發提醒親友，之後有空再查證",
+        "先查證來源，並對照官方公告或多方報導，再決定是否轉發",
+        "只看與自己想法相同的留言來判斷真假"
+      ],
+      "answer": 2,
+      "explain": "資訊沒有來源時，應先查證並對照官方公告或多方報導，再決定是否傳播，以避免散布假訊息。\n其他選項：「因為轉發的人很多，所以先相信它」不對，轉發數不等於真實；「先轉發提醒親友，之後有空再查證」可能先散布了錯誤訊息；「只看與自己想法相同的留言來判斷真假」會落入同溫層，無法客觀判斷。\n答案是「先查證來源，並對照官方公告或多方報導，再決定是否轉發」。",
+      "codes": [
+        "公 Cb-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h8-07-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "姻親與親等",
+      "q": "小芳的先生有一位弟弟（小芳的小叔）。依民法規定，小芳與這位小叔的關係是什麼？",
+      "choices": [
+        "一親等直系姻親",
+        "二親等旁系姻親",
+        "二親等旁系血親",
+        "三親等旁系姻親"
+      ],
+      "answer": 1,
+      "explain": "小叔是小芳先生（配偶）的血親，所以與小芳是姻親，親系與親等依配偶來計算。先生與弟弟是兄弟，為二親等旁系血親，因此小芳與小叔是二親等旁系姻親。\n其他選項：「一親等直系姻親」是配偶的父母那一類；「二親等旁系血親」不對，小芳與小叔沒有血緣關係；「三親等旁系姻親」親等算錯，兄弟是二親等。\n答案是「二親等旁系姻親」。",
+      "codes": [
+        "公 Ba-Ⅳ-3"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年社會科第 14 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：繼親親屬關係（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年社會科第 46 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：社群網路與公共意見（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年社會科第 47 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：統計判讀與媒體識讀（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年社會科第 48 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：媒體識讀與資訊查核（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 14 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：姊妹婚姻與親屬關係（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 15 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：媒體立場與閱聽人識讀（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 24 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：網路投票與公共事務參與（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 26 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：已婚女性勞動力參與與家務（圖表題，推測）（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 25 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：旁系血親與民意代表選舉（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 34 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：選舉與公民投票類型（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 35 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：媒體報導與公共意見（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「志願服務」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%BF%97%E9%A1%98%E6%9C%8D%E5%8B%99"
+    },
+    {
+      "label": "均一教育平台：搜尋「公共參與」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%85%AC%E5%85%B1%E5%8F%83%E8%88%87"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

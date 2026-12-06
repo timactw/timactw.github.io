@@ -1,0 +1,334 @@
+{
+  "id": "h8-02",
+  "subject": "social",
+  "grade": 8,
+  "order": 2,
+  "title": "明清時期與晚清變局",
+  "codes": [
+    {
+      "code": "歷 Ia-Ⅳ-1",
+      "text": "明、清時期東亞世界的變動。"
+    },
+    {
+      "code": "歷 Ia-Ⅳ-2",
+      "text": "明、清時期東亞世界的商貿與文化交流。"
+    },
+    {
+      "code": "歷 Ib-Ⅳ-1",
+      "text": "晚清時期的東西方接觸與衝突。"
+    },
+    {
+      "code": "歷 Ib-Ⅳ-2",
+      "text": "甲午戰爭後的政治體制變革。"
+    },
+    {
+      "code": "歷 Ic-Ⅳ-1",
+      "text": "城市風貌的改變與新媒體的出現。"
+    },
+    {
+      "code": "歷 Ic-Ⅳ-2",
+      "text": "家族與婦女角色的轉變。"
+    }
+  ],
+  "intro": "這個單元學明清統治、鴉片戰爭、自強運動到清末變革，以及城市與婦女角色的轉變，會考常考條約內容、因果與比較。",
+  "sections": [
+    {
+      "title": "明朝的統治與海外交流",
+      "points": [
+        "1368年朱元璋建立明朝；廢除宰相，由六部直接向皇帝負責，並設錦衣衛，君權高度集中。",
+        "明成祖（永樂帝）遷都北京；1405年起鄭和七次下西洋，到達東南亞、印度洋沿岸甚至東非，加強朝貢關係。",
+        "張居正推行一條鞭法，把賦稅與徭役合併、折成白銀繳納；當時海外白銀大量流入，白銀成為重要貨幣。",
+        "明朝中期以後東南沿海有倭寇之患；1644年李自成攻入北京，明朝滅亡。"
+      ],
+      "svg": "<svg viewBox=\"0 0 440 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"80\" x2=\"428\" y2=\"80\"/><circle cx=\"45\" cy=\"80\" r=\"5\" class=\"hl\"/><text x=\"45\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1368</text><text x=\"45\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">明朝</text><text x=\"45\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">建立</text><circle cx=\"132\" cy=\"80\" r=\"5\" class=\"hl2\"/><text x=\"132\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1405</text><text x=\"132\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">鄭和</text><text x=\"132\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">首航</text><circle cx=\"220\" cy=\"80\" r=\"5\" class=\"hl\"/><text x=\"220\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1644</text><text x=\"220\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">清軍</text><text x=\"220\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">入關</text><circle cx=\"308\" cy=\"80\" r=\"5\" class=\"hl2\"/><text x=\"308\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1683</text><text x=\"308\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">鄭氏降清</text><text x=\"308\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">臺灣入清</text><circle cx=\"395\" cy=\"80\" r=\"5\" class=\"hl\"/><text x=\"395\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1842</text><text x=\"395\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">南京</text><text x=\"395\" y=\"123\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">條約</text></svg>",
+      "caption": "明清到晚清初期的重要年代。"
+    },
+    {
+      "title": "清朝的建立與盛世",
+      "points": [
+        "努爾哈赤建立後金（1616年），皇太極改國號為清（1636年）；1644年清軍入關，以八旗為主要軍事組織。",
+        "康熙帝平定三藩之亂、1683年鄭氏降清、臺灣納入清朝統治，並於1689年與俄國簽訂尼布楚條約，劃定東北邊界。",
+        "雍正帝設軍機處，使皇權更集中；乾隆帝時疆域達到最大，並限定廣州為對西方的唯一通商口岸（一口通商）。",
+        "1793年英國使節馬戛爾尼來訪要求擴大通商，清朝以天朝上國自居，沒有接受。"
+      ]
+    },
+    {
+      "title": "鴉片戰爭與不平等條約",
+      "points": [
+        "清朝長期限制通商，英國對華貿易逆差，便大量輸入鴉片，造成白銀外流與社會危害。",
+        "林則徐在虎門銷毀鴉片，英國藉此出兵，清朝戰敗，1842年簽訂南京條約：割讓香港島、開放廣州、廈門、福州、寧波、上海五口通商、賠款。",
+        "其後補充條約又給予外國領事裁判權、協定關稅與片面最惠國待遇，使中國主權受損。",
+        "英法聯軍後簽訂天津條約與北京條約，增開口岸、允許外國公使駐京與傳教、割讓九龍司一帶給英國。"
+      ],
+      "svg": "<svg viewBox=\"0 0 440 248\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"8\" width=\"300\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"220.0\" y=\"28.5\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">英國對華貿易逆差，輸入鴉片</text><line x1=\"220.0\" y1=\"40\" x2=\"220.0\" y2=\"58\"/><polyline points=\"216.5,49.7 220.0,58 223.5,49.7\"/><rect x=\"70\" y=\"58\" width=\"300\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"220.0\" y=\"78.5\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">鴉片流行、白銀外流</text><line x1=\"220.0\" y1=\"90\" x2=\"220.0\" y2=\"108\"/><polyline points=\"216.5,99.7 220.0,108 223.5,99.7\"/><rect x=\"70\" y=\"108\" width=\"300\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"220.0\" y=\"128.5\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">林則徐在虎門銷煙</text><line x1=\"220.0\" y1=\"140\" x2=\"220.0\" y2=\"158\"/><polyline points=\"216.5,149.7 220.0,158 223.5,149.7\"/><rect x=\"70\" y=\"158\" width=\"300\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"220.0\" y=\"178.5\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">英國出兵，清朝戰敗</text><line x1=\"220.0\" y1=\"190\" x2=\"220.0\" y2=\"208\"/><polyline points=\"216.5,199.7 220.0,208 223.5,199.7\"/><rect x=\"70\" y=\"208\" width=\"300\" height=\"32\" rx=\"6\" class=\"soft2\"/><text x=\"220.0\" y=\"228.5\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">簽訂南京條約（1842年）</text></svg>",
+      "caption": "鴉片戰爭的起因與結果。"
+    },
+    {
+      "title": "內亂與自強運動",
+      "points": [
+        "1851年洪秀全在廣西金田起義，建立太平天國，後以南京為首都（天京）；曾國藩的湘軍等地方武力協助平定。",
+        "自強運動（洋務運動）以「中學為體，西學為用」為口號，設江南製造總局、福州船政局、輪船招商局與京師同文館，學習西方軍事與工業技術。",
+        "自強運動偏重器物技術，政治制度與思想沒有改變，因此成效有限。",
+        "同一時期的日本在1868年進行明治維新，學習範圍包括政治、軍事、教育與經濟，國力快速增強。"
+      ]
+    },
+    {
+      "title": "甲午戰爭與政治改革",
+      "points": [
+        "1894年中日因朝鮮問題爆發甲午戰爭，清朝戰敗，1895年簽訂馬關條約：割讓臺灣、澎湖與遼東半島、賠款二億兩白銀、承認朝鮮獨立、增開通商口岸。",
+        "遼東半島因俄、德、法三國干涉，日本後來讓清朝以付款方式取回。",
+        "戰敗後知識分子認為須改革制度：1898年康有為、梁啟超輔佐光緒帝推動戊戌變法，因慈禧太后發動政變而失敗。",
+        "1900年義和團事件引來八國聯軍，1901年簽訂辛丑條約；之後清廷推行新政：廢科舉（1905年）、辦新式學堂、編練新軍，1908年公布欽定憲法大綱。",
+        "孫中山1894年創興中會、1905年組中國同盟會，主張推翻清朝、建立民國，提倡三民主義。"
+      ]
+    },
+    {
+      "title": "城市、媒體與家族婦女",
+      "points": [
+        "通商口岸開放後，上海等城市出現租界與新式商業、電報、鐵路與郵政，城市風貌改變。",
+        "新式報紙興起，如1872年創刊的《申報》與梁啟超等人辦的《時務報》，讓新知識與時事更快傳播。",
+        "婦女角色開始轉變：有人主張廢除纏足、創辦女學堂，女性有更多受教育的機會。",
+        "家族制度仍然重要，但新式學校與城市工作機會，使年輕人與婦女的生活選擇增加。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "明朝政治",
+      "body": "1368年建立；廢宰相、六部歸皇帝；錦衣衛"
+    },
+    {
+      "name": "鄭和下西洋",
+      "body": "明成祖時；1405年起七次，最遠到東非"
+    },
+    {
+      "name": "康熙",
+      "body": "1683年鄭氏降清、臺灣入清；1689年尼布楚條約"
+    },
+    {
+      "name": "南京條約",
+      "body": "1842年；割香港島、五口通商、賠款"
+    },
+    {
+      "name": "自強運動",
+      "body": "中學為體、西學為用；偏重器物，制度未變"
+    },
+    {
+      "name": "馬關條約",
+      "body": "1895年；割臺澎與遼東半島、賠款二億兩"
+    },
+    {
+      "name": "戊戌變法",
+      "body": "1898年；康有為、梁啟超、光緒帝；慈禧政變失敗"
+    },
+    {
+      "name": "清末新政",
+      "body": "1905年廢科舉；1908年欽定憲法大綱"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "h8-02-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "明代君權集中",
+      "q": "明太祖廢除宰相，改由六部直接向皇帝負責。這項措施最主要的結果是什麼？",
+      "choices": [
+        "中書省、門下省與尚書省的分工更細",
+        "地方權力擴大，皇帝很難直接指揮",
+        "君權更為集中",
+        "外戚與宰相共同決定重要政策"
+      ],
+      "answer": 2,
+      "explain": "宰相被廢，政務由六部直接向皇帝負責，皇帝權力更集中。其他選項：三省分工是唐代制度；題意是皇帝直接指揮六部，不是地方分權；廢宰相正是為了避免大臣分享決策。答案是君權更為集中。",
+      "codes": [
+        "歷 Ia-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-02-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "南京條約內容",
+      "q": "1842年清朝與英國簽訂南京條約，其內容包含下列哪一項？",
+      "choices": [
+        "割讓香港島給英國",
+        "割讓臺灣與澎湖",
+        "承認朝鮮獨立並賠款二億兩白銀",
+        "同意外國公使常駐北京"
+      ],
+      "answer": 0,
+      "explain": "南京條約內容有割讓香港島、開放五口通商、賠款。其他選項：割讓臺灣、澎湖與承認朝鮮獨立屬1895年馬關條約；公使駐京是1858年天津條約之後的內容。答案是割讓香港島給英國。",
+      "codes": [
+        "歷 Ib-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-02-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "康熙帝事蹟",
+      "q": "下列哪一件事發生在康熙帝統治時期？",
+      "choices": [
+        "設立軍機處",
+        "限定廣州為唯一通商口岸",
+        "推動戊戌變法",
+        "與俄國簽訂尼布楚條約，劃定東北邊界"
+      ],
+      "answer": 3,
+      "explain": "1689年尼布楚條約由康熙帝時期訂立。其他選項：軍機處是雍正帝所設；一口通商是乾隆時期的政策；戊戌變法是光緒帝時期（1898年）。答案是與俄國簽訂尼布楚條約，劃定東北邊界。",
+      "codes": [
+        "歷 Ia-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-02-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "自強運動特色",
+      "q": "史料（改寫）：「我們應學習西方的堅船利砲，設立工廠製造槍砲與輪船；至於國家的政治制度與倫理思想，仍應維持舊有的樣子。」這段話最能代表下列哪一個運動的主張？",
+      "choices": [
+        "戊戌變法",
+        "自強運動",
+        "太平天國運動",
+        "辛亥革命"
+      ],
+      "answer": 1,
+      "explain": "只學習西方軍事與工業技術，卻不改政治制度與思想，是自強運動「中學為體，西學為用」的特色。其他選項：戊戌變法主張改革政治制度；太平天國是農民起事；辛亥革命要推翻清朝並建立民國，都與題意不同。答案是自強運動。",
+      "codes": [
+        "歷 Ib-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-02-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "甲午戰後的反應",
+      "q": "清朝在甲午戰爭中敗給日本，簽訂馬關條約。這件事對當時的中國有什麼影響？",
+      "choices": [
+        "自強運動從此開始推動",
+        "太平天國運動因此興起",
+        "清廷從此開始實施科舉制度",
+        "更多知識分子主張改革政治制度，出現戊戌變法"
+      ],
+      "answer": 3,
+      "explain": "甲午戰敗使人們認為只學技術不夠，於是主張改革制度，1898年有戊戌變法。其他選項：自強運動在戰前十幾年就已展開；太平天國在1851年起事，早於甲午戰爭；科舉制度隋朝就已創立，清末反而在1905年廢除。答案是更多知識分子主張改革政治制度，出現戊戌變法。",
+      "codes": [
+        "歷 Ib-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h8-02-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "近代年代判讀",
+      "q": "下圖標示四個時間區間。清朝在甲午戰爭戰敗後簽訂馬關條約，應落在哪一個區間？",
+      "svg": "<svg viewBox=\"0 0 440 135\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"70\" x2=\"420\" y2=\"70\"/><line x1=\"20\" y1=\"62\" x2=\"20\" y2=\"78\"/><text x=\"20\" y=\"95\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1840</text><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"78\"/><text x=\"120\" y=\"95\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1860</text><line x1=\"220\" y1=\"62\" x2=\"220\" y2=\"78\"/><text x=\"220\" y=\"95\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1880</text><line x1=\"320\" y1=\"62\" x2=\"320\" y2=\"78\"/><text x=\"320\" y=\"95\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1900</text><text x=\"70\" y=\"52\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">甲</text><text x=\"170\" y=\"52\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">乙</text><text x=\"270\" y=\"52\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">丙</text><text x=\"370\" y=\"52\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">丁</text><text x=\"370\" y=\"120\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">（1900年以後）</text></svg>",
+      "choices": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "answer": 2,
+      "explain": "馬關條約簽訂於1895年，介於1880年與1900年之間，也就是丙區間。甲區間（1840至1860年）有南京條約、英法聯軍；乙區間（1860至1880年）有自強運動初期；丁區間是1900年以後（如辛丑條約）。答案是丙。",
+      "codes": [
+        "歷 Ib-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-02-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "日清近代化比較",
+      "q": "表：甲：日本明治維新，改革範圍包含政治、軍事、教育與經濟，並制定憲法；乙：清朝自強運動，以購買船砲、設廠為主，政治制度不變。下列何者最能解釋兩國在甲午戰爭中結果不同的原因之一？",
+      "choices": [
+        "日本的改革較全面，清朝偏重技術層面",
+        "清朝完全沒有學習西方",
+        "日本改革時沒有受到西方影響",
+        "清朝在甲午戰爭前已廢除科舉造成人才不足"
+      ],
+      "answer": 0,
+      "explain": "表中顯示日本是全面性改革，清朝以技術為主，國力差異因此擴大。其他選項：清朝設有工廠與船政局，並非完全沒學西方；日本明治維新正是以學習西方為主；清朝廢科舉在1905年，晚於1894年甲午戰爭。答案是日本的改革較全面，清朝偏重技術層面。",
+      "codes": [
+        "歷 Ib-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h8-02-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "婦女角色轉變",
+      "q": "史料（改寫）：「某報刊登文章，呼籲女子不應再纏足，並鼓勵家長送女孩進入新式學堂讀書。」這段文字最能反映清末社會出現下列哪一種變化？",
+      "choices": [
+        "婦女已經取得投票與參政的權利",
+        "婦女的教育與身體自主開始受到重視",
+        "科舉考試開始開放女子報考",
+        "傳統家族制度在短時間內完全消失"
+      ],
+      "answer": 1,
+      "explain": "文章主張不纏足與女子讀書，反映新式報紙與女學興起後，人們開始重視婦女的教育與身體自主。其他選項：史料沒有提到投票參政；清末科舉並未開放女子應考，且在1905年已廢除；家族制度仍存在，不是短時間消失。答案是婦女的教育與身體自主開始受到重視。",
+      "codes": [
+        "歷 Ic-Ⅳ-2"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年社會科第 19 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：義和團與教匪排外（圖表題，推測）（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年社會科第 52 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：自強運動與商人事業（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 7 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：晚清歐洲思潮與女權（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 50 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：鴉片貿易與近代中國（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 51 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：巴斯商人墓碑與南京條約（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 6 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：八國聯軍歌詞（圖表題，推測）（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 30 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：清末女權主張與共和革命（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 38 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：晚清上海租界自來水（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「明清」",
+      "url": "https://www.junyiacademy.org/search?q=%E6%98%8E%E6%B8%85"
+    },
+    {
+      "label": "均一教育平台：搜尋「鴉片戰爭」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%B4%89%E7%89%87%E6%88%B0%E7%88%AD"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

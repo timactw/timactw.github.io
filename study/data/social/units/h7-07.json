@@ -1,0 +1,369 @@
+{
+  "id": "h7-07",
+  "subject": "social",
+  "grade": 7,
+  "order": 7,
+  "title": "臺灣的人口、產業與區域發展",
+  "codes": [
+    {
+      "code": "地 Ad-Ⅳ-1",
+      "text": "臺灣的人口成長與分布。"
+    },
+    {
+      "code": "地 Ad-Ⅳ-2",
+      "text": "臺灣的人口組成。"
+    },
+    {
+      "code": "地 Ad-Ⅳ-3",
+      "text": "多元族群的文化特色。"
+    },
+    {
+      "code": "地 Ae-Ⅳ-1",
+      "text": "臺灣農業經營的特色。"
+    },
+    {
+      "code": "地 Ae-Ⅳ-2",
+      "text": "臺灣工業發展的特色。"
+    },
+    {
+      "code": "地 Ae-Ⅳ-3",
+      "text": "臺灣的國際貿易與全球關連。"
+    },
+    {
+      "code": "地 Af-Ⅳ-1",
+      "text": "聚落體系與交通網絡。"
+    },
+    {
+      "code": "地 Af-Ⅳ-2",
+      "text": "都市發展與都市化。"
+    },
+    {
+      "code": "地 Af-Ⅳ-3",
+      "text": "臺灣的區域發展及其空間差異。"
+    }
+  ],
+  "intro": "這個單元學臺灣的人口成長與組成、農業與工業發展特色、國際貿易，以及聚落、都市化與區域差異。會考常考人口金字塔與少子高齡化、工業發展時序、產業區位判斷，以及都市化現象；不需要背統計數字。",
+  "sections": [
+    {
+      "title": "人口成長與少子高齡化",
+      "points": [
+        "人口變動來自出生、死亡與遷入、遷出；出生率下降、平均壽命延長，會改變人口結構。",
+        "少子化：出生人口減少，幼年人口比例下降；高齡化：老年人口比例上升。兩者通常同時發生。",
+        "人口金字塔：由下到上表示年齡由小到大。底部寬、頂端尖是幼年人口多的類型；底部變窄、中上部變寬，表示少子化與高齡化。",
+        "影響：勞動力與扶養負擔改變（青壯年扶養老人的負擔變重）、學校與托育需求減少、醫療與長照需求增加。",
+        "人口分布不均：集中在西部平原與都會區，東部與山地人口稀少。"
+      ],
+      "svg": "<svg viewBox=\"0 0 440 205\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"15,150 25,120 37,90 50,60 62,30 78,30 90,60 103,90 115,120 125,150\" class=\"soft\"/><polygon points=\"190,150 186,120 184,90 192,60 208,30 232,30 248,60 256,90 254,120 250,150\" class=\"soft\"/><polygon points=\"350,150 342,120 332,90 330,60 340,30 400,30 410,60 408,90 398,120 390,150\" class=\"soft\"/><text x=\"70\" y=\"175\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">金字塔形</text><text x=\"70\" y=\"195\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">（出生率高）</text><text x=\"220\" y=\"175\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">桶形</text><text x=\"220\" y=\"195\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">（成長趨緩）</text><text x=\"370\" y=\"175\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">甕形</text><text x=\"370\" y=\"195\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">（少子化、高齡化）</text><text x=\"220\" y=\"16\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">上方＝年齡愈大；愈寬＝人口愈多</text></svg>",
+      "caption": "三種人口金字塔：愈往右，幼年人口比例愈低、老年人口比例愈高。"
+    },
+    {
+      "title": "人口組成與多元族群",
+      "points": [
+        "臺灣人口由多個族群組成：原住民族、閩南人、客家人、戰後來臺的外省人，以及近年因婚姻等原因移居的新住民。",
+        "原住民族屬南島語族，主要分布在山地、東部與蘭嶼等地，有各自的語言、祭儀與傳統技藝。",
+        "閩南人與客家人是明清以來陸續移入的漢人；客家人在桃園、新竹、苗栗一帶與其他地區都有聚居。",
+        "新住民指從其他國家或地區移居並定居臺灣的人，為臺灣社會增添語言、飲食與節慶文化。",
+        "多元文化：尊重不同族群的語言、節慶與信仰，讓不同族群彼此理解、共同生活。"
+      ]
+    },
+    {
+      "title": "臺灣農業經營的特色",
+      "points": [
+        "臺灣山地丘陵多、平原小，農家耕地規模小，需要提高單位面積的價值。",
+        "精緻農業：運用溫室、品種改良、品牌包裝與產銷合作，生產高品質、高價格的農產品。",
+        "農業分區：平原多種稻米與蔬果；南部與熱帶氣候地區可種熱帶水果；山地多種茶與高冷蔬菜；西南沿海有魚塭養殖。",
+        "休閒農業與地方品牌：結合觀光與體驗，增加農業收入。",
+        "國際貿易自由化後，農產品面臨進口競爭，因此更重視品質、品牌與特色。"
+      ]
+    },
+    {
+      "title": "工業發展的特色",
+      "points": [
+        "1950 年代：進口替代，發展紡織、食品等輕工業，供應國內市場。",
+        "1960 年代：政府設立加工出口區（1966 年高雄加工出口區），利用勞力優勢與外銷，走出口導向。",
+        "1970 年代：推動十大建設，擴建港口、機場、公路與鐵路，並發展鋼鐵、石化等重化工業。",
+        "1980 年起：設立新竹科學園區（1980 年），發展資訊電子與半導體等高科技產業。",
+        "工業區位條件：勞力與人才、交通與港口、市場、原料與政策；高科技產業更重視人才、研發與國際運輸。"
+      ],
+      "svg": "<svg viewBox=\"0 0 460 165\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"70\" x2=\"440\" y2=\"70\" class=\"hl\" /><circle cx=\"60\" cy=\"70\" r=\"5\" class=\"soft2\"/><text x=\"60\" y=\"50\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1950 年代</text><text x=\"60\" y=\"98\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">進口替代</text><text x=\"60\" y=\"120\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">輕工業</text><circle cx=\"160\" cy=\"70\" r=\"5\" class=\"soft2\"/><text x=\"160\" y=\"50\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1960 年代</text><text x=\"160\" y=\"98\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">加工出口區</text><text x=\"160\" y=\"120\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">出口導向</text><circle cx=\"260\" cy=\"70\" r=\"5\" class=\"soft2\"/><text x=\"260\" y=\"50\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1970 年代</text><text x=\"260\" y=\"98\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">十大建設</text><text x=\"260\" y=\"120\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">重化工業</text><circle cx=\"370\" cy=\"70\" r=\"5\" class=\"soft2\"/><text x=\"370\" y=\"50\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1980 年起</text><text x=\"370\" y=\"98\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">科學園區</text><text x=\"370\" y=\"120\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">高科技產業</text><text x=\"230\" y=\"150\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">產業重心：輕工業 → 出口擴張 → 重化工業 → 高科技</text></svg>",
+      "caption": "臺灣工業發展的階段：由輕工業到出口導向，再到重化工業與高科技。"
+    },
+    {
+      "title": "國際貿易與全球關連",
+      "points": [
+        "臺灣天然資源有限、國內市場小，因此長期進口原料與能源，加工成工業產品再出口。",
+        "貿易依存度高：經濟發展與國際市場關係密切，易受全球景氣影響。",
+        "運輸：海運靠港口，空運靠機場；高雄港、基隆港、臺中港與桃園機場是重要的貨物與人員進出門戶。",
+        "全球分工：臺灣廠商參與全球供應鏈，零組件與成品與世界各地互相連結。",
+        "國際貿易讓臺灣取得資源與市場，但也需要分散市場、提升產品附加價值，降低風險。"
+      ]
+    },
+    {
+      "title": "聚落、都市化與區域發展",
+      "points": [
+        "聚落依住宅分布分為集村（房屋緊鄰、密集）與散村（房屋分散在田野之間）；水源、地形、開墾與治安都會影響型態。",
+        "都市化：人口與產業向都市集中，都市人口比例上升；都會區以大都市為核心，結合周邊衛星市鎮，居民多有通勤往來。",
+        "都市問題：交通擁擠、房價與房租上升、空氣與噪音汙染；對策包括發展大眾運輸、都市更新與整體規劃。",
+        "交通網絡：西部平原人口多、交通線密集（鐵路、高速公路、高鐵）；東部受山脈阻隔，交通較不便，發展受限。",
+        "區域特色：北部是政治、經濟與服務業中心；中部以精密機械等產業為特色；南部有港口與重化工業；東部以農業與觀光為主。",
+        "區域差異：資源、交通與人口不同，使各區發展程度不一；政府推動區域平衡與地方創生。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 250\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"205,20 225,45 240,100 245,150 232,195 215,222 195,205 180,170 165,120 178,70\" class=\"soft\"/><line x1=\"172\" y1=\"85\" x2=\"242\" y2=\"85\" stroke-dasharray=\"4 4\"/><line x1=\"170\" y1=\"155\" x2=\"245\" y2=\"155\" stroke-dasharray=\"4 4\"/><text x=\"10\" y=\"55\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">北部：政經中心、服務業</text><text x=\"10\" y=\"125\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">中部：精密機械</text><text x=\"10\" y=\"195\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">南部：港口與重化工業</text><text x=\"258\" y=\"120\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">東部：農業、觀光</text><text x=\"200\" y=\"238\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">臺灣區域發展特色（示意，區界非精確）</text></svg>",
+      "caption": "臺灣各區域的產業特色（示意）。"
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "少子化與高齡化",
+      "body": "出生人口減少、老年人口比例上升，常同時發生"
+    },
+    {
+      "name": "人口分布",
+      "body": "集中在西部平原與都會區，東部與山地稀少"
+    },
+    {
+      "name": "族群組成",
+      "body": "原住民族、閩南人、客家人、外省人、新住民"
+    },
+    {
+      "name": "精緻農業",
+      "body": "溫室、品種改良、品牌與產銷合作，生產高價值農產品"
+    },
+    {
+      "name": "工業發展順序",
+      "body": "進口替代 → 加工出口區（1966）→ 十大建設 → 科學園區（1980）"
+    },
+    {
+      "name": "貿易特色",
+      "body": "進口原料與能源，加工後出口；貿易依存度高"
+    },
+    {
+      "name": "集村與散村",
+      "body": "集村房屋緊鄰；散村房屋分散在田野之間"
+    },
+    {
+      "name": "都市化",
+      "body": "人口與產業向都市集中，帶來交通、房價與環境問題"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "h7-07-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "少子化",
+      "q": "下列哪一項最能反映「少子化」的現象？",
+      "choices": [
+        "老年人口占總人口的比例上升",
+        "出生人口減少，幼年人口占總人口比例下降",
+        "平均壽命延長",
+        "人口由鄉村大量遷往都市"
+      ],
+      "answer": 1,
+      "explain": "少子化是指出生人口減少，使幼年人口比例下降。老年人口比例上升與平均壽命延長，屬於高齡化；人口由鄉村遷往都市，則是都市化或人口遷移的現象。答案是 出生人口減少，幼年人口占總人口比例下降。",
+      "codes": [
+        "地 Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-07-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "新住民",
+      "q": "臺灣社會常用「新住民」一詞，其意思最接近下列何者？",
+      "choices": [
+        "明清時期來臺開墾的漢人",
+        "1949 年前後隨政府來臺的人民",
+        "長期居住在山地的南島語族",
+        "因婚姻等原因，從其他國家或地區移居並定居臺灣的人"
+      ],
+      "answer": 3,
+      "explain": "新住民指近年因婚姻等原因，從其他國家或地區移居臺灣並定居的人。明清時期來臺的漢人通常稱閩南人或客家人；1949 年前後來臺者多稱為外省人；居住山地的南島語族是原住民族。答案是 因婚姻等原因，從其他國家或地區移居並定居臺灣的人。",
+      "codes": [
+        "地 Ad-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-07-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "貿易特色",
+      "q": "臺灣天然資源有限、國內市場較小，長期發展出下列哪一種經濟特色？",
+      "choices": [
+        "進口原料與能源，加工製成工業產品後再出口",
+        "把原料大量出口，工業產品全靠進口",
+        "以國內市場為主，與外國很少往來",
+        "禁止外國商品與外資進入"
+      ],
+      "answer": 0,
+      "explain": "臺灣資源有限，所以需要進口原料與能源，加工成工業產品後出口到國際市場，貿易依存度高。把原料大量出口不符合臺灣的資源條件；與外國很少往來和臺灣高度貿易的事實不符；臺灣也歡迎外資，並非全面禁止外國商品。答案是 進口原料與能源，加工製成工業產品後再出口。",
+      "codes": [
+        "地 Ae-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "h7-07-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "工業發展時序",
+      "q": "下列三件臺灣工業發展大事：\n甲：新竹科學園區設立\n乙：高雄加工出口區設立\n丙：十大建設推動\n依時間先後排列，下列何者正確？",
+      "choices": [
+        "甲→乙→丙",
+        "乙→甲→丙",
+        "乙→丙→甲",
+        "丙→乙→甲"
+      ],
+      "answer": 2,
+      "explain": "高雄加工出口區設立於 1966 年，十大建設在 1970 年代推動，新竹科學園區設立於 1980 年，所以順序是乙、丙、甲。其他排列都把科學園區放得太早，或把十大建設放在加工出口區之前，與年代不符。答案是 乙→丙→甲。",
+      "codes": [
+        "地 Ae-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-07-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "人口金字塔判讀",
+      "q": "下圖是三種人口金字塔示意圖。若某地長期少子化且高齡化，其人口金字塔最可能是哪一個？",
+      "svg": "<svg viewBox=\"0 0 440 205\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"15,150 25,120 37,90 50,60 62,30 78,30 90,60 103,90 115,120 125,150\" class=\"soft\"/><polygon points=\"190,150 186,120 184,90 192,60 208,30 232,30 248,60 256,90 254,120 250,150\" class=\"soft\"/><polygon points=\"350,150 342,120 332,90 330,60 340,30 400,30 410,60 408,90 398,120 390,150\" class=\"soft\"/><text x=\"70\" y=\"175\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">甲</text><text x=\"220\" y=\"175\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">乙</text><text x=\"370\" y=\"175\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">丙</text><text x=\"220\" y=\"16\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">上方＝年齡愈大；愈寬＝人口愈多</text></svg>",
+      "choices": [
+        "甲（底部最寬、向上逐漸變窄）",
+        "丙（底部較窄、中上部較寬）",
+        "乙（上下寬度相近）",
+        "甲與丙都符合"
+      ],
+      "answer": 1,
+      "explain": "少子化會使底部（幼年人口）變窄，高齡化會使上部（老年人口）變寬，所以丙最符合。甲底部最寬，代表幼年人口多；乙各年齡層相近，屬於成長趨緩的桶形；甲與丙不可能同時符合，因為甲的幼年人口比例最高。答案是 丙（底部較窄、中上部較寬）。",
+      "codes": [
+        "地 Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-07-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "精緻農業",
+      "q": "近年臺灣農業強調「精緻農業」，下列何者最符合其內容？",
+      "choices": [
+        "運用溫室、品種改良與品牌包裝，生產高品質、高價格的農產品",
+        "大量擴張耕地，以單一作物大規模量產為主",
+        "停止使用科技，回到傳統人力耕作",
+        "只生產原料，全部以低價外銷"
+      ],
+      "answer": 0,
+      "explain": "精緻農業重視品質與附加價值，會用溫室、品種改良、品牌與產銷合作提高價值。臺灣平原有限，無法大量擴張耕地；停止使用科技與只賣低價原料都不符合提高價值的目標。答案是 運用溫室、品種改良與品牌包裝，生產高品質、高價格的農產品。",
+      "codes": [
+        "地 Ae-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-07-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "產業區位判斷",
+      "q": "一家公司要設立半導體研發與製造廠，需要大量高學歷工程人員、鄰近大學的研究資源，以及便捷的國際運輸。下列哪一個區位最符合條件？",
+      "choices": [
+        "靠近大片農田，可取得廉價土地的地區",
+        "靠近原料產地，可降低原料運費的地區",
+        "靠近大型港口，方便大量進口鐵礦砂的地區",
+        "靠近科學園區與大學，並有機場與高速公路連接的地區"
+      ],
+      "answer": 3,
+      "explain": "半導體屬高科技產業，最重視人才、研發與國際運輸，所以應選靠近科學園區、大學，且機場與高速公路便利的地區。廉價土地與原料運費對高科技產業影響較小；進口鐵礦砂的港口區位，較適合鋼鐵業這類重化工業。答案是 靠近科學園區與大學，並有機場與高速公路連接的地區。",
+      "codes": [
+        "地 Ae-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-07-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "都市化現象",
+      "q": "某都會區在二十年間人口持續增加，市區房價與房租上升，上下班尖峰時段道路與捷運擁擠，郊區出現許多新社區。下列何者最能解釋這些現象？",
+      "choices": [
+        "人口負成長，使許多聚落逐漸消失",
+        "農業機械化後耕地增加，農村人口回流",
+        "都市化與都會區擴張，使人口與產業集中、通勤與住宅需求增加",
+        "離島人口大量外移，導致本島土地閒置"
+      ],
+      "answer": 2,
+      "explain": "人口增加、房價上升、通勤擁擠與郊區新社區，都是都市化與都會區擴張的特徵：人口與產業集中，帶動住宅與交通需求。人口負成長與聚落消失和題幹相反；農村人口回流與郊區新社區不符；離島外移與本島土地閒置，也無法解釋房價上升與交通擁擠。答案是 都市化與都會區擴張，使人口與產業集中、通勤與住宅需求增加。",
+      "codes": [
+        "地 Af-Ⅳ-2"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年社會科第 2 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：日本外籍移工與臺灣勞動力（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年社會科第 5 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：都市化與人均所得（圖表題，推測）（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年社會科第 27 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：人口金字塔與勞動力（圖表題，推測）（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年社會科第 51 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：糖廠轉型與附加價值（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 2 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：農業移工與勞動力老化（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 5 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：離島居民關注議題與區域差異（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 15 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：沿海土地利用變遷（圖表題，推測）（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 23 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：外籍移工來源國與產業性別（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 27 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：製鞋業區位與外移（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 36 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：少子化高齡化與勞動力（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 51 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：臺灣人口分布與立委席次（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「臺灣人口」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%87%BA%E7%81%A3%E4%BA%BA%E5%8F%A3"
+    },
+    {
+      "label": "均一教育平台：搜尋「臺灣產業」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%87%BA%E7%81%A3%E7%94%A2%E6%A5%AD"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

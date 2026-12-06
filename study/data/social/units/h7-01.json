@@ -1,0 +1,295 @@
+{
+  "id": "h7-01",
+  "subject": "social",
+  "grade": 7,
+  "order": 1,
+  "title": "史前臺灣與大航海時代",
+  "codes": [
+    {
+      "code": "歷 Ba-Ⅳ-1",
+      "text": "考古發掘與史前文化。"
+    },
+    {
+      "code": "歷 Ba-Ⅳ-2",
+      "text": "臺灣原住民族的遷徙與傳說。"
+    },
+    {
+      "code": "歷 Bb-Ⅳ-1",
+      "text": "十六、十七世紀東亞海域的各方勢力。"
+    },
+    {
+      "code": "歷 Bb-Ⅳ-2",
+      "text": "原住民族與外來者的接觸。"
+    }
+  ],
+  "intro": "這個單元學臺灣的史前文化、原住民族，以及荷蘭、西班牙、鄭氏在十七世紀的統治。會考常考史前文化辨認、荷西勢力位置與年代排序、史料判讀。",
+  "sections": [
+    {
+      "title": "史前文化",
+      "points": [
+        "史前時代：沒有文字紀錄的時代，只能靠考古發掘的遺址與器物了解當時的生活。",
+        "舊石器時代晚期：長濱文化（臺東八仙洞），以打製石器、狩獵採集為主，是臺灣目前所知較早的人類文化之一。",
+        "新石器時代：出現磨製石器、陶器與農耕。大坌坑文化屬新石器時代早期；圓山文化（臺北，留下貝塚）、卑南文化（臺東，留下石板棺與玉器）屬新石器時代。",
+        "金屬器時代：十三行文化（新北八里）已會煉鐵、使用鐵器，並與外地有交易往來。",
+        "常見迷思：圓山文化與卑南文化的年代有重疊，不要把它們硬排成先後；考試多考「長濱最早、十三行有鐵器」。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 130\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"50\" x2=\"405\" y2=\"50\"/><circle cx=\"40\" cy=\"50\" r=\"6\" class=\"hl\"/><text x=\"40\" y=\"32\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">舊石器</text><text x=\"40\" y=\"76\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">長濱文化</text><text x=\"40\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">臺東八仙洞</text><circle cx=\"153\" cy=\"50\" r=\"6\" class=\"hl2\"/><text x=\"153\" y=\"32\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">新石器早期</text><text x=\"153\" y=\"76\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">大坌坑</text><text x=\"153\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">文化</text><circle cx=\"266\" cy=\"50\" r=\"6\" class=\"hl2\"/><text x=\"266\" y=\"32\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">新石器</text><text x=\"266\" y=\"76\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">圓山文化</text><text x=\"266\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">卑南文化</text><circle cx=\"380\" cy=\"50\" r=\"6\" class=\"hl\"/><text x=\"380\" y=\"32\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">金屬器</text><text x=\"380\" y=\"76\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">十三行</text><text x=\"380\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">文化</text></svg>",
+      "caption": "臺灣史前文化大致由舊石器、新石器走向金屬器時代。"
+    },
+    {
+      "title": "原住民族與南島語族",
+      "points": [
+        "臺灣原住民族屬於南島語族，語言與文化和太平洋、東南亞許多島嶼有關聯。",
+        "各族有自己的語言、祭儀與起源傳說，例如達悟族的飛魚祭、阿美族的豐年祭，因環境不同而發展出不同的生活方式。",
+        "平原的族群（常被稱為平埔族群）較早與外來者接觸，後來與漢人往來頻繁；山區與東部族群保留傳統較久。",
+        "傳統生活以狩獵、採集、漁撈與旱田、燒墾為主，並以部落為單位維持社會秩序。",
+        "傳說與口傳歷史是了解沒有文字時代的重要線索，課綱要求以尊重態度理解各族的差異。"
+      ]
+    },
+    {
+      "title": "大航海時代與東亞海域",
+      "points": [
+        "十六、十七世紀歐洲航海者來到東亞，與明帝國、日本、東南亞各地商人在海上競爭貿易。",
+        "葡萄牙水手經過臺灣海域，稱它為「福爾摩沙」（美麗之島），這個名稱後來流傳於歐洲。",
+        "明帝國限制民間出海貿易，臺灣沿海成為海商、漁民、日本商人與歐洲人交易鹿皮、轉口貨物的場所。",
+        "荷蘭東印度公司為了和中國、日本貿易，先於1622年占領澎湖，與明軍衝突後，1624年轉往臺灣西南部的大員。",
+        "臺灣的位置在中國、日本、東南亞航線之間，是歐洲人設立轉運據點的關鍵原因。"
+      ]
+    },
+    {
+      "title": "荷蘭與西班牙的統治",
+      "points": [
+        "荷蘭（1624年起）：在大員建熱蘭遮城、在對岸建普羅民遮城（赤崁樓前身），統治中心在今臺南一帶。",
+        "荷蘭人從福建沿海招募漢人來臺開墾，種稻與甘蔗；也以「贌社」制度，把與原住民族交易鹿皮的權利招標給商人。",
+        "荷蘭傳教士在原住民族社群傳教，並用羅馬字拼寫原住民族語言（如新港文書），留下契約等紀錄。",
+        "西班牙（1626年起）：占領北部雞籠（社寮島建城），後來擴及淡水；目的是對中國、日本貿易與傳教。",
+        "1642年荷蘭人攻下北部，驅逐西班牙人，荷蘭勢力擴及臺灣南北。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 150\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"50\" x2=\"405\" y2=\"50\"/><circle cx=\"40\" cy=\"50\" r=\"6\" class=\"hl\"/><text x=\"40\" y=\"32\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1624</text><text x=\"40\" y=\"76\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">荷蘭</text><text x=\"40\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">占大員</text><circle cx=\"153\" cy=\"50\" r=\"6\" class=\"hl2\"/><text x=\"153\" y=\"32\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1626</text><text x=\"153\" y=\"76\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">西班牙</text><text x=\"153\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">占雞籠</text><circle cx=\"266\" cy=\"50\" r=\"6\" class=\"hl\"/><text x=\"266\" y=\"32\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1642</text><text x=\"266\" y=\"76\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">荷蘭逐</text><text x=\"266\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">西班牙</text><circle cx=\"380\" cy=\"50\" r=\"6\" class=\"hl2\"/><text x=\"380\" y=\"32\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1662</text><text x=\"380\" y=\"76\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">荷蘭向</text><text x=\"380\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">鄭成功</text><text x=\"380\" y=\"112\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">投降</text></svg>",
+      "caption": "荷蘭與西班牙在臺灣的勢力變化。"
+    },
+    {
+      "title": "鄭氏統治",
+      "points": [
+        "1661年鄭成功率軍經鹿耳門進入臺江內海，包圍荷蘭人據點；1662年荷蘭人投降，結束約38年的統治。",
+        "鄭氏以臺南為中心，設承天府及天興、萬年二縣，並推行屯田，讓軍隊兼負墾荒責任。",
+        "陳永華協助興建孔廟、設立學校，推廣漢式教育與制度。",
+        "1683年鄭克塽降清，鄭氏統治結束；之後臺灣進入清帝國統治時期（見下一單元）。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 280\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"210,15 260,60 270,130 250,200 220,260 190,230 150,170 140,100 170,45\" class=\"soft\"/><circle cx=\"205\" cy=\"28\" r=\"6\" class=\"hl2\"/><circle cx=\"170\" cy=\"205\" r=\"6\" class=\"hl\"/><text x=\"275\" y=\"45\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">雞籠：西班牙</text><text x=\"10\" y=\"205\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">大員：荷蘭</text><text x=\"10\" y=\"225\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">（鄭成功攻取）</text></svg>",
+      "caption": "簡易示意：西班牙在北部、荷蘭在南部。示意圖，位置與形狀為概略。"
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "史前遺址",
+      "body": "長濱（舊石器）；大坌坑（新石器早期）；圓山（臺北貝塚）；卑南（臺東石板棺）；十三行（鐵器）"
+    },
+    {
+      "name": "南島語族",
+      "body": "臺灣原住民族屬南島語族"
+    },
+    {
+      "name": "荷蘭",
+      "body": "1624年占大員，建熱蘭遮城；招募漢人墾殖；贌社"
+    },
+    {
+      "name": "西班牙",
+      "body": "1626年占雞籠，1642年被荷蘭驅逐"
+    },
+    {
+      "name": "鄭成功",
+      "body": "1661年經鹿耳門登陸，1662年荷蘭投降"
+    },
+    {
+      "name": "明鄭制度",
+      "body": "承天府、天興縣、萬年縣；屯田；陳永華興學"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "h7-01-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "史前文化",
+      "q": "位於臺東八仙洞、屬於舊石器時代晚期的史前文化，是下列何者？",
+      "choices": [
+        "圓山文化",
+        "長濱文化",
+        "十三行文化",
+        "卑南文化"
+      ],
+      "answer": 1,
+      "explain": "八仙洞遺址屬長濱文化，是臺灣舊石器時代晚期的代表。圓山文化與卑南文化屬新石器時代，十三行文化屬金屬器時代（已有煉鐵）。答案是長濱文化",
+      "codes": [
+        "歷 Ba-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-01-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "荷蘭據點",
+      "q": "十七世紀初，荷蘭人從澎湖轉往臺灣本島後，最先經營的主要據點是下列何處？",
+      "choices": [
+        "淡水",
+        "雞籠",
+        "鹿港",
+        "大員（今臺南安平一帶）"
+      ],
+      "answer": 3,
+      "explain": "荷蘭東印度公司於1624年進入大員，並在此建熱蘭遮城作為統治與貿易中心。淡水、雞籠是北部，雞籠是西班牙人1626年先占領的地方；鹿港不是荷蘭初期的據點。答案是大員（今臺南安平一帶）",
+      "codes": [
+        "歷 Bb-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-01-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "鄭成功攻臺",
+      "q": "1661年，鄭成功率軍經由哪一處水道進入臺江內海，向荷蘭人進攻？",
+      "choices": [
+        "鹿耳門",
+        "雞籠",
+        "淡水",
+        "打狗"
+      ],
+      "answer": 0,
+      "explain": "鄭成功軍隊趁漲潮通過鹿耳門水道進入臺江內海，包圍荷蘭人據點。雞籠與淡水在北部，與此役無關；打狗在南部，也不是進入臺江內海的水道。答案是鹿耳門",
+      "codes": [
+        "歷 Bb-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-01-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "荷蘭墾殖政策",
+      "q": "荷蘭統治臺灣時，為增加稻米與蔗糖生產，採取下列哪一項做法？",
+      "choices": [
+        "禁止漢人來臺，只讓原住民族耕作",
+        "把土地平均分給荷蘭士兵耕種",
+        "從福建沿海招募漢人來臺開墾",
+        "要求原住民族全部遷往澎湖定居"
+      ],
+      "answer": 2,
+      "explain": "荷蘭人缺少勞動力，因此從福建沿海招募漢人來臺墾殖稻米與甘蔗。禁止漢人來臺與史實相反；荷蘭士兵主要負責駐防與貿易，並非分地耕種；原住民族並未被集體遷往澎湖。答案是從福建沿海招募漢人來臺開墾",
+      "codes": [
+        "歷 Bb-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-01-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "西班牙與荷蘭",
+      "q": "關於十七世紀前期臺灣北部與南部的外來勢力，下列敘述何者正確？",
+      "choices": [
+        "荷蘭人先占領北部，再向南擴張",
+        "西班牙人曾占領北部雞籠與淡水，後來被荷蘭人驅逐",
+        "西班牙人在南部大員建造熱蘭遮城",
+        "鄭成功在1642年擊敗西班牙人"
+      ],
+      "answer": 1,
+      "explain": "西班牙人1626年占領雞籠，後來到淡水；1642年荷蘭人攻下北部，驅逐西班牙人。荷蘭是先在南部大員建立據點；熱蘭遮城是荷蘭人所建；1642年時鄭成功尚未來臺，他是1661年才來。答案是西班牙人曾占領北部雞籠與淡水，後來被荷蘭人驅逐",
+      "codes": [
+        "歷 Bb-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-01-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "荷蘭統治特色",
+      "q": "閱讀下列改寫短文：「他們在島上設立據點，向原住民族收購鹿皮，轉運到日本與歐洲販售；並派傳教士教當地人用拉丁字母書寫自己的語言，用來簽訂土地契約。」這段文字最可能描述哪一個時期？",
+      "choices": [
+        "鄭氏統治時期",
+        "清帝國統治時期",
+        "日本統治時期",
+        "荷蘭統治時期"
+      ],
+      "answer": 3,
+      "explain": "收購鹿皮轉運日本與歐洲、以羅馬（拉丁）字母拼寫原住民族語言（如新港文書），是荷蘭統治時期的特色。鄭氏時期以屯田與漢式教育為主；清領與日治時期並無以拉丁字母拼寫原住民族語言訂契約的此種特色（且貿易形式不同）。答案是荷蘭統治時期",
+      "codes": [
+        "歷 Bb-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-01-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "事件先後順序",
+      "q": "甲：荷蘭驅逐西班牙人；乙：荷蘭人占據大員；丙：荷蘭人向鄭成功投降；丁：西班牙人占領雞籠。依發生先後排列，何者正確？",
+      "choices": [
+        "乙→丁→甲→丙",
+        "丁→乙→甲→丙",
+        "乙→甲→丁→丙",
+        "乙→丁→丙→甲"
+      ],
+      "answer": 0,
+      "explain": "年代為：乙荷蘭占大員（1624）→丁西班牙占雞籠（1626）→甲荷蘭驅逐西班牙（1642）→丙荷蘭向鄭成功投降（1662）。其他選項把丁排在乙之前，或把甲排在丁之前，或把丙排在甲之前，都與年代不符。答案是乙→丁→甲→丙",
+      "codes": [
+        "歷 Ba-Ⅳ-2",
+        "歷 Bb-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-01-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "外來勢力位置",
+      "q": "下圖為臺灣島簡圖，甲、乙為十七世紀前期兩個外來勢力的據點所在地區。下列敘述何者最合理？",
+      "svg": "<svg viewBox=\"0 0 420 280\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"210,15 260,60 270,130 250,200 220,260 190,230 150,170 140,100 170,45\" class=\"soft\"/><circle cx=\"205\" cy=\"28\" r=\"6\" class=\"hl2\"/><circle cx=\"170\" cy=\"205\" r=\"6\" class=\"hl\"/><text x=\"275\" y=\"45\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">甲</text><text x=\"130\" y=\"208\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">乙</text></svg>",
+      "choices": [
+        "甲為荷蘭據點，乙為西班牙據點",
+        "甲、乙都是鄭成功最先建立的據點",
+        "甲為西班牙據點，乙為荷蘭據點，乙後來成為鄭成功攻取的目標",
+        "甲、乙都是荷蘭人於1662年新建的據點"
+      ],
+      "answer": 2,
+      "explain": "甲在北部，對應西班牙占領的雞籠；乙在西南部，對應荷蘭的大員，1661至1662年鄭成功攻取的就是荷蘭在大員的據點。甲乙互換與史實不符；鄭成功是攻取者而不是最先建立這兩處據點的人；1662年荷蘭是投降，不是新建據點。答案是甲為西班牙據點，乙為荷蘭據點，乙後來成為鄭成功攻取的目標",
+      "codes": [
+        "歷 Bb-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年社會科第 4 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：平埔族群生活空間（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年社會科第 9 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：荷西時期原住民族群分布（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 32 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：荷蘭時期濱田彌兵衛事件（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 9 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：荷蘭東印度公司招募漢人墾殖（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「臺灣史前文化」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%87%BA%E7%81%A3%E5%8F%B2%E5%89%8D%E6%96%87%E5%8C%96"
+    },
+    {
+      "label": "均一教育平台：搜尋「荷蘭與西班牙在臺灣」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%8D%B7%E8%98%AD%E8%88%87%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9C%A8%E8%87%BA%E7%81%A3"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

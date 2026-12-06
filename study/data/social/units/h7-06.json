@@ -1,0 +1,298 @@
+{
+  "id": "h7-06",
+  "subject": "social",
+  "grade": 7,
+  "order": 6,
+  "title": "臺灣的氣候與水文",
+  "codes": [
+    {
+      "code": "地 Ac-Ⅳ-1",
+      "text": "天氣與氣候。"
+    },
+    {
+      "code": "地 Ac-Ⅳ-2",
+      "text": "臺灣的氣候特色。"
+    },
+    {
+      "code": "地 Ac-Ⅳ-3",
+      "text": "臺灣的水資源分布。"
+    }
+  ],
+  "intro": "這個單元學天氣與氣候的差別、臺灣的氣溫與降水特色、季風與梅雨颱風，以及水資源的分布與問題。會考常考氣候圖或雨量表判讀、迎風面與背風面，以及水資源問題的原因。",
+  "sections": [
+    {
+      "title": "天氣與氣候",
+      "points": [
+        "天氣是某地短時間（如今天、這週）的大氣狀態，例如「今天午後有雷陣雨」。",
+        "氣候是某地長時間（通常以數十年的資料）累積的平均狀態與變化規律，例如「冬季少雨、夏季多雨」。",
+        "氣候的兩個主要要素是氣溫與降水，常用氣候圖（雨量長條＋氣溫折線）呈現。",
+        "影響氣候的因素有緯度、海拔、海陸位置、洋流、季風與地形。",
+        "海拔愈高氣溫愈低：每升高約 100 公尺，氣溫約下降 0.6℃，所以高山比平地涼。"
+      ]
+    },
+    {
+      "title": "臺灣的氣溫與氣候類型",
+      "points": [
+        "北回歸線通過臺灣中南部，北回歸線以南屬熱帶、以北屬亞熱帶，全島年均溫高、夏季長而炎熱。",
+        "四面環海，海洋調節氣溫，年溫差不大；北部冬季較涼，南部冬季較溫暖。",
+        "降水豐沛，主要來自季風、颱風、鋒面（梅雨）與地形雨，但各季節、各地區的降水很不平均。",
+        "山區氣溫隨海拔升高而下降，所以平地炎熱、山區涼爽，並出現不同的植被與作物。"
+      ]
+    },
+    {
+      "title": "季風、梅雨與颱風",
+      "points": [
+        "季風是隨季節轉換方向的盛行風：夏季盛行西南季風，高溫潮濕；冬季盛行東北季風，帶來水氣與較低氣溫。",
+        "冬季東北季風吹向臺灣，北部與東北部位於迎風面，常陰雨綿綿；氣流越過中央山脈後，西南部位於背風面，天氣晴朗少雨，形成乾季。",
+        "地形雨：潮濕氣流遇山抬升、冷卻、凝結成雨，所以迎風面山坡雨量大，背風面雨量少。",
+        "梅雨：每年約 5～6 月，鋒面停留在臺灣附近，帶來持續的降雨。",
+        "颱風：多出現在夏秋之間（約 7～9 月），會帶來豐沛雨量，既是水源，也可能造成淹水、土石流等災害。",
+        "南部與西南部：夏季（西南季風與颱風）雨量集中，冬季乾燥，所以是「夏雨冬乾」。"
+      ],
+      "svg": "<svg viewBox=\"0 0 400 230\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"205,20 225,45 240,100 245,150 232,195 215,222 195,205 180,170 165,120 178,70\" class=\"soft\"/><line x1=\"340\" y1=\"45\" x2=\"256\" y2=\"80\" class=\"hl\" /><polygon points=\"256.0,80.0 263.3,71.8 267.0,80.6\" class=\"hl\"/><text x=\"270\" y=\"34\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">冬季東北季風</text><line x1=\"60\" y1=\"190\" x2=\"166\" y2=\"148\" class=\"hl2\" /><polygon points=\"166.0,148.0 158.6,156.1 155.0,147.2\" class=\"hl2\"/><text x=\"30\" y=\"214\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">夏季西南季風</text><text x=\"205\" y=\"120\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">臺灣</text></svg>",
+      "caption": "冬季東北季風與夏季西南季風方向（示意）。"
+    },
+    {
+      "title": "氣候圖與雨量資料判讀",
+      "points": [
+        "北部與東北部：全年有雨，冬季因東北季風迎風面而雨量不少，夏季也有鋒面與颱風雨，各月差距相對較小。",
+        "中南部與西南部：夏季 6～9 月雨量極多，冬季（12～2 月）雨量很少，雨量集中在夏季。",
+        "判讀技巧：先看冬季（12、1、2 月）雨量占全年比例，比例高多半在北部，比例極低多半在西南部。",
+        "再看氣溫折線：氣溫夏高冬低，北部冬季氣溫通常比南部低，所以年溫差比南部稍大。",
+        "圖表題只依題幹資料判斷，不要用背景知識去補不存在的數據。"
+      ],
+      "svg": "<svg viewBox=\"0 0 470 218\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"120\" y=\"20\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">北部（示意）</text><line x1=\"25\" y1=\"170\" x2=\"220\" y2=\"170\" /><rect x=\"29\" y=\"122\" width=\"12\" height=\"48\" class=\"soft\"/><rect x=\"45\" y=\"104\" width=\"12\" height=\"66\" class=\"soft\"/><rect x=\"61\" y=\"98\" width=\"12\" height=\"72\" class=\"soft\"/><rect x=\"77\" y=\"98\" width=\"12\" height=\"72\" class=\"soft\"/><rect x=\"93\" y=\"74\" width=\"12\" height=\"96\" class=\"soft\"/><rect x=\"109\" y=\"68\" width=\"12\" height=\"102\" class=\"soft\"/><rect x=\"125\" y=\"92\" width=\"12\" height=\"78\" class=\"soft\"/><rect x=\"141\" y=\"86\" width=\"12\" height=\"84\" class=\"soft\"/><rect x=\"157\" y=\"86\" width=\"12\" height=\"84\" class=\"soft\"/><rect x=\"173\" y=\"110\" width=\"12\" height=\"60\" class=\"soft\"/><rect x=\"189\" y=\"122\" width=\"12\" height=\"48\" class=\"soft\"/><rect x=\"205\" y=\"122\" width=\"12\" height=\"48\" class=\"soft\"/><text x=\"35\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1月</text><text x=\"83\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">4月</text><text x=\"131\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">7月</text><text x=\"179\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">10月</text><text x=\"340\" y=\"20\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">西南部（示意）</text><line x1=\"245\" y1=\"170\" x2=\"440\" y2=\"170\" /><rect x=\"249\" y=\"164\" width=\"12\" height=\"6\" class=\"soft2\"/><rect x=\"265\" y=\"158\" width=\"12\" height=\"12\" class=\"soft2\"/><rect x=\"281\" y=\"152\" width=\"12\" height=\"18\" class=\"soft2\"/><rect x=\"297\" y=\"140\" width=\"12\" height=\"30\" class=\"soft2\"/><rect x=\"313\" y=\"110\" width=\"12\" height=\"60\" class=\"soft2\"/><rect x=\"329\" y=\"68\" width=\"12\" height=\"102\" class=\"soft2\"/><rect x=\"345\" y=\"38\" width=\"12\" height=\"132\" class=\"soft2\"/><rect x=\"361\" y=\"26\" width=\"12\" height=\"144\" class=\"soft2\"/><rect x=\"377\" y=\"80\" width=\"12\" height=\"90\" class=\"soft2\"/><rect x=\"393\" y=\"146\" width=\"12\" height=\"24\" class=\"soft2\"/><rect x=\"409\" y=\"158\" width=\"12\" height=\"12\" class=\"soft2\"/><rect x=\"425\" y=\"164\" width=\"12\" height=\"6\" class=\"soft2\"/><text x=\"255\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1月</text><text x=\"303\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">4月</text><text x=\"351\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">7月</text><text x=\"399\" y=\"190\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">10月</text><text x=\"230\" y=\"208\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">各月降水量長條圖（示意，非實測值）</text></svg>",
+      "caption": "北部各月雨量較平均；西南部夏季集中、冬季偏少（示意）。"
+    },
+    {
+      "title": "水資源與永續利用",
+      "points": [
+        "臺灣年降水量豐沛，但降水集中在夏季與颱風期，冬季少雨，加上各地區分布不均，容易出現「雨季淹水、乾季缺水」。",
+        "河川發源於中央山脈，流程短、坡度陡，雨水很快流入海，不易蓄存，所以需要興建水庫蓄存水資源。",
+        "平均到每個人的水量並不多，因為人口密度高，用水需求大，所以水資源管理很重要。",
+        "水資源用途包括農業、生活與工業用水；農業與工業用水需求在乾季更容易互相競爭。",
+        "過度抽取地下水可能造成地層下陷、海水倒灌；較永續的做法是興建水庫、水資源調度、節約用水與廢水回收再利用。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 185\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30,30 Q50,130 140,150\" class=\"hl\"/><path d=\"M30,30 Q120,120 360,150\" class=\"hl2\" stroke-dasharray=\"6 5\"/><line x1=\"20\" y1=\"150\" x2=\"380\" y2=\"150\" /><text x=\"150\" y=\"46\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">臺灣河川（實線）：短而坡陡</text><text x=\"150\" y=\"175\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">平原大河（虛線）：長而坡緩</text><text x=\"30\" y=\"20\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">源頭</text><text x=\"385\" y=\"154\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">海</text></svg>",
+      "caption": "臺灣河川短而陡，水流快，不利蓄存。"
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "天氣與氣候",
+      "body": "天氣＝短時間狀態；氣候＝長時間平均與規律"
+    },
+    {
+      "name": "氣溫垂直遞減",
+      "body": "每升高約 100 公尺，氣溫約下降 0.6℃"
+    },
+    {
+      "name": "冬季季風",
+      "body": "東北季風；北部、東北部迎風多雨，西南部背風少雨"
+    },
+    {
+      "name": "夏季季風",
+      "body": "西南季風；高溫潮濕，西南部夏雨集中"
+    },
+    {
+      "name": "梅雨",
+      "body": "約 5～6 月，鋒面帶來連續降雨"
+    },
+    {
+      "name": "颱風季",
+      "body": "夏秋之間（約 7～9 月），帶來大量雨水也可能成災"
+    },
+    {
+      "name": "地形雨",
+      "body": "氣流遇山抬升冷卻成雨：迎風多雨、背風少雨"
+    },
+    {
+      "name": "缺水原因",
+      "body": "降水季節與地區分配不均，河川短急，水易流入海"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "h7-06-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "天氣與氣候",
+      "q": "下列哪一句話描述的是「氣候」而不是「天氣」？",
+      "choices": [
+        "今天臺北下午有雷陣雨",
+        "明天高雄的最高氣溫可達 33℃",
+        "臺南冬季少雨、夏季多雨",
+        "這個週末山區有濃霧"
+      ],
+      "answer": 2,
+      "explain": "氣候是長時間的平均狀態與規律，「冬季少雨、夏季多雨」是長期特徵，屬於氣候。其他三句分別指今天、明天與這個週末，是短時間的大氣狀態，屬於天氣。答案是 臺南冬季少雨、夏季多雨。",
+      "codes": [
+        "地 Ac-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-06-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "冬季季風方向",
+      "q": "臺灣冬季盛行的季風，主要來自哪個方向？",
+      "choices": [
+        "東北方",
+        "西南方",
+        "正南方",
+        "正西方"
+      ],
+      "answer": 0,
+      "explain": "冬季大陸氣溫低、氣壓高，風從東北方吹向臺灣，稱為東北季風。西南方吹來的是夏季的西南季風；正南方與正西方都不是臺灣盛行季風的方向。答案是 東北方。",
+      "codes": [
+        "地 Ac-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-06-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "梅雨季節",
+      "q": "臺灣的梅雨季，通常出現在一年中的哪一段時間？",
+      "choices": [
+        "7～9 月",
+        "10～11 月",
+        "12 月～隔年 1 月",
+        "5～6 月"
+      ],
+      "answer": 3,
+      "explain": "梅雨是鋒面停留在臺灣附近帶來的持續降雨，約在 5～6 月。7～9 月以颱風雨與午後雷陣雨為主；10～11 月進入乾季；12 月到隔年 1 月則是冬季東北季風的影響期。答案是 5～6 月。",
+      "codes": [
+        "地 Ac-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-06-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "迎風面與背風面",
+      "q": "冬季時，臺灣北部與東北部常陰雨綿綿，西南部卻晴朗少雨。下列哪一項是最主要的原因？",
+      "choices": [
+        "西南季風在冬季帶來大量水氣，造成北部多雨",
+        "東北季風吹向北部與東北部迎風面帶來水氣，西南部位於中央山脈的背風面",
+        "颱風在冬季頻繁侵襲北部，所以北部多雨",
+        "北部緯度比西南部低，氣溫較高所以容易下雨"
+      ],
+      "answer": 1,
+      "explain": "冬季盛行東北季風，氣流帶著水氣吹向北部與東北部，遇山抬升成雨；越過中央山脈後水氣減少，西南部位於背風面，所以少雨。冬季盛行的是東北季風而不是西南季風；颱風主要在夏秋出現；北部緯度比西南部高，不是較低。答案是 東北季風吹向北部與東北部迎風面帶來水氣，西南部位於中央山脈的背風面。",
+      "codes": [
+        "地 Ac-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-06-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "雨量資料判讀",
+      "q": "下表是臺灣北部與西南部各一地的月平均雨量（毫米，1～12 月，數值為出題用的示意資料）：\n甲：90、120、150、160、230、250、170、200、200、130、100、90\n乙：20、25、40、70、160、330、420、450、260、60、25、20\n依表判斷，下列何者最合理？",
+      "choices": [
+        "甲為北部，乙為西南部，因為乙地雨量集中在夏季、冬季很少",
+        "甲為西南部，乙為北部，因為甲地冬季雨量較少",
+        "兩地冬季雨量相近，所以兩地雨量型態相同",
+        "甲地夏季（6～8 月）雨量最少，所以夏季是甲地的乾季"
+      ],
+      "answer": 0,
+      "explain": "先看冬季（12、1、2 月）雨量：甲地 90、90、120，合計 300 毫米；乙地 20、20、25，合計 65 毫米，乙地冬季極少，夏季 6～8 月合計高達 1200 毫米，是「夏雨冬乾」的西南部；甲地各月較平均，符合北部。甲地冬季雨量並不比乙地少，所以第一個選項理由錯；兩地冬季雨量差很多，型態不相同；甲地 6～8 月雨量不是最少，而且仍有 620 毫米，不是乾季。答案是 甲為北部，乙為西南部，因為乙地雨量集中在夏季、冬季很少。",
+      "codes": [
+        "地 Ac-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "h7-06-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "氣溫垂直遞減",
+      "q": "甲地海拔 200 公尺，某日氣溫為 25.0℃。乙地海拔 2200 公尺，若每升高 100 公尺氣溫約下降 0.6℃，則同時刻乙地氣溫最接近多少？",
+      "choices": [
+        "11.8℃",
+        "37.0℃",
+        "13.0℃",
+        "19.0℃"
+      ],
+      "answer": 2,
+      "explain": "兩地海拔差 2200 − 200 = 2000 公尺，氣溫約下降 2000 ÷ 100 × 0.6 = 12.0℃，所以乙地約 25.0 − 12.0 = 13.0℃。若直接用 2200 公尺計算會得到 11.8℃，忽略了甲地本身已有 200 公尺；37.0℃是把溫度差加上去，方向錯；19.0℃是只算 1000 公尺的差。答案是 13.0℃。",
+      "codes": [
+        "地 Ac-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "h7-06-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "缺水原因",
+      "q": "臺灣年降水量相當豐沛，卻常在乾季面臨缺水問題。下列何者是最合理的原因？",
+      "choices": [
+        "年平均降水量遠低於世界平均",
+        "河川長而坡度和緩，水都在途中蒸發",
+        "山地面積太小，無法興建水庫",
+        "降水集中在夏季與颱風期、各地分布不均，加上河川短而陡，水很快流入海"
+      ],
+      "answer": 3,
+      "explain": "臺灣降水豐沛，但時間上集中在夏季與颱風期，空間上北多南少、山區多平地少，河川又短又陡，水很快流入海，乾季就容易缺水。年降水量其實高於世界平均；臺灣河川是短而陡，不是長而緩；臺灣山地面積大，也已建有許多水庫。答案是 降水集中在夏季與颱風期、各地分布不均，加上河川短而陡，水很快流入海。",
+      "codes": [
+        "地 Ac-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "h7-06-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "水資源因應",
+      "q": "某南部地區冬季為乾季，農業、生活與工業用水仍有需求。下列哪一項作法最能兼顧水資源穩定與永續利用？",
+      "choices": [
+        "冬季大量抽取地下水來補足缺水",
+        "興建與維護水庫蓄存雨季水量，並推動節約用水與廢水回收再利用",
+        "把河川截彎取直，使水更快流入海",
+        "夏季雨季時把雨水全部排入海中，避免淹水"
+      ],
+      "answer": 1,
+      "explain": "乾季缺水的根本問題是雨季水量無法留住，所以蓄存雨季的水並搭配節水與回收，是較穩定也較永續的做法。大量抽地下水容易造成地層下陷與海水倒灌；把河川截彎取直會讓水更快流入海，更難蓄存；把雨水全部排入海中等於浪費水資源，乾季更缺水。答案是 興建與維護水庫蓄存雨季水量，並推動節約用水與廢水回收再利用。",
+      "codes": [
+        "地 Ac-Ⅳ-3"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年社會科第 1 題",
+        "url": "https://drive.google.com/file/d/1ITxBlFhNSIbg1u1C7FrU2ODk951wt-RT/view",
+        "note": "考點：颱風豪雨與農業災害（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年社會科第 41 題",
+        "url": "https://drive.google.com/file/d/1vFl3qctoBXYcCtWbAqKUqhekIMgV6q-m/view",
+        "note": "考點：水庫蓄水量與降雨（颱風）（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 26 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：石門水庫集水區水質整治（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年社會科第 28 題",
+        "url": "https://drive.google.com/file/d/1NJYibw-N2mHZP5lL8-rOhirWv_ZFQNiz/view",
+        "note": "考點：雲林環境災害分布與防治（圖表題，推測）（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「臺灣氣候」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%87%BA%E7%81%A3%E6%B0%A3%E5%80%99"
+    },
+    {
+      "label": "均一教育平台：搜尋「臺灣水資源」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%87%BA%E7%81%A3%E6%B0%B4%E8%B3%87%E6%BA%90"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}
