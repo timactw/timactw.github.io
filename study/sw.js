@@ -1,5 +1,5 @@
 /* 會考衝刺站 service worker：預先快取全站，離線可用。VERSION 由 tools/build.py 自動更新。 */
-const VERSION = 'eb8e07e1f75a';
+const VERSION = 'ca4c521bff7e';
 const CACHE = 'huikao-' + VERSION;
 
 self.addEventListener('install', (event) => {

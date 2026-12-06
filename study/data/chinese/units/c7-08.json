@@ -1,0 +1,281 @@
+{
+  "id": "c7-08",
+  "subject": "chinese",
+  "grade": 7,
+  "order": 8,
+  "title": "說明文與應用文入門",
+  "codes": [
+    {
+      "code": "Bc-Ⅳ-1",
+      "text": "具邏輯、客觀、理性的說明，如科學知識、產品、環境、制度等說明。"
+    },
+    {
+      "code": "Bc-Ⅳ-3",
+      "text": "數據、圖表、圖片、工具列等輔助說明。"
+    },
+    {
+      "code": "Be-Ⅳ-2",
+      "text": "在人際溝通方面，以書信、便條、對聯等之慣用語彙與書寫格式為主。"
+    }
+  ],
+  "intro": "認識說明文的特色、手法與順序，學會判讀圖表，並掌握便條、書信與對聯的格式。會考常考說明手法判斷、圖表資訊與應用文格式。",
+  "sections": [
+    {
+      "title": "說明文的特色",
+      "points": [
+        "說明文的目的是傳達知識與資訊，語言要準確、客觀、有條理，不帶強烈的個人情緒。",
+        "與其他文體比較：記敘文敘述事件經過；抒情文表達感受；議論文提出主張並論證；說明文則是讓讀者「了解」。",
+        "常見題材：科學知識、產品使用、環境、制度、地方介紹等。",
+        "常見迷思：說明文也可以生動，常用比喻；但最終目的是讓讀者正確理解，不能只靠渲染。"
+      ]
+    },
+    {
+      "title": "說明手法",
+      "points": [
+        "下定義：說清楚事物的本質，常用「所謂……是指……」。",
+        "分類：依一定標準把事物分成幾類，例如依成因、大小、功能。",
+        "舉例：用具體事例幫助理解；列數據：用數字使說明精確可信。",
+        "比較：與相似或相反的事物對照，凸顯特色；比喻：用熟悉的事物說明陌生的概念。",
+        "一段文字常同時用好幾種手法，判斷時先找出關鍵字與句子的功能。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 196\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"8\" width=\"100\" height=\"30\" rx=\"6\" class=\"soft\"/><text x=\"60.0\" y=\"28.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">手法</text><rect x=\"110\" y=\"8\" width=\"300\" height=\"30\" rx=\"6\" class=\"soft\"/><text x=\"260.0\" y=\"28.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">常見辨認線索</text><rect x=\"10\" y=\"38\" width=\"100\" height=\"30\" rx=\"6\"/><text x=\"60.0\" y=\"58.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">下定義</text><rect x=\"110\" y=\"38\" width=\"300\" height=\"30\" rx=\"6\"/><text x=\"260.0\" y=\"58.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">「所謂」「是指」「就是」</text><rect x=\"10\" y=\"68\" width=\"100\" height=\"30\" rx=\"6\"/><text x=\"60.0\" y=\"88.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">分類</text><rect x=\"110\" y=\"68\" width=\"300\" height=\"30\" rx=\"6\"/><text x=\"260.0\" y=\"88.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">「可分為」「依……分成」</text><rect x=\"10\" y=\"98\" width=\"100\" height=\"30\" rx=\"6\"/><text x=\"60.0\" y=\"118.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">舉例</text><rect x=\"110\" y=\"98\" width=\"300\" height=\"30\" rx=\"6\"/><text x=\"260.0\" y=\"118.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">「例如」「像是」</text><rect x=\"10\" y=\"128\" width=\"100\" height=\"30\" rx=\"6\"/><text x=\"60.0\" y=\"148.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">列數據</text><rect x=\"110\" y=\"128\" width=\"300\" height=\"30\" rx=\"6\"/><text x=\"260.0\" y=\"148.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">數字、百分比、單位</text><rect x=\"10\" y=\"158\" width=\"100\" height=\"30\" rx=\"6\"/><text x=\"60.0\" y=\"178.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">比較</text><rect x=\"110\" y=\"158\" width=\"300\" height=\"30\" rx=\"6\"/><text x=\"260.0\" y=\"178.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">「相較於」「不同於」「比……更」</text></svg>",
+      "caption": "常見說明手法與辨認線索"
+    },
+    {
+      "title": "說明的順序",
+      "points": [
+        "時間順序：依事情發生先後或步驟進行，如製作流程、事物演變。",
+        "空間順序：由外而內、由上而下、由近而遠，如介紹建築或地理位置。",
+        "邏輯順序：由淺入深、由因而果、由總到分、由主到次。",
+        "判斷順序時，找出表示先後、位置或因果的連接詞，如「首先」「接著」「因此」。"
+      ]
+    },
+    {
+      "title": "圖表資訊判讀",
+      "points": [
+        "長條圖比較項目大小；折線圖觀察隨時間的變化趨勢；圓餅圖看各部分占全體的比例；表格適合查詢精確數值。",
+        "讀圖步驟：看標題與單位，再看坐標軸，找最高、最低與變化，最後才對照選項。",
+        "常見陷阱：「增加最多」要看差值，不是看誰最高；「占比」要確認是否同一個總數；只有短期資料，不能推論長期趨勢。",
+        "本站題目中的圖表資料都是「教學用虛構資料」。"
+      ]
+    },
+    {
+      "title": "便條與書信",
+      "points": [
+        "便條：簡短、事由明確、格式簡便，至少包含稱呼、正文、署名與日期；常可省略提稱語、啟事敬辭與結尾問候語，但仍要有禮貌。",
+        "書信完整格式依序為：稱呼、提稱語、啟事敬辭、正文、結尾問候語、自稱與署名及末啟詞、日期。",
+        "晚輩寫給長輩，署名後的末啟詞用「敬上」「謹上」；「台啟」是信封上寫在收信人後面的啟封詞，不是信末的末啟詞。",
+        "稱謂要看對象：寫給父母、師長、平輩，提稱語與問候語都不同；考試通常考「放在哪一個位置」與「對象是否合宜」。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"6\" width=\"400\" height=\"238\" rx=\"8\"/><rect x=\"20\" y=\"14\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"70.0\" y=\"33.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">稱呼</text><text x=\"130\" y=\"33\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">例：爸爸、媽媽</text><rect x=\"20\" y=\"44\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"70.0\" y=\"63.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">提稱語</text><text x=\"130\" y=\"63\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">例：膝下（寫給父母）</text><rect x=\"20\" y=\"74\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"70.0\" y=\"93.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">啟事敬辭</text><text x=\"130\" y=\"93\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">例：敬稟者</text><rect x=\"20\" y=\"104\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft2\"/><text x=\"70.0\" y=\"123.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">正文</text><text x=\"130\" y=\"123\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">事由、內容，另起一行</text><rect x=\"20\" y=\"134\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"70.0\" y=\"153.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">結尾問候語</text><text x=\"130\" y=\"153\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">例：敬請　福安</text><rect x=\"20\" y=\"164\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"70.0\" y=\"183.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">署名與末啟詞</text><text x=\"130\" y=\"183\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">例：兒　小明　敬上</text><rect x=\"20\" y=\"194\" width=\"100\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"70.0\" y=\"213.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">日期</text><text x=\"130\" y=\"213\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">年月日，寫在最後</text></svg>",
+      "caption": "書信格式（以晚輩寫給父母為例）"
+    },
+    {
+      "title": "對聯",
+      "points": [
+        "對聯的基本條件：上下聯字數相等、詞性相對、結構相同、平仄相對。",
+        "聲調：國語一聲、二聲為平聲；三聲、四聲為仄聲。古代入聲字也算仄聲，其中有些今讀二聲，例如「國」「竹」。",
+        "上聯末字用仄聲，下聯末字用平聲。",
+        "張貼時，面向門口，上聯貼右邊，下聯貼左邊。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "說明文",
+      "body": "客觀、清楚、有條理，讓讀者了解事物"
+    },
+    {
+      "name": "說明手法",
+      "body": "下定義、分類、舉例、列數據、比較、比喻"
+    },
+    {
+      "name": "說明順序",
+      "body": "時間、空間、邏輯三種"
+    },
+    {
+      "name": "圖表",
+      "body": "長條比大小、折線看趨勢、圓餅看比例"
+    },
+    {
+      "name": "便條",
+      "body": "簡短，稱呼、正文、署名、日期"
+    },
+    {
+      "name": "書信格式",
+      "body": "稱呼、提稱語、啟事敬辭、正文、問候語、署名、日期"
+    },
+    {
+      "name": "末啟詞",
+      "body": "晚輩對長輩用「敬上」「謹上」"
+    },
+    {
+      "name": "對聯",
+      "body": "上聯仄收、下聯平收，字數相等"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "c7-08-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "說明文特色",
+      "q": "下列哪一項最能代表說明文的寫作目的與特色？",
+      "choices": [
+        "以客觀、清楚、有條理的方式，讓讀者了解某項事物",
+        "以優美的文字抒發作者強烈的個人情感",
+        "提出主張，並以論證說服讀者接受",
+        "敘述一段事件的經過，塑造人物形象"
+      ],
+      "answer": 0,
+      "explain": "說明文重在傳達知識，語言客觀清楚。抒發強烈個人情感的是抒情文；提出主張並論證說服的是議論文；敘述事件經過與人物形象的是記敘文，三者都不是說明文的主要目的。答案是以客觀、清楚、有條理的方式，讓讀者了解某項事物。",
+      "codes": [
+        "Bc-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "c7-08-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "說明手法",
+      "q": "「本校圖書館共有藏書三萬冊，其中科學類圖書占五分之一，每週平均有四百人次借閱。」（教學用虛構資料）這段文字主要運用哪一種說明手法？",
+      "choices": [
+        "下定義",
+        "作比喻",
+        "列數據",
+        "引用名言"
+      ],
+      "answer": 2,
+      "explain": "文中出現「三萬冊」「五分之一」「四百人次」等數字，是用數據說明圖書館的規模與使用情形，屬列數據。沒有「所謂……是指……」的句型，所以不是下定義；沒有把某物比作另一物，所以不是作比喻；也沒有引述他人的話，所以不是引用名言。答案是列數據。",
+      "codes": [
+        "Bc-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "c7-08-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "便條與書信",
+      "q": "便條與書信相比，下列敘述何者正確？",
+      "choices": [
+        "便條必須完整具備書信的所有格式，不能省略",
+        "便條較簡短，格式較簡便，常可省略提稱語、啟事敬辭等",
+        "書信不需要寫稱呼與署名",
+        "便條只能寫給長輩，不能寫給平輩"
+      ],
+      "answer": 1,
+      "explain": "便條以簡短說清事由為主，格式簡便，所以常可省略提稱語、啟事敬辭等。若說便條不能省略任何格式，就失去便條簡便的特色；書信一定要有稱呼與署名，才知道寫給誰、誰寫的；便條可以寫給長輩、平輩或晚輩，沒有只能寫給長輩的限制。答案是便條較簡短，格式較簡便，常可省略提稱語、啟事敬辭等。",
+      "codes": [
+        "Be-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "c7-08-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "書信末啟詞",
+      "q": "晚輩寫信給祖父，署名之後的末啟詞，下列何者最適當？",
+      "choices": [
+        "賜鑒",
+        "台啟",
+        "敬請",
+        "敬上"
+      ],
+      "answer": 3,
+      "explain": "末啟詞放在署名之後，晚輩對長輩可用「敬上」「謹上」。「賜鑒」是請對方察閱的敬辭，位置在信的開頭部分；「台啟」是信封上寫在收信人後面的啟封詞；「敬請」是結尾問候語的開頭，如「敬請　福安」，都不是署名後的末啟詞。答案是敬上。",
+      "codes": [
+        "Be-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "c7-08-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "便條格式與語氣",
+      "q": "小語要向導師請假，下列哪一則便條格式與語氣最恰當？",
+      "choices": [
+        "老師：我明天要看醫生，不來上學了。",
+        "老師：我明天不去學校。小語　十一月五日",
+        "王老師：您好。我因感冒需到醫院檢查，明天（十一月六日）想向您請假一天，請您准假，謝謝。學生　林小語敬上　十一月五日",
+        "快點批准我明天的假，我已經決定好了。林小語　十一月五日"
+      ],
+      "answer": 2,
+      "explain": "最恰當的便條要有稱呼、事由、禮貌的請求、署名與日期，這則都具備。「老師：我明天要看醫生，不來上學了」沒有署名與日期，也像通知而非請假；「老師：我明天不去學校」沒有說明事由；「快點批准我明天的假」語氣像命令，對師長不禮貌。答案是王老師：您好。我因感冒需到醫院檢查，明天（十一月六日）想向您請假一天，請您准假，謝謝。學生　林小語敬上　十一月五日。",
+      "codes": [
+        "Be-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "c7-08-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "長條圖判讀",
+      "q": "依圖，下列敘述何者正確？",
+      "svg": "<svg viewBox=\"0 0 420 200\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"150\"/><line x1=\"40\" y1=\"150\" x2=\"400\" y2=\"150\"/><rect x=\"70\" y=\"102\" width=\"45\" height=\"48\" rx=\"2\" class=\"soft\"/><text x=\"92\" y=\"96\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">12</text><text x=\"92\" y=\"170\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">一月</text><rect x=\"155\" y=\"78\" width=\"45\" height=\"72\" rx=\"2\" class=\"soft\"/><text x=\"177\" y=\"72\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">18</text><text x=\"177\" y=\"170\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">二月</text><rect x=\"240\" y=\"30\" width=\"45\" height=\"120\" rx=\"2\" class=\"soft\"/><text x=\"262\" y=\"24\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">30</text><text x=\"262\" y=\"170\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">三月</text><rect x=\"325\" y=\"54\" width=\"45\" height=\"96\" rx=\"2\" class=\"soft\"/><text x=\"347\" y=\"48\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">24</text><text x=\"347\" y=\"170\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">四月</text><text x=\"10\" y=\"14\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">本</text><text x=\"220\" y=\"192\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">某班每月閱讀書籍本數（教學用虛構資料）</text></svg>",
+      "choices": [
+        "三月比二月多讀了 12 本，是這四個月中增加最多的一次",
+        "四月的閱讀量比三月多",
+        "一月至四月的閱讀量總共是 80 本",
+        "二月的閱讀量是一月的三倍"
+      ],
+      "answer": 0,
+      "explain": "圖中各月本數為 12、18、30、24。二月到三月增加 12 本，一月到二月增加 6 本，四月則減少 6 本，所以增加最多的是三月。「四月的閱讀量比三月多」不對，四月的 24 本比三月的 30 本少；「一月至四月的閱讀量總共是 80 本」不對，總和為 12＋18＋30＋24＝84 本；「二月的閱讀量是一月的三倍」也不對，18 本是 12 本的 1.5 倍。答案是三月比二月多讀了 12 本，是這四個月中增加最多的一次。",
+      "codes": [
+        "Bc-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "c7-08-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "說明手法順序",
+      "q": "下列短文（教學用）：「溼地是指終年或一段時間內被淺水覆蓋的土地。依形成原因，可以分為天然溼地與人工溼地兩大類。像沼澤、河口灘地屬於天然溼地，水稻田與蓄水池則屬於人工溼地。」這段文字的說明手法依序是？",
+      "choices": [
+        "分類、下定義、列數據",
+        "舉例、比較、下定義",
+        "列數據、分類、引用",
+        "下定義、分類、舉例"
+      ],
+      "answer": 3,
+      "explain": "第一句「溼地是指……」是下定義；第二句「可以分為……兩大類」是分類；第三句「像沼澤、河口灘地……水稻田與蓄水池……」是舉例。短文中沒有數據、也沒有比較或引用他人的話，所以含「列數據」「比較」「引用」的選項都不對；而且第一句是定義而不是分類，所以「分類、下定義」的順序也不對。答案是下定義、分類、舉例。",
+      "codes": [
+        "Bc-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "c7-08-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "對聯規則",
+      "q": "下列哪一組對聯，在字數與句末聲調上最符合對聯的基本規則？",
+      "choices": [
+        "上聯「春風吹綠柳」，下聯「細雨潤花」",
+        "上聯「春風吹綠柳」，下聯「秋雨潤紅花」",
+        "上聯「春風吹綠柳」，下聯「秋雨潤紅葉」",
+        "上聯「新雨潤紅花」，下聯「春風吹綠柳」"
+      ],
+      "answer": 1,
+      "explain": "「柳」是三聲（仄聲）收上聯，「花」是一聲（平聲）收下聯，兩聯各五字，詞性也相對。「細雨潤花」只有四字，與上聯字數不等；「葉」是四聲，下聯收仄聲，不合；最後一組上聯以平聲的「花」結尾、下聯以仄聲的「柳」結尾，平仄顛倒。答案是上聯「春風吹綠柳」，下聯「秋雨潤紅花」。",
+      "codes": [
+        "Be-Ⅳ-2"
+      ]
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「說明文」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%AA%AA%E6%98%8E%E6%96%87"
+    },
+    {
+      "label": "均一教育平台：搜尋「便條書信」",
+      "url": "https://www.junyiacademy.org/search?q=%E4%BE%BF%E6%A2%9D%E6%9B%B8%E4%BF%A1"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

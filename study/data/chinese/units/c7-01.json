@@ -1,0 +1,242 @@
+{
+  "id": "c7-01",
+  "subject": "chinese",
+  "grade": 7,
+  "order": 1,
+  "title": "字音字形與部首六書入門",
+  "codes": [
+    {
+      "code": "Ab-Ⅳ-1",
+      "text": "4,000 個常用字的字形、字音和字義。"
+    },
+    {
+      "code": "Ab-Ⅳ-2",
+      "text": "3,500 個常用字的使用。"
+    },
+    {
+      "code": "Ab-Ⅳ-3",
+      "text": "基本的造字原則：象形、指事、會意、形聲。"
+    }
+  ],
+  "intro": "這個單元複習七年級常用字的字音、字形、部首，並認識象形、指事、會意、形聲四種造字法則。會考常考詞語注音、成語字形、部首歸類與造字法則判斷。",
+  "sections": [
+    {
+      "title": "字音：用詞語判斷，不要讀半邊",
+      "points": [
+        "字音以教育部《重編國語辭典修訂本》為準；同一個字在不同詞語裡可能讀音不同，要連同詞語一起記。",
+        "「憔悴」讀ㄑㄧㄠˊ ㄘㄨㄟˋ；「蹣跚」讀ㄆㄢˊ ㄕㄢ；「羞赧」讀ㄒㄧㄡ ㄋㄢˇ；「諂媚」讀ㄔㄢˇ ㄇㄟˋ。",
+        "常見迷思是「有邊讀邊」：形聲字的聲符只能當線索，例如「蹣」看起來像「滿」，卻不讀ㄇㄢˇ或ㄇㄢˊ。",
+        "遇到沒把握的詞，先想它的意思，再查辭典確認；考試只考辭典有明確標準讀音的詞。"
+      ]
+    },
+    {
+      "title": "字形：成語與形近字要連意思一起記",
+      "points": [
+        "成語的字不能憑聲音亂寫：「一籌莫展」的「籌」是計策，不寫成「愁」；「融會貫通」的「通」是通達，不寫成「穿」。",
+        "「委曲求全」的「全」是保全，不寫成「券」；「按部就班」的「部」是部次，不寫成「步」；「走投無路」的「投」是投奔，不寫成「頭」。",
+        "同音字要靠語意分辨：「辨」是分別、判別（辨別）；「辯」是爭論是非（辯論）；「辦」是處理事務（辦理）；「瓣」是花片（花瓣）。",
+        "寫完句子後，把成語拆成意思再讀一次：意思通順才算寫對。"
+      ]
+    },
+    {
+      "title": "部首：查字典與判斷字義的鑰匙",
+      "points": [
+        "部首是字典用來歸類漢字的共同部件，位置不固定，可能在左、右、上、下或外面。",
+        "「湖」的部首在左，是「水」部；「鳩」的部首在右，是「鳥」部；「花」在上，是「艸」部；「想」在下，是「心」部；「開」包在外面，是「門」部。",
+        "同一個部首的字，意義常有關聯：「想、思、慈、愁」都屬「心」部，多和心思情感有關。",
+        "字形相近不一定部首相同：「明、時、晴」屬「日」部，「朗」卻屬「月」部；「聞」雖然像「門」字，卻屬「耳」部。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 140\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"24\" y=\"10\" width=\"20\" height=\"40\" class=\"soft2\" stroke=\"none\"/><rect x=\"24\" y=\"10\" width=\"40\" height=\"40\"/><text x=\"44\" y=\"84\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"24\">湖</text><text x=\"44\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">部首在左</text><text x=\"44\" y=\"126\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">水部</text><rect x=\"127\" y=\"10\" width=\"20\" height=\"40\" class=\"soft2\" stroke=\"none\"/><rect x=\"107\" y=\"10\" width=\"40\" height=\"40\"/><text x=\"127\" y=\"84\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"24\">鳩</text><text x=\"127\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">部首在右</text><text x=\"127\" y=\"126\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">鳥部</text><rect x=\"190\" y=\"10\" width=\"40\" height=\"16\" class=\"soft2\" stroke=\"none\"/><rect x=\"190\" y=\"10\" width=\"40\" height=\"40\"/><text x=\"210\" y=\"84\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"24\">花</text><text x=\"210\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">部首在上</text><text x=\"210\" y=\"126\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">艸部</text><rect x=\"273\" y=\"34\" width=\"40\" height=\"16\" class=\"soft2\" stroke=\"none\"/><rect x=\"273\" y=\"10\" width=\"40\" height=\"40\"/><text x=\"293\" y=\"84\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"24\">想</text><text x=\"293\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">部首在下</text><text x=\"293\" y=\"126\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">心部</text><rect x=\"356\" y=\"10\" width=\"40\" height=\"40\" class=\"hl\"/><rect x=\"366\" y=\"20\" width=\"20\" height=\"20\" stroke-width=\"1\"/><text x=\"376\" y=\"84\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"24\">開</text><text x=\"376\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">部首在外</text><text x=\"376\" y=\"126\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">門部</text></svg>",
+      "caption": "部首在字中的位置：左、右、上、下、外。"
+    },
+    {
+      "title": "六書入門：四種造字法則",
+      "points": [
+        "象形：描摹事物的形狀，例如「木」像樹的樣子、「日」像太陽。",
+        "指事：用符號標示抽象事理或位置，例如「刃」是在「刀」上加一點，指出刀口；「本」是在「木」下標出樹根所在。",
+        "會意：合併兩個以上的字形，組成新的意思，例如「休」是人靠在樹旁休息，「林」是兩棵木。",
+        "形聲：一半是表義的形符，一半是表音的聲符，例如「河」從水、可聲，「問」從口、門聲，是漢字中數量最多的一類。",
+        "判斷時先看有沒有聲符：有明顯聲符多半是形聲；沒有，再看是畫形（象形）、加符號（指事），還是字形合併（會意）。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 200\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"10\" y=\"10\" width=\"195\" height=\"85\" rx=\"6\" class=\"soft\"/><text x=\"107\" y=\"34\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">象形</text><text x=\"107\" y=\"57\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">描摹事物的形狀</text><text x=\"107\" y=\"78\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">例：木、日、鳥</text><rect x=\"215\" y=\"10\" width=\"195\" height=\"85\" rx=\"6\" class=\"soft2\"/><text x=\"312\" y=\"34\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">指事</text><text x=\"312\" y=\"57\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">用符號標示事理</text><text x=\"312\" y=\"78\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">例：本、刃、上</text><rect x=\"10\" y=\"105\" width=\"195\" height=\"85\" rx=\"6\" class=\"soft2\"/><text x=\"107\" y=\"129\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">會意</text><text x=\"107\" y=\"152\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">合併字形組成新義</text><text x=\"107\" y=\"173\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">例：休、林、森</text><rect x=\"215\" y=\"105\" width=\"195\" height=\"85\" rx=\"6\" class=\"soft\"/><text x=\"312\" y=\"129\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">形聲</text><text x=\"312\" y=\"152\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">形符表義，聲符表音</text><text x=\"312\" y=\"173\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">例：河、鳩、問</text></svg>",
+      "caption": "四種造字法則與例字。"
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "憔悴",
+      "body": "ㄑㄧㄠˊ ㄘㄨㄟˋ，枯槁瘦病的樣子。"
+    },
+    {
+      "name": "蹣跚",
+      "body": "ㄆㄢˊ ㄕㄢ，走路步伐不穩的樣子。"
+    },
+    {
+      "name": "成語字形",
+      "body": "一籌莫展、融會貫通、委曲求全、按部就班、走投無路。"
+    },
+    {
+      "name": "辨、辯、辦、瓣",
+      "body": "辨別、辯論、辦理、花瓣，字義各不同。"
+    },
+    {
+      "name": "部首",
+      "body": "字典歸類用的部件，位置可在左右上下外。"
+    },
+    {
+      "name": "指事",
+      "body": "用符號標示事理，例：本、刃、上。"
+    },
+    {
+      "name": "形聲",
+      "body": "形符表義，聲符表音，例：河、問。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "c7-01-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "詞語字音",
+      "q": "下列詞語的注音，何者正確？",
+      "choices": [
+        "蹣跚：ㄇㄢˊ ㄕㄢ",
+        "憔悴：ㄑㄧㄠˊ ㄘㄨㄟˋ",
+        "羞赧：ㄒㄧㄡ ㄓㄢˇ",
+        "諂媚：ㄒㄧㄢˋ ㄇㄟˋ"
+      ],
+      "answer": 1,
+      "explain": "依《重編國語辭典修訂本》，「憔悴」讀ㄑㄧㄠˊ ㄘㄨㄟˋ，指枯槁瘦病的樣子。「蹣跚」第一字讀ㄆㄢˊ，不是ㄇㄢˊ，不能因為字形像「滿」就讀半邊；「羞赧」的「赧」讀ㄋㄢˇ，不是ㄓㄢˇ；「諂媚」的「諂」讀ㄔㄢˇ，不是ㄒㄧㄢˋ。答案是 憔悴：ㄑㄧㄠˊ ㄘㄨㄟˋ",
+      "codes": "Ab-Ⅳ-1"
+    },
+    {
+      "id": "c7-01-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "成語字形",
+      "q": "下列成語，何者字形完全正確？",
+      "choices": [
+        "一愁莫展",
+        "融會貫穿",
+        "世外桃源",
+        "委曲求券"
+      ],
+      "answer": 2,
+      "explain": "「世外桃源」典出晉．陶潛〈桃花源記〉，比喻風景優美而人跡罕至的地方，字形正確。「一籌莫展」的「籌」是計策，不是「愁」；「融會貫通」是融合貫通而全面領會，不是「穿」；「委曲求全」是委屈自己以求保全，不是「券」。答案是 世外桃源",
+      "codes": "Ab-Ⅳ-2"
+    },
+    {
+      "id": "c7-01-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "造字法則",
+      "q": "關於下列各字造字法則的說明，何者正確？",
+      "choices": [
+        "「木」是象形字，描摹樹木的形狀",
+        "「本」是象形字，描摹樹根的形狀",
+        "「休」是形聲字，「木」是聲符",
+        "「河」是會意字，由水和可合成新義"
+      ],
+      "answer": 0,
+      "explain": "「木」像樹木的形狀，屬象形。「本」是在「木」的下方加符號標出樹根所在，屬指事，不是象形；「休」是人靠在樹旁休息，屬會意，不是形聲；「河」以水為形符、可為聲符，屬形聲，不是會意。答案是 「木」是象形字，描摹樹木的形狀",
+      "codes": "Ab-Ⅳ-3"
+    },
+    {
+      "id": "c7-01-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "部首判斷",
+      "q": "下列各組字，何組的部首完全相同？",
+      "choices": [
+        "閒、閃、開、聞",
+        "明、時、晴、朗",
+        "河、湖、鳩、海",
+        "想、思、慈、愁"
+      ],
+      "answer": 3,
+      "explain": "「想、思、慈、愁」都屬「心」部，和心思、情感有關。「閒、閃、開」屬「門」部，但「聞」屬「耳」部；「明、時、晴」屬「日」部，但「朗」屬「月」部；「河、湖、海」屬「水」部，但「鳩」屬「鳥」部。只要一組中有一個字不同，就不是部首完全相同。答案是 想、思、慈、愁",
+      "codes": "Ab-Ⅳ-1"
+    },
+    {
+      "id": "c7-01-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "形近字辨正",
+      "q": "下列句子的「　」中，應填入的字何者正確？\n學校今年將在十月舉「　」園遊會，歡迎家長一起參加。",
+      "choices": [
+        "辨",
+        "辦",
+        "辯",
+        "瓣"
+      ],
+      "answer": 1,
+      "explain": "「舉辦」是創設、經營，要用「辦」。「辨」是分別、判別（如辨別），「辯」是爭論是非（如辯論），「瓣」是花片或瓜果分開的部分（如花瓣）；三者放進「舉　園遊會」，語意都不通。答案是 辦",
+      "codes": "Ab-Ⅳ-2"
+    },
+    {
+      "id": "c7-01-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "形聲字判斷",
+      "q": "下列各字，何者不是形聲字？",
+      "choices": [
+        "休",
+        "江",
+        "問",
+        "鳩"
+      ],
+      "answer": 0,
+      "explain": "「休」是人（亻）靠在樹（木）旁，用兩個字形合成「歇息」的意思，屬會意。「江」以水為形符、工為聲符；「問」以口為形符、門為聲符；「鳩」以鳥為形符、九為聲符，三者都是形聲字。答案是 休",
+      "codes": "Ab-Ⅳ-3"
+    },
+    {
+      "id": "c7-01-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "錯別字辨正",
+      "q": "下列句子，何者沒有錯別字？",
+      "choices": [
+        "做事要按步就班，才不會手忙腳亂。",
+        "他覺得這件事莫名奇妙，怎麼想都想不通。",
+        "他的成績名列前茅，讓全家人都很欣慰。",
+        "公司倒閉後，他走頭無路，只好四處求人。"
+      ],
+      "answer": 2,
+      "explain": "「名列前茅」比喻成績優異、名次在前，與「欣慰」的語意相合，字形正確。「按部就班」是依照一定的層次、步驟進行，「部」不是「步」；「莫名其妙」是令人無法理解，「其」不是「奇」；「走投無路」是無路可走，「投」不是「頭」。答案是 他的成績名列前茅，讓全家人都很欣慰。",
+      "codes": "Ab-Ⅳ-2"
+    },
+    {
+      "id": "c7-01-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "造字法則",
+      "q": "「刃」是在「刀」的刀鋒處加一點，用符號標示刀口所在。下列哪一個字的造字法則和「刃」相同？",
+      "choices": [
+        "林",
+        "江",
+        "鳥",
+        "本"
+      ],
+      "answer": 3,
+      "explain": "「刃」沒有另外的聲符，也不是合併兩個字，而是在象形的「刀」上加符號標出位置，屬指事。「本」是在「木」下加符號標出樹根所在，同屬指事。「林」是兩個木合併，屬會意；「江」有形符與聲符，屬形聲；「鳥」描摹鳥的形狀，屬象形。答案是 本",
+      "codes": "Ab-Ⅳ-3"
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「字音字形」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%AD%97%E9%9F%B3%E5%AD%97%E5%BD%A2"
+    },
+    {
+      "label": "均一教育平台：搜尋「六書造字」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%85%AD%E6%9B%B8%E9%80%A0%E5%AD%97"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

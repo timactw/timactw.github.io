@@ -1,0 +1,286 @@
+{
+  "id": "c8-02",
+  "subject": "chinese",
+  "grade": 8,
+  "order": 2,
+  "title": "標點與句型",
+  "codes": [
+    {
+      "code": "Ac-Ⅳ-1",
+      "text": "標點符號在文本中的不同效果。"
+    },
+    {
+      "code": "Ac-Ⅳ-2",
+      "text": "敘事、有無、判斷、表態等句型。"
+    },
+    {
+      "code": "Ac-Ⅳ-3",
+      "text": "文句表達的邏輯與意義。"
+    }
+  ],
+  "intro": "這個單元學常用標點符號的分工（依教育部《重訂標點符號手冊》），以及敘事、有無、判斷、表態四大句型與常見病句。會考常考標點是否恰當、句型判斷與病句修改。",
+  "sections": [
+    {
+      "title": "逗號、頓號、分號、冒號：各管什麼",
+      "points": [
+        "句號用於語義完整的句末，不用於疑問句、感嘆句；疑問用問號，感嘆用驚嘆號。",
+        "逗號隔開複句的各分句，或標示句內語氣的停頓；頓號只用在並列的詞語之間，例：「喜、怒、哀、樂」。",
+        "分號用來分開複句裡「平列」的句子，例：鯨魚是獸類，不是魚類；蝙蝠是獸類，不是鳥類。",
+        "冒號用於總起下文（列舉、引語、標題、稱呼）或舉例說明上文，例：孫中山先生說：「……」。",
+        "常見迷思：並列的長句不用頓號；有「例如」「如」開頭舉例，前面可用冒號。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 262\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"6\" width=\"88\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"50\" y=\"26\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">。 句號</text><text x=\"104\" y=\"26\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">語義完整的句末（不用於疑問句、感嘆句）</text><rect x=\"6\" y=\"40\" width=\"88\" height=\"28\" rx=\"6\" class=\"soft2\"/><text x=\"50\" y=\"60\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">， 逗號</text><text x=\"104\" y=\"60\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">分句之間，或句內語氣停頓</text><rect x=\"6\" y=\"74\" width=\"88\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"50\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">、 頓號</text><text x=\"104\" y=\"94\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">並列的詞語之間；條列次序之後</text><rect x=\"6\" y=\"108\" width=\"88\" height=\"28\" rx=\"6\" class=\"soft2\"/><text x=\"50\" y=\"128\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">； 分號</text><text x=\"104\" y=\"128\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">分開複句中平列的句子</text><rect x=\"6\" y=\"142\" width=\"88\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"50\" y=\"162\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">： 冒號</text><text x=\"104\" y=\"162\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">總起下文（列舉、引語、稱呼）</text><rect x=\"6\" y=\"176\" width=\"88\" height=\"28\" rx=\"6\" class=\"soft2\"/><text x=\"50\" y=\"196\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">？ 問號</text><text x=\"104\" y=\"196\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">疑問句（發問、反問、懷疑）之後</text><rect x=\"6\" y=\"210\" width=\"88\" height=\"28\" rx=\"6\" class=\"soft\"/><text x=\"50\" y=\"230\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">！ 驚嘆號</text><text x=\"104\" y=\"230\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">感嘆、命令、強烈語氣之後</text></svg>",
+      "caption": "五種常用點號與問號、驚嘆號（依教育部《重訂標點符號手冊》修訂版整理）。"
+    },
+    {
+      "title": "引號、問號與驚嘆號",
+      "points": [
+        "引號分「」與『』：通常先用「」，引文裡再引才用『』。",
+        "引號用於說話、引語，也用於特別指稱或強調的詞語，例：「看護」的「看」應該讀第一聲。",
+        "一般引文（整句話）的句尾符號標在引號之內：老師說：「明天要交作業。」",
+        "引文只是句子的一部分時，下引號前不加標點，例：范文正公「先天下之憂而憂，後天下之樂而樂」的大志向。",
+        "問號用於疑問句（發問、反問、懷疑）；歷史人物生死年或事件時間不詳時也用，例：顏之推（西元 531—？）。",
+        "驚嘆號用於感嘆語氣、命令與強烈語氣的詞語或句子之後。"
+      ]
+    },
+    {
+      "title": "破折號、刪節號、夾注號",
+      "points": [
+        "破折號「──」占兩格，用於語意轉變、聲音延續，或補充說明某詞語，例：四季──春、夏、秋、冬。",
+        "刪節號「……」占兩格，用於節略原文、語句未完、意思未盡，或表示語句斷斷續續。",
+        "夾注號有（）與 ── ── 兩式：純粹注釋用（），補充說明而文氣可以聯貫的用 ── ──。",
+        "刪節號和破折號都是兩格，不要寫成三個點或一條短線。"
+      ]
+    },
+    {
+      "title": "書名號與篇名號",
+      "points": [
+        "書名號乙式：《 》用於書名，〈 〉用於篇名；也用於歌曲名、影劇名、文件名、字畫名。",
+        "書名與篇名並舉時，中間用間隔號「．」，例：《史記．項羽本紀》、《莊子．逍遙遊》。",
+        "文章題目用〈 〉，例：〈岳陽樓記〉；書名用《 》，例：《禮記》。",
+        "書名號另有甲式（直行標在書名左旁、橫行標在書名之下），兩式可自由選用，但同一篇文章要統一。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"210\" y=\"24\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">書名號（乙式）：《 》用於書名，〈 〉用於篇名</text><rect x=\"10\" y=\"40\" width=\"120\" height=\"40\" rx=\"6\" class=\"soft\"/><text x=\"70\" y=\"66\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">《史記》</text><rect x=\"150\" y=\"40\" width=\"120\" height=\"40\" rx=\"6\" class=\"soft2\"/><text x=\"210\" y=\"66\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">〈項羽本紀〉</text><rect x=\"290\" y=\"40\" width=\"120\" height=\"40\" rx=\"6\" class=\"soft\"/><text x=\"350\" y=\"66\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">《莊子．逍遙遊》</text><text x=\"70\" y=\"102\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">書名</text><text x=\"210\" y=\"102\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">篇名</text><text x=\"350\" y=\"102\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">書名＋篇名</text><text x=\"10\" y=\"136\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">書名與篇名並舉，中間用間隔號「．」。</text></svg>",
+      "caption": "書名號乙式的用法。"
+    },
+    {
+      "title": "四大句型：敘事、有無、判斷、表態",
+      "points": [
+        "敘事句：述語是一般動詞，說明人物做了什麼、發生什麼事，例：弟弟寫完功課了。",
+        "有無句：述語是「有」或「無（沒有）」，表示擁有或存在，例：桌上有一本書。",
+        "判斷句：用「是、為、乃、非」等繫詞連接主語與斷語，例：有恆為成功之本；文言常省略「是」字。",
+        "表態句：以形容詞（短語）描寫人事物的性質或狀態，例：春天的校園很安靜。",
+        "陷阱：「是」不一定是繫詞，「他總是考第一名」的「是」是副詞，整句是敘事句；「他沒有吃早餐」的「沒有」只是否定「吃」，也是敘事句。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 226\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"210\" y=\"22\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">先看述語（說明主語的部分）</text><rect x=\"6\" y=\"40\" width=\"262\" height=\"34\" rx=\"6\" class=\"soft\"/><text x=\"14\" y=\"62\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">述語是「有」或「無（沒有）」</text><line x1=\"272\" y1=\"57\" x2=\"326\" y2=\"57\" class=\"hl\"/><polyline points=\"320,51 326,57 320,63\" class=\"hl\"/><rect x=\"332\" y=\"40\" width=\"80\" height=\"34\" rx=\"6\" class=\"soft\"/><text x=\"372\" y=\"62\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">有無句</text><rect x=\"6\" y=\"86\" width=\"262\" height=\"34\" rx=\"6\" class=\"soft2\"/><text x=\"14\" y=\"108\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">述語有「是、為、乃、非」等繫詞</text><line x1=\"272\" y1=\"103\" x2=\"326\" y2=\"103\" class=\"hl\"/><polyline points=\"320,97 326,103 320,109\" class=\"hl\"/><rect x=\"332\" y=\"86\" width=\"80\" height=\"34\" rx=\"6\" class=\"soft2\"/><text x=\"372\" y=\"108\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">判斷句</text><rect x=\"6\" y=\"132\" width=\"262\" height=\"34\" rx=\"6\" class=\"soft\"/><text x=\"14\" y=\"154\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">述語是形容詞（短語），描寫狀態</text><line x1=\"272\" y1=\"149\" x2=\"326\" y2=\"149\" class=\"hl\"/><polyline points=\"320,143 326,149 320,155\" class=\"hl\"/><rect x=\"332\" y=\"132\" width=\"80\" height=\"34\" rx=\"6\" class=\"soft\"/><text x=\"372\" y=\"154\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">表態句</text><rect x=\"6\" y=\"178\" width=\"262\" height=\"34\" rx=\"6\" class=\"soft2\"/><text x=\"14\" y=\"200\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">述語是一般動詞，說明動作或事件</text><line x1=\"272\" y1=\"195\" x2=\"326\" y2=\"195\" class=\"hl\"/><polyline points=\"320,189 326,195 320,201\" class=\"hl\"/><rect x=\"332\" y=\"178\" width=\"80\" height=\"34\" rx=\"6\" class=\"soft2\"/><text x=\"372\" y=\"200\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">敘事句</text></svg>",
+      "caption": "判斷句型：先找述語。"
+    },
+    {
+      "title": "病句：文句表達的邏輯與意義",
+      "points": [
+        "成分殘缺：缺主語，例：「經過老師的指導，使我進步很多」，「經過……」讓主語消失，應刪去「使」。",
+        "語意重複：例：「大約二十位左右」，「大約」和「左右」重複。",
+        "邏輯矛盾：例：「防止不再發生意外」，其實是希望意外再發生，應刪去「不再」。",
+        "檢查方法：先找主語和述語，再看詞語有沒有重複、前後意思有沒有打架。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "句號",
+      "body": "語義完整的句末；不用於疑問句、感嘆句。"
+    },
+    {
+      "name": "分號",
+      "body": "分開複句中平列的句子。"
+    },
+    {
+      "name": "冒號",
+      "body": "總起下文或舉例說明上文。"
+    },
+    {
+      "name": "引號句尾",
+      "body": "整句引文的句尾符號標在引號內。"
+    },
+    {
+      "name": "破折號與刪節號",
+      "body": "皆占兩格：──、……。"
+    },
+    {
+      "name": "書名號乙式",
+      "body": "《》書名，〈〉篇名。"
+    },
+    {
+      "name": "四大句型",
+      "body": "敘事、有無、判斷、表態。"
+    },
+    {
+      "name": "「是」的陷阱",
+      "body": "副詞的「是」不是判斷句。"
+    }
+  ],
+  "quiz": [
+    {
+      "concept": "標點基本用法",
+      "q": "下列何者標點符號使用正確？",
+      "choices": [
+        "你明天要不要一起去圖書館。",
+        "今天的夕陽真美啊？",
+        "請你幫我買一份報紙。",
+        "請問洗手間在哪裡，"
+      ],
+      "answer": 2,
+      "explain": "句號用於語義完整的句末，不用於疑問句、感嘆句。「請你幫我買一份報紙。」是陳述（請求）句，用句號正確。「你明天要不要一起去圖書館」是疑問句，應用問號；「今天的夕陽真美啊」是感嘆句，卻用問號收尾，應用驚嘆號；「請問洗手間在哪裡，」是疑問句卻用逗號結尾，句子沒有結束。答案是 請你幫我買一份報紙。",
+      "codes": [
+        "Ac-Ⅳ-1"
+      ],
+      "id": "c8-02-q01",
+      "level": 1,
+      "tier": "basic"
+    },
+    {
+      "concept": "書名號與篇名號",
+      "q": "下列句子中，書名號使用正確的是哪一項？",
+      "choices": [
+        "《史記．項羽本紀》描寫楚漢相爭的故事。",
+        "〈史記〉是司馬遷所著的紀傳體通史。",
+        "《岳陽樓記》是范仲淹的名篇。",
+        "他在課堂上讀了〈水滸傳〉。"
+      ],
+      "answer": 0,
+      "explain": "書名號乙式：《 》用於書名，〈 〉用於篇名，書名與篇名並舉用間隔號，例：《史記．項羽本紀》。〈史記〉把書名誤用篇名號；《岳陽樓記》是文章題目，應用〈岳陽樓記〉；〈水滸傳〉是書名，應用《水滸傳》。答案是 《史記．項羽本紀》描寫楚漢相爭的故事。",
+      "codes": [
+        "Ac-Ⅳ-1"
+      ],
+      "id": "c8-02-q02",
+      "level": 1,
+      "tier": "basic"
+    },
+    {
+      "concept": "四大句型辨認",
+      "q": "下列何者是「有無句」？",
+      "choices": [
+        "他是我的同學。",
+        "天氣很好。",
+        "弟弟吃蘋果。",
+        "桌上有一本書。"
+      ],
+      "answer": 3,
+      "explain": "有無句的述語是「有」或「無（沒有）」，表示擁有或存在，「桌上有一本書」符合。「他是我的同學」用「是」判斷身分，是判斷句；「天氣很好」用形容詞描寫狀態，是表態句；「弟弟吃蘋果」的述語是動詞「吃」，是敘事句。答案是 桌上有一本書。",
+      "codes": [
+        "Ac-Ⅳ-2"
+      ],
+      "id": "c8-02-q03",
+      "level": 1,
+      "tier": "basic"
+    },
+    {
+      "concept": "引號用法",
+      "q": "下列句子的引號與標點，何者使用最恰當？",
+      "choices": [
+        "我們要學習范仲淹「先天下之憂而憂，後天下之樂而樂。」的精神。",
+        "老師說：「你們要記住『青年要立志做大事，不要做大官』這句話。」",
+        "俗語說：「一年之計在於春，一日之計在於晨」。",
+        "他說：『我沒什麼意見。』"
+      ],
+      "answer": 1,
+      "explain": "引號通常先用「」，引文裡再引才用『』；整句引文的句尾符號標在引號內。老師說的話整句放在「」內，裡面再引一句用『』，句號在引號內，符合規則。第一項引文只是句子的一部分，下引號前不應加句號；第三項整句引文的句號應在引號之內；第四項最外層應先用「」，不能直接用『』。答案是 老師說：「你們要記住『青年要立志做大事，不要做大官』這句話。」",
+      "codes": [
+        "Ac-Ⅳ-1"
+      ],
+      "id": "c8-02-q04",
+      "level": 2,
+      "tier": "exam"
+    },
+    {
+      "concept": "四大句型辨認",
+      "q": "下列何者是「判斷句」？",
+      "choices": [
+        "有恆為成功之本。",
+        "他總是考第一名。",
+        "小華有三個哥哥。",
+        "山路崎嶇難行。"
+      ],
+      "answer": 0,
+      "explain": "判斷句用「是、為、乃、非」等繫詞連接主語與斷語。「有恆為成功之本」中的「為」是繫詞，判斷「有恆」屬於「成功之本」。「他總是考第一名」雖有「是」字，但「總是」的「是」是副詞，述語是動詞「考」，屬敘事句；「小華有三個哥哥」述語是「有」，是有無句；「山路崎嶇難行」描寫山路的狀態，是表態句。答案是 有恆為成功之本。",
+      "codes": [
+        "Ac-Ⅳ-2"
+      ],
+      "id": "c8-02-q05",
+      "level": 2,
+      "tier": "exam"
+    },
+    {
+      "concept": "破折號與刪節號",
+      "q": "「臺灣的夜市小吃──蚵仔煎、滷肉飯、珍珠奶茶──吸引許多觀光客。」句中成對的「──」，主要作用是什麼？",
+      "choices": [
+        "表示語意突然轉變",
+        "表示聲音延續拉長",
+        "補充說明前面的詞語，文氣仍可聯貫",
+        "表示說話斷斷續續"
+      ],
+      "answer": 2,
+      "explain": "成對的「── ──」是夾注號乙式，用在行文中補充說明而文氣可以聯貫處，這裡舉出夜市小吃的例子，拿掉也不影響句子主幹。語意轉變是單一破折號接轉折的話；聲音延續例：「嗚──嗚──」；斷斷續續是用刪節號「……」。答案是 補充說明前面的詞語，文氣仍可聯貫",
+      "codes": [
+        "Ac-Ⅳ-1"
+      ],
+      "id": "c8-02-q06",
+      "level": 2,
+      "tier": "exam"
+    },
+    {
+      "concept": "病句判斷",
+      "q": "下列何者沒有語病？",
+      "choices": [
+        "經過這次旅行，使我增長了許多見聞。",
+        "他的演講吸引了大約二十位左右的聽眾。",
+        "為了防止不再發生意外，學校加強了安全檢查。",
+        "校慶活動辦得熱鬧，吸引了許多家長和校友前來參觀。"
+      ],
+      "answer": 3,
+      "explain": "第四句主語、述語完整，語意清楚，沒有語病。第一句「經過……，使……」讓句子缺少主語，應刪去「使」；第二句「大約」與「左右」語意重複；第三句「防止不再發生」變成希望意外再發生，邏輯矛盾，應刪去「不再」。答案是 校慶活動辦得熱鬧，吸引了許多家長和校友前來參觀。",
+      "codes": [
+        "Ac-Ⅳ-3"
+      ],
+      "id": "c8-02-q07",
+      "level": 3,
+      "tier": "exam"
+    },
+    {
+      "concept": "句型綜合判斷",
+      "q": "下列各句的句型分析，何者「錯誤」？",
+      "choices": [
+        "高雄是臺灣最大的港都。──判斷句",
+        "窗外有一隻小鳥。──有無句",
+        "弟弟在客廳看書。──敘事句",
+        "老師說話的聲音十分溫柔。──敘事句"
+      ],
+      "answer": 3,
+      "explain": "「老師說話的聲音」是主語，述語是「十分溫柔」，用形容詞描寫狀態，應是表態句；句中雖然出現動詞「說話」，卻只是主語的一部分，不能因此判為敘事句，所以第四項的分析錯誤。「高雄是……」用「是」判斷，是判斷句；「窗外有一隻小鳥」述語是「有」，是有無句；「弟弟在客廳看書」述語是動詞「看」，是敘事句，三項皆正確。答案是 老師說話的聲音十分溫柔。──敘事句",
+      "codes": [
+        "Ac-Ⅳ-2",
+        "Ac-Ⅳ-3"
+      ],
+      "id": "c8-02-q08",
+      "level": 3,
+      "tier": "exam"
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「標點符號」",
+      "url": "https://www.junyiacademy.org/search?q=%E6%A8%99%E9%BB%9E%E7%AC%A6%E8%99%9F"
+    },
+    {
+      "label": "均一教育平台：搜尋「四大句型」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%9B%9B%E5%A4%A7%E5%8F%A5%E5%9E%8B"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "c8-08",
+  "subject": "chinese",
+  "grade": 8,
+  "order": 8,
+  "title": "說明文與圖表閱讀",
+  "codes": [
+    {
+      "code": "Bc-Ⅳ-2",
+      "text": "描述、列舉、因果、問題解決、比較、分類、定義等寫作手法。"
+    },
+    {
+      "code": "Bc-Ⅳ-3",
+      "text": "數據、圖表、圖片、工具列等輔助說明。"
+    },
+    {
+      "code": "Be-Ⅳ-3",
+      "text": "在學習應用方面，以簡報、讀書報告、演講稿、劇本等格式與寫作方法為主。"
+    }
+  ],
+  "intro": "這個單元學說明文的常見寫作手法（定義、列舉、因果、比較、分類、描述、列數字等）、圖表（長條圖、折線圖、圓餅圖、表格）的判讀，以及簡報、讀書報告等應用格式。本單元所有短文與資料皆為教學用自編。會考多考手法辨認、圖表數據計算與「圖表能推論什麼」。",
+  "sections": [
+    {
+      "title": "說明文的寫作手法",
+      "points": [
+        "說明文的目的是把事物或道理解釋清楚，常用手法有：下定義、分類、列舉、列數字、比較、因果、描述、舉例、比喻（打比方）。",
+        "下定義：說明某個詞的意思，常用「所謂……是指……」；分類：依標準把事物分成幾類，例如依用途把書分成幾種。",
+        "列數字（數據）：用具體數據讓說明更精確，例如「藏書約三萬兩千冊」。",
+        "比較：把兩種事物對照，說明異同；因果：說明原因與結果，常有「因為……所以……」「因此」。",
+        "一篇說明文常同時使用多種手法，題目問「主要」手法時，看全文最常出現、最貫穿的那一種。"
+      ]
+    },
+    {
+      "title": "圖表怎麼選、怎麼讀",
+      "points": [
+        "長條圖適合比較各項目的大小；折線圖適合看隨時間變化的趨勢；圓餅圖適合看各部分占整體的比例（見下圖）。",
+        "讀圖三步驟：看標題（在比什麼）、看單位與坐標（數字代表什麼）、再看資料之間的比較（最大、最小、差多少、幾倍）。",
+        "百分比要乘以總數才是人數：600 人的 35% 是 210 人，不能只看百分比大小就說人數。",
+        "圖表只能說明資料呈現的內容，不能直接推論未來或原因；「明年會更多」「是因為……」都需要額外的證據。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 190\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"70\" width=\"18\" height=\"30\" rx=\"2\" class=\"soft\"/><rect x=\"46\" y=\"48\" width=\"18\" height=\"52\" rx=\"2\" class=\"soft\"/><rect x=\"70\" y=\"60\" width=\"18\" height=\"40\" rx=\"2\" class=\"soft\"/><line x1=\"14\" y1=\"100\" x2=\"94\" y2=\"100\"/><text x=\"54\" y=\"124\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">長條圖</text><text x=\"54\" y=\"144\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">比較大小</text><polyline points=\"160,90 180,66 200,76 220,44\"/><circle cx=\"160\" cy=\"90\" r=\"3\" class=\"soft2\"/><circle cx=\"180\" cy=\"66\" r=\"3\" class=\"soft2\"/><circle cx=\"200\" cy=\"76\" r=\"3\" class=\"soft2\"/><circle cx=\"220\" cy=\"44\" r=\"3\" class=\"soft2\"/><line x1=\"150\" y1=\"100\" x2=\"232\" y2=\"100\"/><text x=\"190\" y=\"124\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">折線圖</text><text x=\"190\" y=\"144\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">看變化趨勢</text><circle cx=\"330\" cy=\"70\" r=\"32\"/><path d=\"M330 70 L330 38 A32 32 0 0 1 355 88 Z\" class=\"soft2\"/><line x1=\"330\" y1=\"70\" x2=\"355.9\" y2=\"88.8\"/><text x=\"330\" y=\"124\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">圓餅圖</text><text x=\"330\" y=\"144\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">看各部分比例</text><text x=\"210\" y=\"176\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">先看題目要比什麼，再選圖表</text></svg>",
+      "caption": "三種常見圖表的用途"
+    },
+    {
+      "title": "表格與數據判讀",
+      "points": [
+        "表格的橫列與直欄分別代表不同項目，先確認單位（公斤、分鐘、人）。",
+        "「增加多少」是後一項減前一項；「增加幾倍」是相除，不要把兩者混淆。",
+        "相鄰兩項的變化要逐一計算，不要只憑目測；有負數（減少）時，變化最大不一定是增加最多。"
+      ]
+    },
+    {
+      "title": "簡報、讀書報告與演講稿",
+      "points": [
+        "簡報：每張投影片只放一個主題，標題加三、四個短句重點，再用圖表或圖片輔助，不要把全文貼上去。",
+        "讀書報告：通常包含書名作者、內容摘要、心得與評價，摘要與心得要分開寫。",
+        "演講稿：有開場、主體、結尾，口語自然，重點可重複強調；內容要適合聽，不是只適合看。",
+        "常見迷思：簡報字越多越好、顏色越多越吸引人，其實重點清楚、版面乾淨才是原則。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "下定義",
+      "body": "「所謂……是指……」，說明詞語意思"
+    },
+    {
+      "name": "分類",
+      "body": "依標準把事物分成幾類說明"
+    },
+    {
+      "name": "列數字",
+      "body": "用具體數據使說明精確"
+    },
+    {
+      "name": "比較",
+      "body": "把兩者對照，說明異同"
+    },
+    {
+      "name": "長條圖",
+      "body": "比較大小；折線圖看趨勢；圓餅圖看比例"
+    },
+    {
+      "name": "百分比換算",
+      "body": "人數＝總數×百分比"
+    },
+    {
+      "name": "圖表推論",
+      "body": "只能說資料呈現的，不能推到未來或原因"
+    },
+    {
+      "name": "簡報原則",
+      "body": "一頁一重點，短句加圖表，不貼全文"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "c8-08-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "下定義",
+      "q": "「所謂再生能源，是指在自然界中可以不斷補充、不易耗盡的能源。」（教學用自編）這句話主要運用的說明手法是？",
+      "choices": [
+        "下定義",
+        "舉例說明",
+        "列數字",
+        "作比較"
+      ],
+      "answer": 0,
+      "explain": "「所謂……是指……」是說明詞語意思的典型句型，這句話在解釋「再生能源」的意思，是下定義。句中沒有列出具體事例，不是舉例；沒有任何數字，不是列數字；也沒有拿兩種能源對照，不是作比較。答案是 下定義。",
+      "codes": [
+        "Bc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "c8-08-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "列數字",
+      "q": "「本校圖書館藏書約三萬兩千冊，平均每位學生可借閱四十本。」（教學用虛構資料）這句話主要運用的說明手法是？",
+      "choices": [
+        "下定義",
+        "分類",
+        "列數字",
+        "摹寫"
+      ],
+      "answer": 2,
+      "explain": "句中「三萬兩千冊」「四十本」都是具體數據，用數字讓說明更精確，是列數字。這句沒有解釋詞語意思，不是下定義；也沒有把書依標準分成幾類，不是分類；沒有描寫聲音、顏色等感官，也不是摹寫。答案是 列數字。",
+      "codes": [
+        "Bc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "c8-08-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "分類說明",
+      "q": "「依據用途，書籍可分為工具書、教科書、課外讀物三類。」（教學用自編）這句話主要運用的說明手法是？",
+      "choices": [
+        "因果說明",
+        "比較說明",
+        "下定義",
+        "分類說明"
+      ],
+      "answer": 3,
+      "explain": "句子「依據用途」把書籍分成三類，是依標準把事物分類說明。句中沒有「因為……所以」的原因結果，不是因果；也沒有拿兩者對照，不是比較；沒有解釋「書籍」是什麼，不是下定義。答案是 分類說明。",
+      "codes": [
+        "Bc-Ⅳ-2"
+      ]
+    },
+    {
+      "id": "c8-08-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "長條圖判讀",
+      "q": "下圖是某班一週課外閱讀時間的長條圖（教學用虛構資料）。根據圖，下列敘述何者正確？",
+      "choices": [
+        "週二的閱讀時間是週一的兩倍",
+        "週四比週三多 25 分鐘",
+        "五天的總閱讀時間超過 150 分鐘",
+        "週五是五天中閱讀時間最長的一天"
+      ],
+      "answer": 1,
+      "explain": "由圖可得：週一 20、週二 35、週三 15、週四 40、週五 30 分鐘。週四 40 減週三 15 是 25 分鐘，正確。週二 35 不是週一 20 的兩倍（兩倍是 40）；五天總和是 20+35+15+40+30＝140 分鐘，沒有超過 150 分鐘；最長的是週四 40，不是週五 30。答案是 週四比週三多 25 分鐘。",
+      "codes": [
+        "Bc-Ⅳ-3"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 220\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"210\" y=\"20\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">某班一週課外閱讀時間（分鐘）（教學用虛構資料）</text><line x1=\"56\" y1=\"190.0\" x2=\"396\" y2=\"190.0\" stroke-width=\"1\"/><text x=\"48\" y=\"194.0\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">0</text><line x1=\"56\" y1=\"160.0\" x2=\"396\" y2=\"160.0\" stroke-width=\"1\"/><text x=\"48\" y=\"164.0\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">10</text><line x1=\"56\" y1=\"130.0\" x2=\"396\" y2=\"130.0\" stroke-width=\"1\"/><text x=\"48\" y=\"134.0\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">20</text><line x1=\"56\" y1=\"100.0\" x2=\"396\" y2=\"100.0\" stroke-width=\"1\"/><text x=\"48\" y=\"104.0\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">30</text><line x1=\"56\" y1=\"70.0\" x2=\"396\" y2=\"70.0\" stroke-width=\"1\"/><text x=\"48\" y=\"74.0\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">40</text><line x1=\"56\" y1=\"40.0\" x2=\"396\" y2=\"40.0\" stroke-width=\"1\"/><text x=\"48\" y=\"44.0\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">50</text><rect x=\"82.7\" y=\"130.0\" width=\"36\" height=\"60.0\" rx=\"2\" class=\"soft2\"/><text x=\"100.7\" y=\"124.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">20</text><text x=\"100.7\" y=\"208\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">週一</text><rect x=\"145.3\" y=\"85.0\" width=\"36\" height=\"105.0\" rx=\"2\" class=\"soft2\"/><text x=\"163.3\" y=\"79.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">35</text><text x=\"163.3\" y=\"208\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">週二</text><rect x=\"208.0\" y=\"145.0\" width=\"36\" height=\"45.0\" rx=\"2\" class=\"soft2\"/><text x=\"226.0\" y=\"139.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">15</text><text x=\"226.0\" y=\"208\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">週三</text><rect x=\"270.7\" y=\"70.0\" width=\"36\" height=\"120.0\" rx=\"2\" class=\"soft2\"/><text x=\"288.7\" y=\"64.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">40</text><text x=\"288.7\" y=\"208\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">週四</text><rect x=\"333.3\" y=\"100.0\" width=\"36\" height=\"90.0\" rx=\"2\" class=\"soft2\"/><text x=\"351.3\" y=\"94.0\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">30</text><text x=\"351.3\" y=\"208\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">週五</text></svg>"
+    },
+    {
+      "id": "c8-08-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "表格數據",
+      "q": "下表是某社區每月回收量（教學用虛構資料）：\n月份：1 月、2 月、3 月、4 月\n回收量（公斤）：120、90、150、180\n相鄰兩個月中，回收量增加最多的是哪一組？",
+      "choices": [
+        "2 月到 3 月，增加 60 公斤",
+        "3 月到 4 月，增加 60 公斤",
+        "1 月到 2 月，增加 30 公斤",
+        "1 月到 4 月，增加 30 公斤"
+      ],
+      "answer": 0,
+      "explain": "逐月計算：1 月到 2 月是 90 減 120，減少 30 公斤；2 月到 3 月是 150 減 90，增加 60 公斤；3 月到 4 月是 180 減 150，增加 30 公斤。所以增加最多的是 2 月到 3 月，增加 60 公斤。「3 月到 4 月增加 60」數字錯；「1 月到 2 月增加 30」其實是減少；「1 月到 4 月」不是相鄰兩月，且實際增加 60 公斤。答案是 2 月到 3 月，增加 60 公斤。",
+      "codes": [
+        "Bc-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "c8-08-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "簡報原則",
+      "q": "小華要用簡報向同學介紹一本課外書，下列哪一張投影片的安排最適合？",
+      "choices": [
+        "整頁貼滿全書內容摘要，字體縮到最小",
+        "每頁用五種顏色的字，並加上閃爍動畫",
+        "只放書的封面照片，完全不寫文字說明",
+        "標題寫書名，下方列出三個重點短句，旁邊放一張與書相關的圖片"
+      ],
+      "answer": 3,
+      "explain": "簡報的原則是一頁一個主題，用標題、短句重點加圖片輔助，既清楚又好讀。整頁貼滿小字不易閱讀；過多顏色和閃爍會干擾重點；完全不放文字，聽眾無法知道要介紹什麼內容。答案是 標題寫書名，下方列出三個重點短句，旁邊放一張與書相關的圖片。",
+      "codes": [
+        "Be-Ⅳ-3"
+      ]
+    },
+    {
+      "id": "c8-08-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "圓餅圖推論",
+      "q": "下圖是某校 600 名學生上學方式的圓餅圖（教學用虛構資料）。根據圖，下列推論何者最恰當？",
+      "choices": [
+        "搭公車的學生比步行的學生多 5 人",
+        "騎腳踏車與家長接送的學生共 210 人",
+        "步行的學生人數是家長接送的三倍",
+        "明年搭公車的學生比例會繼續增加"
+      ],
+      "answer": 1,
+      "explain": "腳踏車 20% 加家長接送 15% 是 35%，600 的 35% 是 210 人，正確。公車 35% 比步行 30% 多 5 個百分點，換成人數是多 30 人，不是 5 人；步行 30% 是家長接送 15% 的兩倍，不是三倍；圖只呈現今年的資料，無法推論明年的變化。答案是 騎腳踏車與家長接送的學生共 210 人。",
+      "codes": [
+        "Bc-Ⅳ-3"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 226\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"210\" y=\"20\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">某校 600 名學生上學方式（教學用虛構資料）</text><path d=\"M210 118 L210.0 54.0 A64 64 0 0 1 270.9 137.8 Z\" fill=\"currentColor\" fill-opacity=\"0.12\"/><text x=\"273.1\" y=\"76.2\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">步行 30%</text><path d=\"M210 118 L270.9 137.8 A64 64 0 0 1 210.0 182.0 Z\" fill=\"currentColor\" fill-opacity=\"0.28\"/><text x=\"255.8\" y=\"185.1\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">腳踏車 20%</text><path d=\"M210 118 L210.0 182.0 A64 64 0 0 1 158.2 80.4 Z\" fill=\"currentColor\" fill-opacity=\"0.0\"/><text x=\"140.5\" y=\"157.4\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">公車 35%</text><path d=\"M210 118 L158.2 80.4 A64 64 0 0 1 210.0 54.0 Z\" fill=\"currentColor\" fill-opacity=\"0.45\"/><text x=\"174.6\" y=\"52.5\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">家長接送 15%</text></svg>"
+    },
+    {
+      "id": "c8-08-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "說明手法綜合",
+      "q": "閱讀下列短文（教學用自編簡化）：\n「水母沒有骨頭，也沒有心臟，身體九成五以上是水，因此能隨波漂浮。牠的觸手布滿刺細胞，遇到獵物就射出毒針，讓獵物無法動彈。相較於魚類要快速游動才能捕食，水母更像守株待兔的獵人。」\n下列哪一種說明手法在文中「沒有」出現？",
+      "choices": [
+        "列數字",
+        "因果說明",
+        "下定義",
+        "作比較"
+      ],
+      "answer": 2,
+      "explain": "文中「九成五」是列數字；「因此能隨波漂浮」是因果；「相較於魚類……」是比較。全文沒有用「所謂……是指……」解釋詞語的意思，所以沒有下定義。其餘三項在文中都找得到對應的句子。答案是 下定義。",
+      "codes": [
+        "Bc-Ⅳ-2"
+      ]
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「說明文寫作手法」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%AA%AA%E6%98%8E%E6%96%87%E5%AF%AB%E4%BD%9C%E6%89%8B%E6%B3%95"
+    },
+    {
+      "label": "均一教育平台：搜尋「圖表閱讀」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%9C%96%E8%A1%A8%E9%96%B1%E8%AE%80"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

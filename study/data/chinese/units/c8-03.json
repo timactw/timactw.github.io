@@ -1,0 +1,275 @@
+{
+  "id": "c8-03",
+  "subject": "chinese",
+  "grade": 8,
+  "order": 3,
+  "title": "現代小說與新詩",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-2",
+      "text": "新詩、現代散文、現代小說、劇本。"
+    },
+    {
+      "code": "Ba-Ⅳ-1",
+      "text": "順敘、倒敘、插敘與補敘法。"
+    },
+    {
+      "code": "Ba-Ⅳ-2",
+      "text": "各種描寫的作用及呈現的效果。"
+    }
+  ],
+  "intro": "這個單元學現代小說與新詩的閱讀：敘述順序、人物與情節、各種描寫，以及新詩的意象與修辭。會考常用自編短文考判讀與推論。",
+  "sections": [
+    {
+      "title": "四種敘述順序：順敘、倒敘、插敘、補敘",
+      "points": [
+        "順敘：依事情發生的先後次序寫下去。",
+        "倒敘：先寫結果或後來發生的事，再回頭交代前面的經過。",
+        "插敘：主線進行到一半，暫停，插入一段相關的往事或事件，說完再回到主線。",
+        "補敘：用簡短的幾句話補充說明遺漏的原因或背景，不會形成一段完整的情節。",
+        "分辨訣竅：看有沒有「回到主線」（插敘）、是不是一開頭就寫結果（倒敘）、補充的長短（補敘）。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 206\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><text x=\"10\" y=\"20\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">數字＝事情實際發生的先後（1 最早）</text><text x=\"10\" y=\"56\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">順敘</text><rect x=\"76\" y=\"34\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"107\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1</text><rect x=\"146\" y=\"34\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"177\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">2</text><rect x=\"216\" y=\"34\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"247\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">3</text><rect x=\"286\" y=\"34\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"317\" y=\"56\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">4</text><text x=\"10\" y=\"100\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">倒敘</text><rect x=\"76\" y=\"78\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft2\"/><text x=\"107\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">4 結果</text><rect x=\"146\" y=\"78\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"177\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1</text><rect x=\"216\" y=\"78\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"247\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">2</text><rect x=\"286\" y=\"78\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"317\" y=\"100\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">3</text><text x=\"10\" y=\"144\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">插敘</text><rect x=\"76\" y=\"122\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"107\" y=\"144\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1</text><rect x=\"146\" y=\"122\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft2\"/><text x=\"177\" y=\"144\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">往事</text><rect x=\"216\" y=\"122\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"247\" y=\"144\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">2</text><rect x=\"286\" y=\"122\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"317\" y=\"144\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">3</text><text x=\"10\" y=\"188\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"14\">補敘</text><rect x=\"76\" y=\"166\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"107\" y=\"188\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">1</text><rect x=\"146\" y=\"166\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"177\" y=\"188\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">2</text><rect x=\"216\" y=\"166\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft2\"/><text x=\"247\" y=\"188\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">補一句</text><rect x=\"286\" y=\"166\" width=\"62\" height=\"32\" rx=\"6\" class=\"soft\"/><text x=\"317\" y=\"188\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">3</text></svg>",
+      "caption": "四種敘述順序比較。"
+    },
+    {
+      "title": "小說：人物、情節、環境",
+      "points": [
+        "小說三要素：人物、情節、環境。人物的性格要從言行（動作、對話、神態）去推論，不要只看作者有沒有直接說明。",
+        "情節常見結構：開端、發展、高潮、結局；中間常有轉折。",
+        "伏筆：在前面不經意埋下的線索，到後文揭曉時讓結局合理；「首尾呼應」則是前後說到同一事物，強調主題。",
+        "衝突：可能是人與人之間，也可能是人心裡的矛盾掙扎，或人與環境之間。",
+        "敘事觀點：第一人稱「我」親切、有臨場感，但只能寫「我」看到、想到的；第三人稱較能客觀交代多個人物。"
+      ],
+      "svg": "<svg viewBox=\"0 0 420 176\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20,140 120,100 230,40 330,100 400,140\" class=\"hl\"/><line x1=\"20\" y1=\"140\" x2=\"400\" y2=\"140\" class=\"soft\"/><text x=\"20\" y=\"166\" text-anchor=\"start\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">開端</text><text x=\"120\" y=\"166\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">發展</text><text x=\"230\" y=\"166\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">高潮</text><text x=\"330\" y=\"166\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">轉折</text><text x=\"400\" y=\"166\" text-anchor=\"end\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">結局</text><text x=\"230\" y=\"26\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"13\">矛盾最強、最緊張</text></svg>",
+      "caption": "情節的起伏：高潮是矛盾最強的地方。"
+    },
+    {
+      "title": "各種描寫的作用",
+      "points": [
+        "動作描寫：寫人物的行動；神態描寫：寫表情、眼神；語言描寫：寫人物說的話；心理描寫：寫人物的想法與感受。",
+        "感官描寫：運用視覺、聽覺、嗅覺、味覺、觸覺，讓讀者像親身感受。",
+        "景物（環境）描寫：交代時間地點，也常用來烘托心情，稱為以景托情。",
+        "間接抒情：不直接說「我很難過」，而是透過動作、景物把情緒帶出來；直接抒情則是明說感受。",
+        "反襯：用歡樂的景象襯托悲傷（或相反），讓情緒更強烈。"
+      ]
+    },
+    {
+      "title": "新詩：分行、意象與修辭",
+      "points": [
+        "新詩不必押韻，用分行與段落安排節奏，一行的長短、斷句都有作用。",
+        "意象：用具體的事物（如燈、月亮、樓梯）傳達情感或想法；讀詩時先找意象，再看它和情感的關係。",
+        "常見修辭：譬喻（把甲比成乙）、轉化（把物當人或把抽象的寫得具體）、象徵（以具體事物代表抽象的意義）。",
+        "詩的賞析要有文本依據：用詩中的詞語說明為什麼這樣理解，不能只憑自己的感覺。"
+      ]
+    },
+    {
+      "title": "讀題技巧",
+      "points": [
+        "選文題先讀題目問什麼，再回文中找依據，勾出關鍵句。",
+        "判斷敘述順序，先找「時間詞」（多年後、三天前、這時）與主線。",
+        "人物性格題：找出人物做了什麼、說了什麼，再歸納；選項只要有一處與文章不合就刪掉。",
+        "詩的題目先確認「誰在說」「在看什麼」，再判斷意象的作用。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "順敘",
+      "body": "依事情發生的先後次序寫。"
+    },
+    {
+      "name": "倒敘",
+      "body": "先寫結果或後來的事，再回頭交代。"
+    },
+    {
+      "name": "插敘",
+      "body": "主線中途插入往事，再回主線。"
+    },
+    {
+      "name": "補敘",
+      "body": "簡短補充說明原因或背景。"
+    },
+    {
+      "name": "伏筆",
+      "body": "前面埋下線索，後文揭曉。"
+    },
+    {
+      "name": "以景托情",
+      "body": "用景物烘托心情。"
+    },
+    {
+      "name": "意象",
+      "body": "用具體事物傳達情感。"
+    },
+    {
+      "name": "間接抒情",
+      "body": "不直說情緒，用動作景物帶出。"
+    }
+  ],
+  "quiz": [
+    {
+      "concept": "敘述順序",
+      "q": "「多年後的今天，我仍記得那碗熱湯麵的味道。\n那年冬天，爸爸失業，家裡只剩一碗麵。媽媽把麵推到我面前，說她不餓；我吃完後，她低頭把湯喝光了。」\n這段文字主要運用哪一種敘述方式？",
+      "choices": [
+        "順敘，依事情發生的先後寫下",
+        "倒敘，先寫現在的記憶，再回頭交代過去的事",
+        "插敘，在主線中途插入另一段往事",
+        "補敘，只用一句話補充說明原因"
+      ],
+      "answer": 1,
+      "explain": "第一句寫「多年後的今天」的回憶，接著才回頭交代「那年冬天」發生的事，先寫後來、再回到前面，是倒敘。順敘要依先後次序，不會一開始就跳到多年後；插敘需要有一條被中斷又接回的主線，這裡沒有接回；補敘只是簡短補充，而這裡有完整的一段經過。答案是 倒敘，先寫現在的記憶，再回頭交代過去的事",
+      "codes": [
+        "Ba-Ⅳ-1"
+      ],
+      "id": "c8-03-q01",
+      "level": 1,
+      "tier": "basic"
+    },
+    {
+      "concept": "感官描寫",
+      "q": "「雨點敲在鐵皮屋頂上，發出細碎而急促的聲響。」這句話主要運用哪一種感官的描寫？",
+      "choices": [
+        "視覺",
+        "嗅覺",
+        "觸覺",
+        "聽覺"
+      ],
+      "answer": 3,
+      "explain": "句子的重點是「發出細碎而急促的聲響」，描寫雨點敲屋頂的聲音，是聽覺描寫。句中沒有寫顏色、形狀等視覺細節，也沒有氣味（嗅覺）或碰觸、冷熱的感受（觸覺）。答案是 聽覺",
+      "codes": [
+        "Ba-Ⅳ-2"
+      ],
+      "id": "c8-03-q02",
+      "level": 1,
+      "tier": "basic"
+    },
+    {
+      "concept": "新詩修辭與意象",
+      "q": "「月亮是天空的一枚銅板」這行詩，運用了哪一種修辭？",
+      "choices": [
+        "譬喻，把月亮比作銅板",
+        "轉化，把月亮當成人來寫",
+        "誇飾，把月亮說得誇大不實",
+        "映襯，把月亮與銅板對比"
+      ],
+      "answer": 0,
+      "explain": "句子用「是」把月亮和銅板相連，抓住圓圓亮亮的相似點，是譬喻（暗喻）。月亮沒有做出人的動作或情感，不是把物當人的轉化；也沒有誇大事實的說法，不是誇飾；月亮與銅板是相似而非相反，不是映襯。答案是 譬喻，把月亮比作銅板",
+      "codes": [
+        "Ad-Ⅳ-2"
+      ],
+      "id": "c8-03-q03",
+      "level": 1,
+      "tier": "basic"
+    },
+    {
+      "concept": "人物性格推論",
+      "q": "「小薰打開便當，發現今天又是白飯配青菜，只有一顆荷包蛋。她沒有抱怨，悄悄把荷包蛋夾給旁邊忘了帶午餐的同學，自己低頭扒了一口飯，說：『我本來就不太餓。』」\n由文中小薰的言行，最能推知她是怎樣的人？",
+      "choices": [
+        "愛挑剔，對便當很不滿意",
+        "貪吃，總想搶別人的食物",
+        "體貼大方，願意把自己僅有的分給需要的人",
+        "性格冷漠，不關心身邊的人"
+      ],
+      "answer": 2,
+      "explain": "小薰把唯一的荷包蛋給了沒帶午餐的同學，還用「我本來就不太餓」減輕對方的負擔，可見體貼大方。文中說她「沒有抱怨」，不是愛挑剔；她是把東西給人，不是搶；她主動關心同學，並非冷漠。答案是 體貼大方，願意把自己僅有的分給需要的人",
+      "codes": [
+        "Ad-Ⅳ-2",
+        "Ba-Ⅳ-2"
+      ],
+      "id": "c8-03-q04",
+      "level": 2,
+      "tier": "exam"
+    },
+    {
+      "concept": "新詩賞析",
+      "q": "〈鬧鐘〉\n它比太陽早起\n把黑夜敲出一道裂縫\n我伸手按停它\n像按住一隻\n急著長大的鳥\n下列對這首詩的說明，何者最恰當？",
+      "choices": [
+        "「把黑夜敲出一道裂縫」把鈴聲寫成能敲破黑夜的動作，使抽象的聲音變得具體可見",
+        "「像按住一隻急著長大的鳥」是說作者被窗外的鳥叫聲吵醒",
+        "全詩押同一個韻腳，這是新詩必備的形式",
+        "全詩採倒敘，先寫按停鬧鐘，再寫鈴聲響起"
+      ],
+      "answer": 0,
+      "explain": "「敲出一道裂縫」把看不見的鈴聲與黑夜寫成可敲破的東西，是轉化（形象化）的寫法，讓聲音變得具體。「鳥」是比喻鬧鐘急促的鈴聲，不是窗外鳥叫；新詩不必押韻，也沒有同一韻腳；全詩依鈴響、伸手、按停的次序寫，是順敘，不是倒敘。答案是 「把黑夜敲出一道裂縫」把鈴聲寫成能敲破黑夜的動作，使抽象的聲音變得具體可見",
+      "codes": [
+        "Ad-Ⅳ-2"
+      ],
+      "id": "c8-03-q05",
+      "level": 2,
+      "tier": "exam"
+    },
+    {
+      "concept": "以景托情",
+      "q": "「車子駛離村口時，天空忽然陰了下來。風把路邊的芒草吹得一片灰白，彷彿誰都不想說話。我從後視鏡看見外婆還站在老榕樹下，愈來愈小。」\n文中「風把路邊的芒草吹得一片灰白，彷彿誰都不想說話」的主要作用是什麼？",
+      "choices": [
+        "說明當天的天氣預報",
+        "暗示外婆已經生病",
+        "表現作者對鄉村景色很陌生",
+        "用陰沉的景物烘托離別時低落、不捨的心情"
+      ],
+      "answer": 3,
+      "explain": "文中陰天、灰白的芒草、「誰都不想說話」都帶著沉悶的氣氛，接著寫外婆愈來愈小，是用景物烘托離別的低落與不捨（以景托情）。文中沒有提到外婆生病；作者看著外婆直到看不見，並非對環境陌生；這句也不是在報導天氣。答案是 用陰沉的景物烘托離別時低落、不捨的心情",
+      "codes": [
+        "Ba-Ⅳ-2"
+      ],
+      "id": "c8-03-q06",
+      "level": 2,
+      "tier": "exam"
+    },
+    {
+      "concept": "伏筆與呼應",
+      "q": "「阿德的書包總有一股淡淡的藥草味，同學都笑他像中藥鋪。他不辯解，只是每天一放學就第一個衝出教室。\n期末那天，老師家訪才知道，阿德的阿嬤臥病在床，他放學後要趕去藥房抓藥，再回家熬煮。同學們聽了，都安靜了下來。」\n文章開頭寫「書包總有一股淡淡的藥草味」，在全文中有什麼作用？",
+      "choices": [
+        "補敘阿德小時候學中醫的經過",
+        "預先留下線索，使後文揭曉他照顧阿嬤的真相顯得合理",
+        "以藥草味象徵阿德個性古怪、不合群",
+        "以倒敘先交代故事的結局"
+      ],
+      "answer": 1,
+      "explain": "開頭的藥草味當時沒有解釋，到後文才知道是為阿嬤抓藥，前後相扣，是預先埋下的伏筆。文中沒有阿德學中醫的內容，不是補敘；同學笑他是誤會，藥草味不是在象徵個性古怪；結局（家訪後真相大白）出現在文末，開頭並沒有倒敘結局。答案是 預先留下線索，使後文揭曉他照顧阿嬤的真相顯得合理",
+      "codes": [
+        "Ba-Ⅳ-1",
+        "Ba-Ⅳ-2"
+      ],
+      "id": "c8-03-q07",
+      "level": 3,
+      "tier": "exam"
+    },
+    {
+      "concept": "小說衝突與心理",
+      "q": "「小慧站在公布欄前，盯著那張募集志工的海報。報名截止就是今天，她很想去；可是一想到要上台自我介紹，面對那麼多人，她的手心又開始冒汗。她轉身走了兩步，又回頭，反覆了三次，最後仍站在原地。」\n這段文字中，主要的衝突（矛盾）是什麼？",
+      "choices": [
+        "小慧與老師意見不合",
+        "小慧與同學爭奪志工名額",
+        "小慧受到天氣、環境的阻礙",
+        "小慧內心想參加與害怕上台之間的拉扯"
+      ],
+      "answer": 3,
+      "explain": "文中寫她「很想去」，卻因「上台自我介紹」而手心冒汗，並且轉身又回頭三次，表現的是內心渴望與恐懼的拉扯，也就是內在衝突。文中沒有出現老師、其他同學或天氣、環境的阻礙，所以不是人與人或人與環境的衝突。答案是 小慧內心想參加與害怕上台之間的拉扯",
+      "codes": [
+        "Ba-Ⅳ-2"
+      ],
+      "id": "c8-03-q08",
+      "level": 3,
+      "tier": "exam"
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「現代小說」",
+      "url": "https://www.junyiacademy.org/search?q=%E7%8F%BE%E4%BB%A3%E5%B0%8F%E8%AA%AA"
+    },
+    {
+      "label": "均一教育平台：搜尋「新詩意象」",
+      "url": "https://www.junyiacademy.org/search?q=%E6%96%B0%E8%A9%A9%E6%84%8F%E8%B1%A1"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

@@ -5,7 +5,7 @@
  "icon": "📖",
  "color": "#b0436e",
  "status": "ready",
- "blurb": "九年級字詞、修辭、文言文、詩詞曲、閱讀與文化常識（七、八年級即將推出）",
+ "blurb": "七、八、九年級字詞、修辭、文言文、詩詞曲、閱讀與文化常識",
  "groups": [
   {
    "grade": 7,
@@ -44,6 +44,190 @@
   }
  ],
  "units": [
+  {
+   "id": "c7-01",
+   "title": "字音字形與部首六書入門",
+   "grade": 7,
+   "order": 1,
+   "codes": [
+    "Ab-Ⅳ-1",
+    "Ab-Ⅳ-2",
+    "Ab-Ⅳ-3"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c7-02",
+   "title": "記敘文：寫人敘事與順敘倒敘",
+   "grade": 7,
+   "order": 2,
+   "codes": [
+    "Ba-Ⅳ-1",
+    "Ba-Ⅳ-2",
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c7-03",
+   "title": "抒情散文與親情友情",
+   "grade": 7,
+   "order": 3,
+   "codes": [
+    "Bb-Ⅳ-1",
+    "Bb-Ⅳ-4",
+    "Bb-Ⅳ-5"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c7-04",
+   "title": "基礎修辭",
+   "grade": 7,
+   "order": 4,
+   "codes": [
+    "Ac-Ⅳ-1",
+    "Ac-Ⅳ-3"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c7-05",
+   "title": "論語選讀與寓言",
+   "grade": 7,
+   "order": 5,
+   "codes": [
+    "Ad-Ⅳ-4",
+    "Ab-Ⅳ-6"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c7-06",
+   "title": "古典詩歌入門",
+   "grade": 7,
+   "order": 6,
+   "codes": [
+    "Ad-Ⅳ-3",
+    "Ab-Ⅳ-7"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c7-07",
+   "title": "古文小品與記遊",
+   "grade": 7,
+   "order": 7,
+   "codes": [
+    "Ad-Ⅳ-4",
+    "Ab-Ⅳ-7"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c7-08",
+   "title": "說明文與應用文入門",
+   "grade": 7,
+   "order": 8,
+   "codes": [
+    "Bc-Ⅳ-1",
+    "Bc-Ⅳ-3",
+    "Be-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c8-01",
+   "title": "成語與常用語詞",
+   "grade": 8,
+   "order": 1,
+   "codes": [
+    "Ab-Ⅳ-4",
+    "Ab-Ⅳ-5"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c8-02",
+   "title": "標點與句型",
+   "grade": 8,
+   "order": 2,
+   "codes": [
+    "Ac-Ⅳ-1",
+    "Ac-Ⅳ-2",
+    "Ac-Ⅳ-3"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c8-03",
+   "title": "現代小說與新詩",
+   "grade": 8,
+   "order": 3,
+   "codes": [
+    "Ad-Ⅳ-2",
+    "Ba-Ⅳ-1",
+    "Ba-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c8-04",
+   "title": "先秦諸子與歷史散文",
+   "grade": 8,
+   "order": 4,
+   "codes": [
+    "Ad-Ⅳ-4",
+    "Bd-Ⅳ-1",
+    "Cc-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c8-05",
+   "title": "唐詩選讀",
+   "grade": 8,
+   "order": 5,
+   "codes": [
+    "Ad-Ⅳ-3",
+    "Cb-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c8-06",
+   "title": "古典小說與筆記",
+   "grade": 8,
+   "order": 6,
+   "codes": [
+    "Ad-Ⅳ-4",
+    "Ca-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c8-07",
+   "title": "議論文與論證",
+   "grade": 8,
+   "order": 7,
+   "codes": [
+    "Bd-Ⅳ-1",
+    "Bd-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "c8-08",
+   "title": "說明文與圖表閱讀",
+   "grade": 8,
+   "order": 8,
+   "codes": [
+    "Bc-Ⅳ-2",
+    "Bc-Ⅳ-3",
+    "Be-Ⅳ-3"
+   ],
+   "quizCount": 8
+  },
   {
    "id": "c9-01",
    "title": "字音、字形與造字法則",
