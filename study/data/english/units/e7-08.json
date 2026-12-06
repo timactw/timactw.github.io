@@ -1,0 +1,258 @@
+{
+  "id": "e7-08",
+  "subject": "english",
+  "grade": 7,
+  "order": 8,
+  "title": "七年級字彙與詞類辨析",
+  "codes": [
+    {
+      "code": "Ac-Ⅳ-4",
+      "text": "國中階段所學字詞（能聽、讀、說、寫最基本的 1,200 字詞）"
+    }
+  ],
+  "intro": "這個單元整理七年級常見的生活主題字彙（校園、食物、天氣、身體、職業、時間），並練習詞類與常見搭配。會考字彙題常考：依句意選字、動詞搭配詞，以及形容詞、副詞、名詞的詞類辨析。",
+  "sections": [
+    {
+      "title": "生活主題字彙",
+      "points": [
+        "場所與職業：library（圖書館）、hospital（醫院）、bakery（麵包店）、station（車站）；nurse（護理師）、cook（廚師）、driver（司機）。例：A **nurse** works in a **hospital**.（護理師在醫院工作。）",
+        "食物與時間：breakfast、lunch、dinner；morning、afternoon、evening。例：We have **lunch** at noon.（我們中午吃午餐。）",
+        "天氣：sunny（晴朗的）、rainy（下雨的）、cloudy（多雲的）、windy（有風的）。例：It is **rainy** today.（今天下雨。）",
+        "身體部位：eye、ear、nose、mouth、hand、foot。例：We hear with our **ears**.（我們用耳朵聽。）"
+      ]
+    },
+    {
+      "title": "詞類與變化",
+      "points": [
+        "名詞加 y 變形容詞：rain → **rainy**、sun → **sunny**、cloud → **cloudy**。例：It is **sunny**.（天氣晴朗。）",
+        "形容詞加 -ly 變副詞：quiet → **quietly**、slow → **slowly**。例：Please talk **quietly**.（請小聲說話。）",
+        "動詞加 -er 變成名詞（做這件事的人）：teach → **teacher**、sing → **singer**。例：My aunt is a **singer**.（我阿姨是歌手。）",
+        "看空格位置判斷詞類：be 動詞後面接形容詞；動詞後面修飾動作要用副詞；a / the 後面接名詞。例：Be **quiet**.（請安靜。）"
+      ]
+    },
+    {
+      "title": "常考動詞搭配與易混字",
+      "points": [
+        "do 搭配：do homework（寫功課）、do the dishes（洗碗）；make 搭配：make a cake（做蛋糕）、make a mistake（犯錯）。例：I **do** my homework after dinner.（我晚餐後寫功課。）",
+        "watch（看，有動作的）：watch TV、watch a movie；look（看，需加 at）；see（看見）；read（閱讀）。例：Don't **watch** TV too long.（不要看電視太久。）",
+        "lend（借出）與 borrow（借入）：Can you **lend** me a pen? = Can I **borrow** a pen from you?（你可以借我一支筆嗎？）",
+        "quiet（安靜的，形容詞）、quite（相當，副詞）、quit（放棄）：拼字相近，要看句意與詞類分辨。"
+      ]
+    },
+    {
+      "title": "拼字與記憶技巧",
+      "points": [
+        "常見不規則拼字：friend（朋友）、Wednesday（星期三）、vegetable（蔬菜）、beautiful（美麗的）。例：She is my best **friend**.（她是我最好的朋友。）",
+        "常見組合字：classroom、homework、birthday、sunshine。例：I have a lot of **homework** today.（我今天有很多功課。）",
+        "一天的時段搭配：in the morning/afternoon/evening、at night。",
+        "學字彙時連同例句與搭配詞一起背，比單背中文意思更容易在題目中認出。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "名詞 → 形容詞",
+      "body": "rain → rainy、sun → sunny、cloud → cloudy"
+    },
+    {
+      "name": "形容詞 → 副詞",
+      "body": "quiet → quietly、slow → slowly"
+    },
+    {
+      "name": "動詞 → 名詞",
+      "body": "teach → teacher、sing → singer"
+    },
+    {
+      "name": "do / make 搭配",
+      "body": "do homework、make a cake、make a mistake"
+    },
+    {
+      "name": "watch / look / see",
+      "body": "watch TV、look at、see a doctor"
+    },
+    {
+      "name": "lend / borrow",
+      "body": "lend 借出、borrow 借入"
+    },
+    {
+      "name": "易混字",
+      "body": "quiet（安靜）、quite（相當）、quit（放棄）"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-08-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "場所字彙",
+      "q": "I'm hungry. Let's go to the _____ and buy some bread.",
+      "choices": [
+        "library",
+        "hospital",
+        "post office",
+        "bakery"
+      ],
+      "answer": 3,
+      "explain": "要買麵包，應該去麵包店 bakery。library 是圖書館，hospital 是醫院，post office 是郵局，都不賣麵包。答案是 bakery。"
+    },
+    {
+      "id": "e7-08-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "天氣形容詞",
+      "q": "It's very _____ today. Let's take an umbrella.",
+      "choices": [
+        "sunny",
+        "rainy",
+        "rain",
+        "rained"
+      ],
+      "answer": 1,
+      "explain": "句中要帶傘，所以天氣是下雨，be 動詞 is 後接形容詞 rainy。sunny 是晴天，與帶傘不合；rain 是名詞或動詞原形，It's rain 不自然；rained 是過去式。答案是 rainy。"
+    },
+    {
+      "id": "e7-08-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "身體字彙",
+      "q": "We use our _____ to hear music.",
+      "choices": [
+        "ears",
+        "eyes",
+        "nose",
+        "hands"
+      ],
+      "answer": 0,
+      "explain": "用來聽音樂的是耳朵 ears。eyes 是用來看；nose 用來聞；hands 是手，都不能用來聽。答案是 ears。"
+    },
+    {
+      "id": "e7-08-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "do 與 make 搭配",
+      "q": "Tom _____ his homework after school every day.",
+      "choices": [
+        "makes",
+        "plays",
+        "does",
+        "looks"
+      ],
+      "answer": 2,
+      "explain": "寫功課的固定搭配是 do homework，主詞是第三人稱單數，用 does。makes 通常搭配 a cake、a mistake 等；plays 搭配遊戲、球類、樂器；looks 後要加 at 才能表示看。答案是 does。"
+    },
+    {
+      "id": "e7-08-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "watch 與 see",
+      "q": "Don't _____ TV too long. It's bad for your eyes.",
+      "choices": [
+        "see",
+        "watch",
+        "look",
+        "read"
+      ],
+      "answer": 1,
+      "explain": "「看電視」的固定說法是 watch TV。see 表示看見，但不說 see TV；look 要加 at，不說 look TV；read 是閱讀文字。答案是 watch。"
+    },
+    {
+      "id": "e7-08-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "lend 與 borrow",
+      "q": "Could you _____ me your pen? I forgot mine.",
+      "choices": [
+        "borrow",
+        "return",
+        "keep",
+        "lend"
+      ],
+      "answer": 3,
+      "explain": "說話者忘了帶筆，請對方把筆「借給」自己，用 lend me。borrow 是借入，後面要接 from；return 是歸還；keep 是保留，都不能接 me your pen 表達這個意思。答案是 lend。"
+    },
+    {
+      "id": "e7-08-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "詞類辨析",
+      "q": "Please be _____ in the library. Other students are reading.",
+      "choices": [
+        "quiet",
+        "quietly",
+        "quite",
+        "quit"
+      ],
+      "answer": 0,
+      "explain": "be 動詞後面要接形容詞，quiet（安靜的）符合句意。quietly 是副詞，不能接在 be 後；quite 是「相當」，意思不通；quit 是放棄。答案是 quiet。"
+    },
+    {
+      "id": "e7-08-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "詞類辨析",
+      "q": "My uncle is a good _____. He works in a restaurant and makes food for many people.",
+      "choices": [
+        "cooked",
+        "cooking",
+        "cook",
+        "cooks"
+      ],
+      "answer": 2,
+      "explain": "a good 後面要接單數名詞，指做菜的人，用 cook（廚師）。cooked 是動詞過去式或過去分詞；cooking 是烹飪（動作或名詞），不是人；cooks 是複數名詞或第三人稱動詞，與 a 不一致。答案是 cook。"
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年閱讀試題本第 1 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：衣物字彙（看圖）（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年閱讀試題本第 2 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：動詞字彙（照顧寵物）（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年閱讀試題本第 7 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：形容詞字彙（身體感受）（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 1 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：名詞字彙（看圖）（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 3 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：活動字彙（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 1 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：名詞字彙（看圖）（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 2 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：身體部位字彙（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 5 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：名詞字彙 weather（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「國中英文單字」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%9C%8B%E4%B8%AD%E8%8B%B1%E6%96%87%E5%96%AE%E5%AD%97"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

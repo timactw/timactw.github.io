@@ -1,0 +1,243 @@
+{
+  "id": "e8-03",
+  "subject": "english",
+  "grade": 8,
+  "order": 3,
+  "title": "未來式",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：未來式：will 與 be going to）"
+    }
+  ],
+  "intro": "未來式用來談還沒發生的事，國中主要學 will 和 be going to，並要分清楚與現在進行式、時間副詞子句的關係。會考常考助動詞後接原形動詞、be going to 的 be 動詞變化，以及 if／when 子句不用 will 的陷阱。",
+  "sections": [
+    {
+      "title": "will 的用法與句型",
+      "points": [
+        "肯定句：主詞 + **will** + 原形動詞，所有人稱都用 will，後面不加 s。例：She **will call** you tonight.（她今晚會打電話給你。）",
+        "否定句：will not（縮寫 **won't**）+ 原形動詞。例：I **won't be** late.（我不會遲到。）",
+        "疑問句：把 Will 放句首，簡答用 will 回答。例：**Will** you join us? — Yes, I **will**. / No, I **won't**.（你要加入我們嗎？——要。／不要。）",
+        "will 常用在臨時決定、預測、承諾。例：It's cold. I **will close** the window.（好冷，我來關窗戶。）"
+      ]
+    },
+    {
+      "title": "be going to 的用法與句型",
+      "points": [
+        "句型：**am / is / are + going to + 原形動詞**，be 動詞要跟著主詞變。例：He **is going to** visit his aunt.（他打算去拜訪阿姨。）",
+        "否定句：be 動詞後加 not。例：We **aren't going to** watch TV tonight.（我們今晚不打算看電視。）",
+        "疑問句：be 動詞放句首。例：**Are** you **going to** buy a new bag?（你打算買新書包嗎？）簡答：Yes, I am. / No, I'm not.",
+        "be going to 常指事先已有的計畫，或根據眼前跡象的推測。例：Look at the dark clouds. It **is going to** rain.（看那些烏雲，要下雨了。）",
+        "常見錯誤：She will goes（錯）、He is going to goes（錯）、I am going visit（漏 to）。助動詞與 to 後面一律接**原形動詞**。"
+      ]
+    },
+    {
+      "title": "未來時間詞與時間、條件子句",
+      "points": [
+        "常見未來時間詞：tomorrow、next week／month／year、tonight、soon、in two days、in the future。例：We will leave **in two days**.（我們兩天後出發。）",
+        "if、when 等引導的**時間／條件子句**，即使表示未來，子句內也用**現在簡單式**，主要子句才用 will。例：If it **rains** tomorrow, we **will stay** home.（如果明天下雨，我們就待在家。）",
+        "常錯：If it will rain tomorrow, …（錯）→ If it **rains** tomorrow, …",
+        "現在進行式也能表示已經安排好的近期行程，常搭配未來時間詞。例：I **am meeting** Tom after school.（我放學後要和 Tom 碰面。）"
+      ]
+    },
+    {
+      "title": "will 與 be going to 的差別",
+      "points": [
+        "說話當下才決定：用 **will**。例：The phone is ringing. I'**ll get** it.（電話響了，我來接。）",
+        "事先已經計畫好：用 **be going to**。例：I'**m going to** study abroad next year.（我打算明年出國念書。）",
+        "兩者常可互換，會考若兩個都合理，題目會用句型錯誤來區分，所以先檢查**句型是否完整**（will 後沒有 to、be going to 的 be 不能漏）。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "will 句型",
+      "body": "主詞 + will + 原形動詞；否定 won't；疑問 Will + 主詞 + 原形？"
+    },
+    {
+      "name": "be going to 句型",
+      "body": "am/is/are + going to + 原形動詞；be 動詞跟主詞變"
+    },
+    {
+      "name": "will vs. be going to",
+      "body": "臨時決定、預測用 will；已有計畫、有跡象用 be going to"
+    },
+    {
+      "name": "if／when 子句",
+      "body": "表示未來也用現在簡單式，不放 will"
+    },
+    {
+      "name": "未來時間詞",
+      "body": "tomorrow, tonight, next week, soon, in two days"
+    },
+    {
+      "name": "常見錯誤",
+      "body": "will goes、will to go、is going go 全部是錯的"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-03-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "will 後接原形",
+      "q": "Tomorrow is Saturday. Amy _____ go to the library.",
+      "choices": [
+        "went",
+        "will",
+        "is",
+        "was"
+      ],
+      "answer": 1,
+      "explain": "句中有 Tomorrow，表示未來，will 後面接原形動詞 go。went 是過去式，與 Tomorrow 矛盾；is go 與 was go 都沒有正確的動詞形式，was 還是過去式。答案是 will",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-03-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "be going to 後接原形",
+      "q": "My brother is going to _____ a new bike next month.",
+      "choices": [
+        "buys",
+        "bought",
+        "buying",
+        "buy"
+      ],
+      "answer": 3,
+      "explain": "is going to 後面要接原形動詞，所以用 buy。buys 加了 s、bought 是過去式、buying 是動名詞，都不能直接放在 to 後面。例：She is going to buy a hat.（她打算買一頂帽子。）答案是 buy",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-03-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "will 疑問句簡答",
+      "q": "A: Will you come to my party tomorrow?\nB: Yes, _____.",
+      "choices": [
+        "I will",
+        "I do",
+        "I am",
+        "I did"
+      ],
+      "answer": 0,
+      "explain": "問句用 Will 開頭，簡答要用同一個助動詞 will 回答，所以是 Yes, I will. I do 是回答 Do 開頭的問句，I am 回答 Are 開頭的問句，I did 則是過去式，都不符合。答案是 I will",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-03-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "be going to 疑問句",
+      "q": "_____ you going to join the school trip next week?",
+      "choices": [
+        "Do",
+        "Will",
+        "Are",
+        "Is"
+      ],
+      "answer": 2,
+      "explain": "句中有 going to，表示 be going to 句型，主詞是 you，所以 be 動詞用 Are。Do 不能搭配 going to；Will you going to 同時用了兩個未來式，是錯的；Is 不能搭配 you。例：Are you going to stay home?（你打算待在家嗎？）答案是 Are",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-03-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "未來式句型辨正",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "She isn't going to come to the party.",
+        "She doesn't going to come to the party.",
+        "She won't to come to the party.",
+        "She isn't going come to the party."
+      ],
+      "answer": 0,
+      "explain": "be going to 的否定是 be 動詞後加 not，再接 going to 和原形動詞。doesn't going to 把一般動詞助動詞和 be going to 混用；won't to 的 will 後面不能加 to；isn't going come 漏了 to。答案是 She isn't going to come to the party.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-03-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "be going to 表計畫",
+      "q": "A: What are you going to do this summer?\nB: I _____ visit my cousins in Tainan. My mom has already bought the train tickets.",
+      "choices": [
+        "will to",
+        "going to",
+        "am going",
+        "am going to"
+      ],
+      "answer": 3,
+      "explain": "車票已經買好，是事先安排的計畫，用 be going to，主詞是 I，所以是 am going to visit。will to 的 will 後不能加 to；going to 前面少了 be 動詞；am going 少了 to。答案是 am going to",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-03-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "條件子句用現在式",
+      "q": "If it _____ tomorrow, we will stay at home.",
+      "choices": [
+        "will rain",
+        "rains",
+        "rained",
+        "raining"
+      ],
+      "answer": 1,
+      "explain": "if 引導的條件子句表示未來時，要用現在簡單式，主詞 it 是第三人稱單數，所以用 rains，主要子句才用 will。will rain 是常見的錯誤；rained 是過去式，時間不對；raining 不是完整的動詞形式。例：If you study hard, you will pass the test.（如果你用功，就會通過考試。）答案是 rains",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-03-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "未來式句型辨正",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "I will to meet Tom after school.",
+        "Will she goes to the zoo tomorrow?",
+        "My parents aren't going to buy a new car this year.",
+        "He is going to be a doctor when he will grow up."
+      ],
+      "answer": 2,
+      "explain": "My parents aren't going to buy... 的 be 動詞與主詞一致，going to 後接原形 buy，句型完全正確。will to 的 will 後面不能加 to；Will she goes 的助動詞後面要用原形 go；when 引導的時間子句要用現在式，不能寫 will grow up。答案是 My parents aren't going to buy a new car this year.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "114 年閱讀試題本第 10 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：進行式表近未來（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「未來式」",
+      "url": "https://www.junyiacademy.org/search?q=%E6%9C%AA%E4%BE%86%E5%BC%8F"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

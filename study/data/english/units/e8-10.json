@@ -1,0 +1,297 @@
+{
+  "id": "e8-10",
+  "subject": "english",
+  "grade": 8,
+  "order": 10,
+  "title": "閱讀理解：故事與敘事短文",
+  "codes": [
+    {
+      "code": "Ae-Ⅳ-6",
+      "text": "簡易故事的背景、人物、事件和結局"
+    },
+    {
+      "code": "Ae-Ⅳ-8",
+      "text": "簡易故事及短文的大意"
+    },
+    {
+      "code": "D-Ⅳ-2",
+      "text": "二至三項訊息的比較、歸類、排序"
+    }
+  ],
+  "intro": "這個單元練習讀簡短的故事與敘事文，學會抓人物、事件順序、因果、結局與猜字義。會考的篇章理解常問「為什麼會這樣」「接下來發生什麼事」與「故事最後怎麼了」。",
+  "sections": [
+    {
+      "title": "故事的基本元素",
+      "points": [
+        "故事通常有**人物**（who）、**背景**（when／where）、**事件**（what）與**結局**（how it ends）。先用這四個問題把文章看一遍。",
+        "人物的名字會用代名詞代替：he／she／they。看到代名詞要往前找指的是誰。例：Mia loved painting, but **she** never showed her pictures.（米亞喜歡畫畫，但她從來不給別人看。）",
+        "主旨題要看整個故事在講什麼，不要被某一句細節帶走。例：A girl learns to share her paintings.（一個女孩學會和別人分享她的畫。）"
+      ]
+    },
+    {
+      "title": "事件順序與時間線索",
+      "points": [
+        "順序詞：first（首先）、then（接著）、after that（在那之後）、later（後來）、finally（最後）、the next morning（隔天早上）。",
+        "排序題先在文章裡把事件依序標 1、2、3，再比對選項。例：He woke up late, **then** he missed the bus.（他睡過頭，接著錯過了公車。）",
+        "過去式動詞是敘事文的標誌：went、saw、heard、ran。注意同一件事不要和之後的事件混淆。"
+      ]
+    },
+    {
+      "title": "因果與人物感受",
+      "points": [
+        "原因與結果線索：because、so、so that、that's why。例：The alarm didn't ring, **so** he woke up late.（鬧鐘沒響，所以他睡過頭。）",
+        "人物感受從行為與用詞推論：cried（哭）→ sad；laughed（笑）→ happy；was too sad to eat（難過到吃不下）→ very sad。",
+        "**感受會變化**：afraid（害怕）→ relieved（鬆了一口氣）。例：It was only a rabbit, and Jack laughed.（原來只是隻兔子，傑克笑了。）"
+      ]
+    },
+    {
+      "title": "結局、推論與猜字義",
+      "points": [
+        "結局通常在最後一兩句。例：Anna ran to the house at once.（安娜立刻跑到那間房子。）可推知她要去找走失的小狗。",
+        "**推論題**的答案必須能從文中找到依據，不要加入文章沒說的內容。",
+        "**猜字義**：看前後句。She was too sad to eat, so she was very **upset**.（她難過到吃不下，所以很沮喪。）可猜出 upset 是難過。",
+        "陷阱：選項裡有文中的字，但時間、人物或原因被調換，要小心。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "故事四要素",
+      "body": "人物、背景、事件、結局"
+    },
+    {
+      "name": "順序詞",
+      "body": "first、then、after that、later、finally、the next morning"
+    },
+    {
+      "name": "因果線索",
+      "body": "because、so、that's why"
+    },
+    {
+      "name": "代名詞",
+      "body": "he／she／they 要找出指的是誰"
+    },
+    {
+      "name": "感受推論",
+      "body": "從行為與用詞判斷：cried→sad、laughed→happy"
+    },
+    {
+      "name": "結局題",
+      "body": "看最後一兩句，必要時用前文推論"
+    },
+    {
+      "name": "猜字義",
+      "body": "利用前後句、轉折詞與因果線索"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-10-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "故事細節",
+      "q": "Last summer, Jack went camping with his father. At night, they heard a strange sound outside the tent. Jack was afraid and wanted to go home. His father took a flashlight and went out. It was only a small rabbit looking for food. Jack laughed and fell asleep.\n（tent 帳篷、flashlight 手電筒）\n\nWhat made the strange sound?",
+      "choices": [
+        "A small rabbit",
+        "Jack's father",
+        "A big dog",
+        "A strong wind"
+      ],
+      "answer": 0,
+      "explain": "文中說 It was only a small rabbit looking for food，所以聲音是小兔子發出的。(Jack's father) 爸爸是拿手電筒出去查看的人；(A big dog) 與 (A strong wind) 文中都沒有提到。答案是 A small rabbit。",
+      "codes": [
+        "Ae-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "e8-10-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "人物感受",
+      "q": "Last summer, Jack went camping with his father. At night, they heard a strange sound outside the tent. Jack was afraid and wanted to go home. His father took a flashlight and went out. It was only a small rabbit looking for food. Jack laughed and fell asleep.\n（tent 帳篷、flashlight 手電筒）\n\nHow did Jack feel when he heard the sound?",
+      "choices": [
+        "Angry",
+        "Bored",
+        "Afraid",
+        "Proud"
+      ],
+      "answer": 2,
+      "explain": "文中說 Jack was afraid and wanted to go home，所以是害怕。(Angry) 沒有生氣的線索；(Bored) 半夜聽到怪聲不會無聊；(Proud) 文中沒有值得驕傲的事。答案是 Afraid。",
+      "codes": [
+        "Ae-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "e8-10-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "故事因果",
+      "q": "Mia loved painting, but she thought her pictures were not good enough, so she never showed them to anyone. One day, her teacher saw a painting of a blue bird on her desk. \"This is wonderful!\" the teacher said, and she put it on the classroom wall. Everyone liked it. Mia was surprised and happy. After that, she began to bring her paintings to school and share them with her friends.\n\nWhy did Mia never show her pictures to anyone?",
+      "choices": [
+        "She had no friends at school.",
+        "Her teacher told her not to.",
+        "She didn't have time to paint.",
+        "She thought they were not good enough."
+      ],
+      "answer": 3,
+      "explain": "文中第一句說 she thought her pictures were not good enough, so she never showed them，原因是她覺得畫得不夠好。(She had no friends at school.) 後面提到她把畫分享給朋友，所以不是沒朋友；(Her teacher told her not to.) 老師反而稱讚並貼出她的畫；(She didn't have time to paint.) 她很愛畫畫，與時間無關。答案是 She thought they were not good enough.",
+      "codes": [
+        "Ae-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "e8-10-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "故事因果",
+      "q": "Tom's alarm clock did not ring because the battery was dead. He woke up at 7:40 and missed the bus. He ran all the way to school and arrived ten minutes after the bell. His teacher was kind and let him in. That night, Tom bought a new battery.\n（battery 電池、bell 鐘聲）\n\nWhy did Tom wake up late?",
+      "choices": [
+        "He went to bed too late.",
+        "His alarm clock did not ring.",
+        "He was sick that morning.",
+        "His teacher called him."
+      ],
+      "answer": 1,
+      "explain": "文章第一句說鬧鐘沒響，因為電池沒電了，所以他睡過頭。(He went to bed too late.) 文中沒有提到他幾點睡；(He was sick that morning.) 沒有生病的線索；(His teacher called him.) 老師沒有打電話給他。答案是 His alarm clock did not ring.",
+      "codes": [
+        "Ae-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "e8-10-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "事件順序",
+      "q": "Tom's alarm clock did not ring because the battery was dead. He woke up at 7:40 and missed the bus. He ran all the way to school and arrived ten minutes after the bell. His teacher was kind and let him in. That night, Tom bought a new battery.\n（battery 電池、bell 鐘聲）\n\nWhich is the right order?",
+      "choices": [
+        "Tom ran to school, then he missed the bus, and later he bought a new battery.",
+        "Tom bought a new battery, then he missed the bus, and later he ran to school.",
+        "Tom missed the bus, then he ran to school, and later he bought a new battery.",
+        "Tom missed the bus, then he bought a new battery, and later he ran to school."
+      ],
+      "answer": 2,
+      "explain": "依文章：先錯過公車，接著跑去學校，晚上才買新電池。含 ran to school, then he missed 的一句把前兩件事顛倒；含 bought a new battery, then he missed 的一句把買電池放在最前面；最後一句把買電池放在跑去學校之前，也不對。答案是 Tom missed the bus, then he ran to school, and later he bought a new battery.",
+      "codes": [
+        "Ae-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "e8-10-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "故事結局",
+      "q": "Mia loved painting, but she thought her pictures were not good enough, so she never showed them to anyone. One day, her teacher saw a painting of a blue bird on her desk. \"This is wonderful!\" the teacher said, and she put it on the classroom wall. Everyone liked it. Mia was surprised and happy. After that, she began to bring her paintings to school and share them with her friends.\n\nWhat can we learn about Mia at the end of the story?",
+      "choices": [
+        "She became brave enough to share her paintings.",
+        "She stopped painting.",
+        "She was angry with her teacher.",
+        "She wanted to move to another school."
+      ],
+      "answer": 0,
+      "explain": "最後一句說她開始把畫帶到學校和朋友分享，表示變得敢於分享。(She stopped painting.) 她後來反而更常拿畫出來；(She was angry with her teacher.) 她是驚喜開心，不是生氣；(She wanted to move to another school.) 文中沒有這樣的線索。答案是 She became brave enough to share her paintings.",
+      "codes": [
+        "Ae-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "e8-10-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "作者目的與因果",
+      "q": "Anna's puppy, Coco, ran out of the gate one afternoon and did not come back. Anna looked for it in the park, at the school and along the river, but she could not find it. That night she was too sad to eat. The next morning she put up notes with Coco's picture on the street lights. In the evening, an old woman called and said, \"I think your dog is sleeping in my garden.\" Anna ran to the house at once.\n\nWhy did Anna put up notes with Coco's picture?",
+      "choices": [
+        "She wanted to sell Coco.",
+        "She wanted to say goodbye to Coco.",
+        "She wanted to find a new dog.",
+        "She wanted people to help her find Coco."
+      ],
+      "answer": 3,
+      "explain": "Coco 走丟了，Anna 找不到，所以貼上有照片的紙條，希望別人看到後能幫忙找。(She wanted to sell Coco.) 她很愛小狗，不會想賣掉；(She wanted to say goodbye to Coco.) 她是要找回來，不是道別；(She wanted to find a new dog.) 她想找的是 Coco，不是新的狗。答案是 She wanted people to help her find Coco.",
+      "codes": [
+        "Ae-Ⅳ-6"
+      ]
+    },
+    {
+      "id": "e8-10-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "故事結局",
+      "q": "Anna's puppy, Coco, ran out of the gate one afternoon and did not come back. Anna looked for it in the park, at the school and along the river, but she could not find it. That night she was too sad to eat. The next morning she put up notes with Coco's picture on the street lights. In the evening, an old woman called and said, \"I think your dog is sleeping in my garden.\" Anna ran to the house at once.\n\nHow did the story probably end?",
+      "choices": [
+        "Anna never found Coco.",
+        "Anna found Coco at the old woman's house.",
+        "The old woman kept Coco.",
+        "Coco ran away again."
+      ],
+      "answer": 1,
+      "explain": "老太太說狗在她的花園睡覺，Anna 馬上跑去那間房子，可推知她找回了 Coco。(Anna never found Coco.) 與老太太打來的電話矛盾；(The old woman kept Coco.) 老太太是主動通知，沒有要留下的意思；(Coco ran away again.) 文中沒有任何線索。答案是 Anna found Coco at the old woman's house.",
+      "codes": [
+        "Ae-Ⅳ-6"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年閱讀試題本第 22 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：漫畫短文：人物特質（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年閱讀試題本第 27 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：軼事：因果（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 20 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：短文：事件（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 21 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：短文：因果（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 22 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：對話推論（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 30 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：漫畫：事件細節（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 22 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：故事：原因（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 23 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：故事：因果（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 28 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：寓言：推論（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 29 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：寓言：細節（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「英文閱讀理解」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%8B%B1%E6%96%87%E9%96%B1%E8%AE%80%E7%90%86%E8%A7%A3"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

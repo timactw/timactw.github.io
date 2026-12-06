@@ -1,0 +1,244 @@
+{
+  "id": "e7-03",
+  "subject": "english",
+  "grade": 7,
+  "order": 3,
+  "title": "Be 動詞與一般動詞（現在簡單式）",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：句子分類：以 be 動詞與普通動詞為主的直述句、Yes/No 問句與答句；助動詞 do/does；普通動詞第三人稱單數）"
+    }
+  ],
+  "intro": "現在簡單式用來講習慣、事實與一般狀態，be 動詞（am／is／are）和一般動詞要分開用。會考重點是三單 -s／-es、do／does 的否定與疑問，以及簡答的說法。",
+  "sections": [
+    {
+      "title": "Be 動詞：am、is、are",
+      "points": [
+        "I 用 **am**；he, she, it 與單數名詞用 **is**；you, we, they 與複數名詞用 **are**。例：My sister **is** a nurse.（我姊姊是護士。）",
+        "否定句在 be 動詞後加 not：is not＝isn't，are not＝aren't，am not 沒有縮寫。例：They **aren't** at home.（他們不在家。）",
+        "疑問句把 be 動詞移到句首：Are you a student?（你是學生嗎？）簡答：Yes, I am. / No, I'm not.",
+        "be 動詞和一般動詞不能同句並用：I **am like** pizza（錯）→ I like pizza。"
+      ]
+    },
+    {
+      "title": "一般動詞與第三人稱單數",
+      "points": [
+        "主詞是 he, she, it 或單數名詞時，動詞要加 -s 或 -es。例：Tom **plays** baseball.（湯姆打棒球。）",
+        "字尾是 s, x, sh, ch, o 加 -es：watch → watches, go → goes, do → does。例：She **watches** TV after dinner.（她晚餐後看電視。）",
+        "子音加 y 去 y 加 -ies：study → studies；母音加 y 直接加 -s：play → plays。例：Mary **studies** English every day.（瑪麗每天讀英文。）",
+        "have 的三單是 **has**。例：He **has** a new bike.（他有一台新腳踏車。）",
+        "I, you, we, they 和複數名詞，動詞維持原形。例：My parents **work** in Taipei.（我父母在台北工作。）"
+      ]
+    },
+    {
+      "title": "一般動詞的否定句與疑問句",
+      "points": [
+        "否定句：do／does + not + **原形動詞**。主詞是三單用 doesn't，其他用 don't。例：My mother **doesn't drink** coffee.（我媽媽不喝咖啡。）",
+        "疑問句：Do／Does 放句首，主詞後面接原形動詞。例：**Does** he **like** soccer?（他喜歡足球嗎？）",
+        "Does 或 doesn't 出現後，動詞一律回到原形，不再加 -s：Does she **likes** ...（錯）→ Does she **like** ...。",
+        "簡答用 do／does 回答，不重複動詞：Yes, he **does**. / No, he **doesn't**.（是的，他會。／不，他不會。）"
+      ]
+    },
+    {
+      "title": "現在簡單式的使用時機",
+      "points": [
+        "表示習慣，常配 always, usually, often, sometimes, never, every day。例：I **usually** get up at six.（我通常六點起床。）",
+        "頻率副詞放在 be 動詞後、一般動詞前。例：He **is often** late. / He **often** walks to school.（他常常遲到。／他常走路上學。）",
+        "表示事實或真理。例：The sun **rises** in the east.（太陽從東方升起。）",
+        "問句用 Do／Does 起頭時，不能再加 be 動詞：**Are** you like it?（錯）→ **Do** you like it?"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "be 動詞",
+      "body": "I am；he／she／it／單數名詞 is；you／we／they／複數名詞 are"
+    },
+    {
+      "name": "三單變化",
+      "body": "一般加 -s；s, x, sh, ch, o 加 -es；子音加 y 變 -ies；have → has"
+    },
+    {
+      "name": "do 與 does",
+      "body": "主詞是三單用 does／doesn't，其他用 do／don't；後面接原形動詞"
+    },
+    {
+      "name": "疑問句",
+      "body": "be 動詞移到句首；一般動詞借 Do／Does 放句首"
+    },
+    {
+      "name": "簡答",
+      "body": "Yes, he does. / No, he doesn't.；Yes, I am. / No, I'm not."
+    },
+    {
+      "name": "頻率副詞",
+      "body": "always, usually, often, sometimes, never；放在 be 動詞後、一般動詞前"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-03-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "be 動詞",
+      "q": "My sister _____ a nurse.",
+      "choices": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 0,
+      "explain": "主詞 My sister 是第三人稱單數，be 動詞用 is。are 搭配 you 或複數；am 只搭配 I；be 是原形，不能直接當動詞放在主詞後面。答案是 is",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-03-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "三單動詞",
+      "q": "Tom _____ to school by bus every day.",
+      "choices": [
+        "go",
+        "going",
+        "goes",
+        "is go"
+      ],
+      "answer": 2,
+      "explain": "every day 表示習慣，主詞 Tom 是第三人稱單數，go 要加 -es 變 goes。go 是原形，不適合搭配單數主詞；going 缺少 be 動詞；is go 同時用 be 動詞和一般動詞，文法錯誤。答案是 goes",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-03-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "do 與 does",
+      "q": "_____ you like pizza?",
+      "choices": [
+        "Does",
+        "Are",
+        "Is",
+        "Do"
+      ],
+      "answer": 3,
+      "explain": "like 是一般動詞，主詞是 you，疑問句借助 Do。Does 只能搭配第三人稱單數；Are 與 Is 是 be 動詞，不能和 like 同句使用。答案是 Do",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-03-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "否定句",
+      "q": "My mother doesn't _____ coffee.",
+      "choices": [
+        "drinks",
+        "drink",
+        "drinking",
+        "drinked"
+      ],
+      "answer": 1,
+      "explain": "doesn't 後面要接原形動詞，所以用 drink。drinks 加了 -s，與 doesn't 重複；drinking 是動名詞；drinked 不存在，過去式是 drank，而且這裡也不是過去式。答案是 drink",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-03-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "三單動詞",
+      "q": "Mary _____ English every day.",
+      "choices": [
+        "study",
+        "studys",
+        "studies",
+        "studying"
+      ],
+      "answer": 2,
+      "explain": "every day 是現在簡單式，主詞 Mary 是第三人稱單數，study 子音加 y 要去 y 加 -ies，變 studies。study 是原形；studys 是拼法錯誤；studying 缺少 be 動詞。答案是 studies",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-03-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "簡答",
+      "q": "A: Does your brother play the piano?\nB: Yes, _____. He plays it every evening.",
+      "choices": [
+        "he does",
+        "he is",
+        "he do",
+        "they do"
+      ],
+      "answer": 0,
+      "explain": "問句用 Does 開頭，簡答也要用 does，主詞是 he。he is 用了 be 動詞，與問句不一致；he do 的 do 要配 does；they do 的主詞與問句中的 your brother 不符。答案是 he does",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-03-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "句子判斷",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "Does Jack likes soccer?",
+        "My parents is at home now.",
+        "She doesn't has a pet.",
+        "Are your friends from Canada?"
+      ],
+      "answer": 3,
+      "explain": "Are your friends from Canada? 主詞 friends 是複數，be 動詞用 are，正確。Does Jack likes 中 Does 後面動詞要回到原形 like；My parents is 的 is 要改成 are；She doesn't has 中 doesn't 後面要用原形 have。答案是 Are your friends from Canada?",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-03-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "be 動詞疑問句",
+      "q": "A: Why _____ Tina so happy today?\nB: Because she gets a new bike.",
+      "choices": [
+        "does",
+        "is",
+        "are",
+        "do"
+      ],
+      "answer": 1,
+      "explain": "so happy 是形容詞，前面要用 be 動詞，主詞 Tina 是單數，所以用 is。does 與 do 是助動詞，後面要接原形動詞，不能直接接形容詞；are 與單數主詞不一致。答案是 is",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "113 年閱讀試題本第 7 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：so＋助動詞＋主詞（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「be動詞與一般動詞」",
+      "url": "https://www.junyiacademy.org/search?q=be%E5%8B%95%E8%A9%9E%E8%88%87%E4%B8%80%E8%88%AC%E5%8B%95%E8%A9%9E"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

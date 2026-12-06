@@ -1,0 +1,242 @@
+{
+  "id": "e8-04",
+  "subject": "english",
+  "grade": 8,
+  "order": 4,
+  "title": "助動詞與情態動詞",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：助動詞 have to、情態助動詞 should；can/could/may/must/would like to 等常見情態用法）"
+    }
+  ],
+  "intro": "情態動詞（can、could、may、must、should 等）加上 have to，用來表達能力、許可、義務、建議與禮貌請求。會考重點是後面一律接原形動詞，以及 must not 與 don't have to 的意思差別、各種請求句的禮貌程度。",
+  "sections": [
+    {
+      "title": "情態動詞的共同規則",
+      "points": [
+        "情態動詞後面一律接**原形動詞**，主詞是第三人稱單數也不加 s。例：She **can swim**.（她會游泳。）錯誤：She cans swim / She can swims。",
+        "否定在情態動詞後面加 not：cannot（can't）、may not、must not（mustn't）、should not（shouldn't）。例：You **shouldn't** run in the hall.（你不該在走廊跑步。）",
+        "疑問句把情態動詞移到句首。例：**Can** he play the piano?（他會彈鋼琴嗎？）",
+        "一個動詞前不能同時放兩個情態動詞，也不能在情態動詞後加 to。錯誤：He must to go（錯）。"
+      ]
+    },
+    {
+      "title": "can、could、may：能力、許可與請求",
+      "points": [
+        "**can** 表能力或許可。例：I **can** speak a little French.（我會說一點法語。）",
+        "**could** 是 can 的過去式，也能讓請求更禮貌。例：**Could** you help me with this box?（你可以幫我搬這個箱子嗎？）",
+        "**may** 表示許可或請求，語氣正式有禮，主詞常是 I／we。例：**May** I come in?（我可以進來嗎？）",
+        "請求回應：Sure. / Of course. / Sorry, you can't.（好啊。／當然。／抱歉，不行。）",
+        "**Would you like to…?** 用來有禮貌地邀請或提議，後面接 to + 原形。例：**Would you like to** have some tea?（你想喝點茶嗎？）"
+      ]
+    },
+    {
+      "title": "must、have to、should：義務與建議",
+      "points": [
+        "**must** 表示說話者認為必須，也可推測「一定」。例：You **must** wear a helmet.（你必須戴安全帽。）",
+        "**have to** 表示客觀上必須，主詞是第三人稱單數用 **has to**，過去用 **had to**。例：She **has to** get up at six.（她必須六點起床。）",
+        "**should** 表示建議，語氣比 must 輕。例：You **should** drink more water.（你應該多喝水。）",
+        "have to 的否定與疑問要借助 do：He **doesn't have to** come.（他不必來。）**Does** he **have to** come?（他必須來嗎？）不能寫 He hasn't to come。"
+      ]
+    },
+    {
+      "title": "must not 與 don't have to 的差別",
+      "points": [
+        "**must not (mustn't)**：絕對**禁止**。例：You **mustn't** touch the hot stove.（你不可以碰熱爐子。）",
+        "**don't / doesn't have to**：**不必**，做也可以。例：You **don't have to** buy a ticket. It's free.（你不必買票，是免費的。）",
+        "這組是會考常見的語意陷阱：看句意是「禁止」還是「不必要」。",
+        "過去式的必須用 had to，否定用 didn't have to。例：We **had to** wait for an hour.（我們得等一個小時。）"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "情態動詞後",
+      "body": "一律接原形動詞，不加 s、不加 to"
+    },
+    {
+      "name": "can／could／may",
+      "body": "能力或許可；could、may 讓請求更禮貌"
+    },
+    {
+      "name": "must／have to／should",
+      "body": "必須（主觀）／必須（客觀）／應該（建議）"
+    },
+    {
+      "name": "must not",
+      "body": "禁止，不可以"
+    },
+    {
+      "name": "don't have to",
+      "body": "不必，沒有必要（不等於禁止）"
+    },
+    {
+      "name": "Would you like to…?",
+      "body": "禮貌邀請，後接 to + 原形動詞"
+    },
+    {
+      "name": "has to／had to",
+      "body": "第三人稱單數用 has to，過去式用 had to"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-04-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "can 表能力",
+      "q": "Tom _____ swim very fast. He is on the school swimming team.",
+      "choices": [
+        "cans",
+        "is",
+        "can",
+        "to"
+      ],
+      "answer": 2,
+      "explain": "情態動詞 can 表示能力，後面接原形動詞 swim，意思是「會游得很快」。cans 是錯誤形式，情態動詞不加 s；is swim 沒有正確動詞形式；to swim 的 to 不能放在這裡。答案是 can",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-04-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "must 表必須",
+      "q": "You _____ be quiet in the library. It is a rule.",
+      "choices": [
+        "must",
+        "must to",
+        "are",
+        "do"
+      ],
+      "answer": 0,
+      "explain": "圖書館有規定，表示「必須」安靜，用 must 加原形動詞 be。must to 的情態動詞後不能加 to；are be 與 do be 都沒有正確的動詞組合。答案是 must",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-04-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "has to 的主詞變化",
+      "q": "Amy _____ help her mother cook dinner every evening.",
+      "choices": [
+        "have to",
+        "must to",
+        "haves to",
+        "has to"
+      ],
+      "answer": 3,
+      "explain": "主詞 Amy 是第三人稱單數，have to 要改成 has to，後面接原形 help。have to 是複數或 I、you 才用；must to 的 must 後不能加 to；haves to 沒有這種寫法。答案是 has to",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-04-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "may 表禮貌請求",
+      "q": "Excuse me, _____ I borrow your pen?",
+      "choices": [
+        "Will",
+        "May",
+        "Do",
+        "Are"
+      ],
+      "answer": 1,
+      "explain": "請求對方許可時，用 May I...? 最有禮貌。Will I borrow 把未來式的意思套錯了，不是在請求許可；Do I borrow 與 Are I borrow 的助動詞用法都不對。例：May I sit here?（我可以坐這裡嗎？）答案是 May",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-04-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "should 表建議",
+      "q": "You _____ eat so much candy. It is bad for your teeth.",
+      "choices": [
+        "don't have to",
+        "can",
+        "may",
+        "shouldn't"
+      ],
+      "answer": 3,
+      "explain": "後半句說吃糖對牙齒不好，所以是勸對方「不應該」吃太多，用 shouldn't。don't have to 表示不必，語意與牙齒不好不合；can 與 may 表示可以吃，與後半句矛盾。答案是 shouldn't",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-04-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "don't have to",
+      "q": "Tomorrow is Sunday, so you _____ get up early. You can sleep in.",
+      "choices": [
+        "don't have to",
+        "mustn't",
+        "can't",
+        "shouldn't"
+      ],
+      "answer": 0,
+      "explain": "後面說可以睡晚一點，表示明天不需要早起，用 don't have to（不必）。mustn't 是禁止早起，與句意不合；can't 是不能早起，也不通；shouldn't 是不應該早起，無法接 You can sleep in 的語氣。答案是 don't have to",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-04-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "Could 表禮貌請求",
+      "q": "_____ you please turn down the music? I am studying.",
+      "choices": [
+        "Must",
+        "May",
+        "Could",
+        "Should"
+      ],
+      "answer": 2,
+      "explain": "請求對方做某事，用 Could you please...? 語氣禮貌。May 的主詞通常是 I 或 we，用來請求自己的許可，May you 不是正確的請求句；Must you 是在責備或質疑對方；Should you 無法表達禮貌請求。答案是 Could",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-04-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "情態動詞句型辨正",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "She doesn't can speak French.",
+        "We have to wear a helmet when we ride a motorcycle.",
+        "He must to go home now.",
+        "Did you had to clean the room yesterday?"
+      ],
+      "answer": 1,
+      "explain": "We have to wear... 的 have to 後面接原形 wear，主詞 we 用 have，句型完全正確。doesn't can 把兩個助動詞連用，應改成 can't；must to 的 must 後不能加 to；Did you had to 的 did 後面要接原形 have，不能用 had。答案是 We have to wear a helmet when we ride a motorcycle.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「助動詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%8A%A9%E5%8B%95%E8%A9%9E"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

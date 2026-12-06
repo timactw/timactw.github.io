@@ -1,0 +1,254 @@
+{
+  "id": "e8-05",
+  "subject": "english",
+  "grade": 8,
+  "order": 5,
+  "title": "形容詞的比較級與最高級",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：形容詞的比較級與最高級；副詞的比較）"
+    }
+  ],
+  "intro": "比較級用來比較兩者，最高級用來在三者以上中選出第一名，另有 as...as 表示一樣。會考常考規則與不規則變化、than 與 the 的搭配、倍數表達法，以及 more 與 -er 重複使用等常見錯誤。",
+  "sections": [
+    {
+      "title": "規則變化",
+      "points": [
+        "一音節的形容詞或副詞：加 **-er／-est**。例：tall → taller → tallest；fast → faster → fastest。",
+        "字尾是 e：只加 -r／-st。例：nice → nicer → nicest。",
+        "字尾是「子音 + y」：y 改 i 再加 -er／-est。例：heavy → heavier → heaviest。",
+        "短母音 + 單子音結尾：重複字尾再加。例：big → bigger → biggest；hot → hotter → hottest。",
+        "兩個音節以上的形容詞：前面加 **more／most**。例：beautiful → more beautiful → most beautiful。",
+        "常錯：more taller、most biggest（兩種方式不能同時用）；expensiver（多音節不能加 -er）。"
+      ]
+    },
+    {
+      "title": "不規則變化",
+      "points": [
+        "**good／well → better → best**。例：This cake is **better** than that one.（這塊蛋糕比那塊好吃。）",
+        "**bad／badly → worse → worst**。例：His cold is **worse** today.（他今天感冒更嚴重了。）",
+        "**many／much → more → most**；**little → less → least**。例：I have **more** books than you.（我的書比你多。）",
+        "**far → farther／further → farthest／furthest**。例：Tainan is **farther** than Taichung.（台南比台中遠。）"
+      ]
+    },
+    {
+      "title": "比較級與最高級句型",
+      "points": [
+        "比較級：A + be + 比較級 + **than** + B。例：Tom is **taller than** Jack.（Tom 比 Jack 高。）than 不要寫成 then。",
+        "最高級：A + be + **the** + 最高級 + **in／of** 範圍。in 後面接單數地方或團體，of 後面接數字或複數。例：She is **the youngest in** her family.（她是家裡最小的。）He is **the tallest of** the three boys.（他是三個男孩中最高的。）",
+        "比較範圍中的**其他**同類：用 any other + 單數名詞。例：Amy is taller than **any other girl** in her class.（Amy 比班上其他任何女生都高。）",
+        "最高級前面一般要加 **the**；副詞的最高級可省略 the。例：Tom runs (the) fastest in our class.（Tom 是班上跑最快的。）"
+      ]
+    },
+    {
+      "title": "as...as 與倍數",
+      "points": [
+        "一樣：**as + 原級 + as**。例：My bag is **as heavy as** yours.（我的書包和你的一樣重。）中間必須是**原級**，不能放 taller 或 the tallest。",
+        "不如：not as／so + 原級 + as。例：This room isn't **as big as** that one.（這房間沒有那間大。）",
+        "倍數：**twice／three times + as + 原級 + as**。例：This box is **twice as heavy as** that one.（這個箱子是那個的兩倍重。）",
+        "**the + 比較級..., the + 比較級...**：越...就越...；比較級 and 比較級：愈來愈。例：**The more** you read, **the better** you write.（你讀得越多，寫得越好。）"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "規則變化",
+      "body": "一音節加 -er/-est；子音+y 改 i；多音節用 more/most"
+    },
+    {
+      "name": "不規則變化",
+      "body": "good/well → better → best；bad → worse → worst；many/much → more → most"
+    },
+    {
+      "name": "比較級句型",
+      "body": "A + be + 比較級 + than + B"
+    },
+    {
+      "name": "最高級句型",
+      "body": "the + 最高級 + in（地方團體）／of（數字複數）"
+    },
+    {
+      "name": "as...as",
+      "body": "中間放原級；否定 not as...as"
+    },
+    {
+      "name": "倍數",
+      "body": "twice／three times + as + 原級 + as"
+    },
+    {
+      "name": "any other",
+      "body": "比較級 + than any other + 單數名詞"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-05-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "比較級規則變化",
+      "q": "My bag is _____ than yours.",
+      "choices": [
+        "heavy",
+        "heavier",
+        "heaviest",
+        "more heavy"
+      ],
+      "answer": 1,
+      "explain": "句中有 than，要用比較級。heavy 字尾是子音加 y，變比較級要把 y 改 i 再加 er，變成 heavier。heavy 是原級；heaviest 是最高級；more heavy 把兩音節以內的字用 more 是錯誤用法。答案是 heavier",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-05-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "最高級規則變化",
+      "q": "Mount Jade is the _____ mountain in Taiwan.",
+      "choices": [
+        "high",
+        "higher",
+        "more high",
+        "highest"
+      ],
+      "answer": 3,
+      "explain": "前面有 the，後面有 in Taiwan 的範圍，是最高級句型，所以用 highest。high 是原級；higher 是比較級；more high 是錯誤用法。例：She is the tallest girl in my class.（她是班上最高的女生。）答案是 highest",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-05-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "as...as 原級",
+      "q": "Amy is as _____ as her sister.",
+      "choices": [
+        "tall",
+        "taller",
+        "tallest",
+        "the tallest"
+      ],
+      "answer": 0,
+      "explain": "as...as 的中間要放形容詞或副詞的原級，表示兩者一樣，所以是 as tall as。taller 與 tallest 都是比較級、最高級，不能放在 as...as 中間；the tallest 也是錯的。答案是 tall",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-05-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "better 不規則變化",
+      "q": "This movie is _____ than that one.",
+      "choices": [
+        "more good",
+        "gooder",
+        "better",
+        "best"
+      ],
+      "answer": 2,
+      "explain": "good 的比較級是不規則變化 better，than 前面要用比較級。more good 與 gooder 都是錯誤的變化方式；best 是最高級，不能搭配 than。例：Today is better than yesterday.（今天比昨天好。）答案是 better",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-05-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "比較級句型辨正",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "My new phone is more expensive than my old one.",
+        "My new phone is expensiver than my old one.",
+        "My new phone is more expensive then my old one.",
+        "My new phone is the more expensive than my old one."
+      ],
+      "answer": 0,
+      "explain": "expensive 是多音節形容詞，比較級用 more expensive，比較對象前用 than，句型正確。expensiver 是多音節字加 er 的錯誤；then 表示「然後」，不能代替 than；the more expensive 在這裡多了 the，不能搭配 than。答案是 My new phone is more expensive than my old one.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-05-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "最高級與範圍",
+      "q": "Sam is the _____ of the three boys.",
+      "choices": [
+        "taller",
+        "more tall",
+        "tall",
+        "tallest"
+      ],
+      "answer": 3,
+      "explain": "of the three boys 是三個人當中比較，要用最高級 tallest，前面有 the。taller 是比較級，用於兩者比較；more tall 是錯誤用法；tall 是原級，不能放在 the 後面做比較。答案是 tallest",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-05-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "倍數表達",
+      "q": "This notebook is twice as _____ as that one. It costs 60 dollars, and that one costs 30 dollars.",
+      "choices": [
+        "cheaper",
+        "expensive",
+        "more expensive",
+        "the most expensive"
+      ],
+      "answer": 1,
+      "explain": "倍數句型是 twice as + 原級 + as，中間要放原級，所以填 expensive。這本 60 元是 30 元的兩倍，所以不能放 cheaper；more expensive 與 the most expensive 不是原級，放在 as...as 中間是錯的。答案是 expensive",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-05-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "any other 句型",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "Jack is taller than any other boys in his class.",
+        "Jack is the tallest than all the boys in his class.",
+        "Jack is taller than any other boy in his class.",
+        "Jack is more tall than any other boy in his class."
+      ],
+      "answer": 2,
+      "explain": "any other 後面要接單數名詞，所以是 any other boy，比較級 taller 與 than 搭配正確。any other boys 的 boys 是複數；the tallest 不能搭配 than；more tall 是錯誤的比較級。答案是 Jack is taller than any other boy in his class.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "113 年閱讀試題本第 10 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：as…as 比較（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 18 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：最高級（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「比較級與最高級」",
+      "url": "https://www.junyiacademy.org/search?q=%E6%AF%94%E8%BC%83%E7%B4%9A%E8%88%87%E6%9C%80%E9%AB%98%E7%B4%9A"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

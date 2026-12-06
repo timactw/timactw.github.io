@@ -1,0 +1,266 @@
+{
+  "id": "e8-02",
+  "subject": "english",
+  "grade": 8,
+  "order": 2,
+  "title": "過去進行式與時間子句",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：be 動詞的過去進行式；時間子句 before/when/after）"
+    }
+  ],
+  "intro": "過去進行式說明「過去某個時間點正在進行的動作」，常和 when、while 搭配，也常和過去簡單式一起出現。會考常考 was／were ＋ V-ing 的形式、when 與 while 的差別，以及 before／after 子句的時態。",
+  "sections": [
+    {
+      "title": "過去進行式的形式",
+      "points": [
+        "形式：**was／were ＋ 動詞-ing**。I、he、she、it 用 **was**，you、we、they 用 **were**。Tom **was reading** a book.（湯姆當時正在看書。）",
+        "否定：was／were ＋ **not**。They **weren't playing** outside.（他們當時沒在外面玩。）",
+        "疑問：Was／Were 放句首。**Were** you **sleeping** at ten?（你十點時在睡覺嗎？）Yes, I **was**.",
+        "過去進行式常搭配**明確的過去時間點**：at 8 p.m. last night（昨晚八點）、at that time（那時）。"
+      ]
+    },
+    {
+      "title": "動詞-ing 與不能用進行式的字",
+      "points": [
+        "一般動詞加 -ing：watch → watching；字尾 e 去 e：make → making；短母音＋單子音重複字尾：run → running、swim → swimming。",
+        "**know、like、want、have（擁有）** 等表示狀態的字，通常不用進行式。✗ I was knowing the answer. ✓ I knew the answer.（我知道答案。）",
+        "**hear、see** 在表示聽到或看到時也多用過去簡單式：We **heard** the phone ring.（我們聽到電話響。）",
+        "**not 的位置**：was **not** watching，不要寫成 not was watching。"
+      ]
+    },
+    {
+      "title": "when 與 while",
+      "points": [
+        "**while ＋ 過去進行式**：表示一個動作持續進行。**While** I **was cooking**, my brother **was watching** TV.（我在煮飯時，弟弟在看電視。）",
+        "**when ＋ 過去簡單式**：表示短暫發生的動作。Jack was washing the car **when** it **started** to rain.（傑克正在洗車時開始下雨。）",
+        "正在進行的動作用**過去進行式**，突然打斷它的短動作用**過去簡單式**。",
+        "兩個動作同時進行，兩邊都用過去進行式：Mom **was cooking** while Dad **was washing** the dishes.（媽媽在煮飯，爸爸在洗碗。）"
+      ]
+    },
+    {
+      "title": "before 與 after 子句",
+      "points": [
+        "**before**（在……之前）、**after**（在……之後）引導時間子句，兩個動作都已發生時，通常**都用過去簡單式**。**After** Amy **finished** her homework, she **played** games.（艾咪寫完功課後玩遊戲。）",
+        "時間子句放句首要加**逗號**，放句尾不用。Tom ate breakfast **before** he went to school.（湯姆在上學前吃了早餐。）",
+        "**when** 子句也可以放句首：**When** Mom came home, I was finishing my homework.（媽媽回到家時，我正在寫功課。）",
+        "時間子句**不加 will、不再加助動詞**，動詞與主要子句保持時態一致。"
+      ]
+    },
+    {
+      "title": "過去簡單式與進行式的搭配判斷",
+      "points": [
+        "判斷方法：想「那時」這個動作是**持續中**還是**一次發生**。持續中用進行式，一次發生用簡單式。",
+        "I **was walking** home when I **saw** an old friend.（我走路回家時，看到一位老朋友。）",
+        "不要一句話裡出現兩個都是進行式又語意衝突的說法。✗ I was walking home when it was starting to rain.",
+        "問句：What **were** you **doing** at 8 p.m.?（你晚上八點在做什麼？）回答用 I **was** ＋ V-ing。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "過去進行式",
+      "body": "was/were ＋ V-ing：I/he/she/it was；you/we/they were"
+    },
+    {
+      "name": "when 子句",
+      "body": "when ＋ 過去簡單式（短暫動作打斷）"
+    },
+    {
+      "name": "while 子句",
+      "body": "while ＋ 過去進行式（持續進行的動作）"
+    },
+    {
+      "name": "before / after",
+      "body": "兩個過去動作都用過去簡單式"
+    },
+    {
+      "name": "狀態動詞",
+      "body": "know、like、want 通常不用進行式"
+    },
+    {
+      "name": "V-ing 拼法",
+      "body": "make→making、run→running、swim→swimming"
+    },
+    {
+      "name": "問句",
+      "body": "What were you doing at…?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-02-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "過去進行式形式",
+      "q": "Tom _____ a book when I called him last night.",
+      "choices": [
+        "is reading",
+        "reads",
+        "was reading",
+        "were reading"
+      ],
+      "answer": 2,
+      "explain": "when I called him last night 說明那個時間點，湯姆正在看書，用過去進行式 was reading。(is reading) 與 (reads) 是現在式；(were reading) 主詞 Tom 是單數，不能用 were。答案是 was reading。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-02-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "過去進行式形式",
+      "q": "The children _____ in the park at four o'clock yesterday.",
+      "choices": [
+        "were playing",
+        "was playing",
+        "is playing",
+        "plays"
+      ],
+      "answer": 0,
+      "explain": "at four o'clock yesterday 是過去的時間點，主詞 The children 是複數，用 were playing。(was playing) 與複數主詞不合；(is playing) 與 (plays) 是現在式。答案是 were playing。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-02-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "when 子句",
+      "q": "Jack was washing his car _____ it started to rain.",
+      "choices": [
+        "because",
+        "if",
+        "so",
+        "when"
+      ],
+      "answer": 3,
+      "explain": "洗車的過程中，突然開始下雨，用 when 連接兩個動作。(because) 表示原因，下雨不是洗車的原因；(if) 表示假設，語意不合；(so) 表示結果，前後句沒有這種關係。答案是 when。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-02-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "while 子句",
+      "q": "My mother _____ dinner while my father was watching TV.",
+      "choices": [
+        "cooks",
+        "was cooking",
+        "cook",
+        "was cook"
+      ],
+      "answer": 1,
+      "explain": "while 後面是 was watching，表示過去同時進行的兩個動作，所以前面也用過去進行式 was cooking。(cooks) 是現在式；(cook) 原形不能直接當動詞；(was cook) 形式錯，進行式要用 -ing。答案是 was cooking。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-02-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "when 與進行式",
+      "q": "When Mom came home, I _____ my homework.",
+      "choices": [
+        "finish",
+        "am finishing",
+        "was finishing",
+        "finishes"
+      ],
+      "answer": 2,
+      "explain": "Mom came home 是過去的一刻，那時「我正在寫功課」，用過去進行式 was finishing。(finish) 與 (finishes) 是現在式；(am finishing) 是現在進行式，與過去時間不合。答案是 was finishing。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-02-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "after 子句",
+      "q": "After Amy _____ her homework, she played games.",
+      "choices": [
+        "finished",
+        "finishes",
+        "finish",
+        "finishing"
+      ],
+      "answer": 0,
+      "explain": "主要子句用過去式 played，after 子句也要用過去簡單式 finished。(finishes) 是現在式；(finish) 是原形；(finishing) 不是完整的動詞形態。答案是 finished。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-02-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "過去簡單與進行式搭配",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "I was walking home when it was starting to rain.",
+        "I was walking home when it started to rain.",
+        "I walking home when it started to rain.",
+        "I walked home when it start to rain."
+      ],
+      "answer": 1,
+      "explain": "走路是持續中的動作，用過去進行式；下雨是突然發生的短動作，用 when 加過去簡單式 started。(when it was starting) 把短動作寫成進行式不自然；(I walking) 少了 was；(it start) 時態錯誤，應為 started。答案是 I was walking home when it started to rain.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-02-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "過去進行式對話",
+      "q": "A: What were you doing at 8 p.m. last night?\nB: My sister and I _____ a movie. We _____ the phone ring, but we didn't answer it.",
+      "choices": [
+        "was watching / heard",
+        "were watching / hear",
+        "were watching / were hearing",
+        "were watching / heard"
+      ],
+      "answer": 3,
+      "explain": "My sister and I 是複數主詞，用 were watching；聽到電話響是一次發生的事，用過去簡單式 heard。(was watching) 主詞與動詞不一致；(hear) 沒有改成過去式；(were hearing) 把 hear 這種感官動詞用成進行式，不自然。答案是 were watching / heard。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年閱讀試題本第 16 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：過去進行式（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 18 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：時間子句（現在式代未來）（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 11 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：時間子句（現在式代未來）（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「過去進行式」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%81%8E%E5%8E%BB%E9%80%B2%E8%A1%8C%E5%BC%8F"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

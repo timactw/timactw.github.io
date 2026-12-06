@@ -1,0 +1,249 @@
+{
+  "id": "e7-10",
+  "subject": "english",
+  "grade": 7,
+  "order": 10,
+  "title": "閱讀理解：人物與日常描述短文",
+  "codes": [
+    {
+      "code": "B-Ⅳ-1",
+      "text": "自己、家人及朋友的簡易描述"
+    },
+    {
+      "code": "Ae-Ⅳ-5",
+      "text": "不同體裁、不同主題之簡易文章"
+    },
+    {
+      "code": "D-Ⅳ-1",
+      "text": "依綜合資訊作合理猜測"
+    }
+  ],
+  "intro": "這個單元練習讀自我介紹、人物描述與一天的作息。會考常問細節、人物特徵、代名詞指誰，以及用上下文猜字義或推測。",
+  "sections": [
+    {
+      "title": "自我介紹與人物描述",
+      "points": [
+        "自我介紹常有：名字、年齡、住處、家人、興趣。例：I'm Kevin. I'm thirteen.（我是凱文，我十三歲。）",
+        "描述外表用 **be + 形容詞** 或 **have/has**：He is tall and thin.（他又高又瘦。）She has long black hair.（她有一頭黑色長髮。）",
+        "**wear(s) glasses** 是戴眼鏡。He wears glasses.（他戴眼鏡。）",
+        "描述個性：**kind**（親切）、**funny**（有趣）、**shy**（害羞）、**helpful**（愛幫忙）。Amy is kind and always helps me.（艾咪很親切，總是幫我。）"
+      ]
+    },
+    {
+      "title": "一天的作息",
+      "points": [
+        "按**時間順序**讀：get up（起床）→ eat breakfast（吃早餐）→ go to school（上學）。She gets up at 6:30.（她六點半起床。）",
+        "頻率副詞：**always**（總是）、**usually**（通常）、**sometimes**（有時）、**never**（從不）。He never stays up late.（他從不熬夜。）",
+        "交通方式用 **by + 交通工具**：by bus（搭公車）、by bike（騎腳踏車）；走路用 **on foot**。",
+        "常見時間用語：every day（每天）、on weekends（週末）、after school（放學後）、at night（晚上）。"
+      ]
+    },
+    {
+      "title": "代名詞指涉與推測",
+      "points": [
+        "**代名詞指誰**：往前找最近、性別數量相符的名詞。Amy has two cats. She plays with **them** after school.（艾咪有兩隻貓，放學後她跟牠們玩。）them＝two cats。",
+        "he／she 指單數的人，**they／them** 指複數的人或物，**it** 指單數的物。",
+        "**推測題**：用文中事實推出答案，不能靠自己的想像。Tom wakes up at 5:30 and runs. He is probably active.（湯姆五點半起床跑步，他大概很有活力。）",
+        "**猜字義**：看前後句。Mrs. Lin gives food to her neighbors. She is generous.（林太太把食物分給鄰居，她很慷慨。）後句解釋前一句。"
+      ]
+    },
+    {
+      "title": "比較與年齡題",
+      "points": [
+        "**older than** 比……年長，**younger than** 比……年輕。Linda is two years younger than Amy.（琳達比艾咪小兩歲。）",
+        "遇到年齡與數字，先**寫出每個人的年齡**再比較，不要憑感覺。",
+        "**the oldest／the youngest** 是最年長、最年輕。",
+        "選項常把人名和特徵**調換**，要對照文中誰是誰。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "外表描述",
+      "body": "be + 形容詞；have/has + 頭髮或其他特徵"
+    },
+    {
+      "name": "頻率副詞",
+      "body": "always > usually > sometimes > never"
+    },
+    {
+      "name": "交通方式",
+      "body": "by bus、by bike、on foot"
+    },
+    {
+      "name": "代名詞",
+      "body": "he/she 單數人；they/them 複數；it 單數物"
+    },
+    {
+      "name": "比較",
+      "body": "older than 年長、younger than 年輕"
+    },
+    {
+      "name": "猜字義",
+      "body": "看前後句，常有解釋或舉例"
+    },
+    {
+      "name": "推測題",
+      "body": "只用文中事實推論，不憑想像"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-10-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "人物細節",
+      "q": "Hi, I'm Kevin. I'm thirteen years old. I live in Taichung with my parents and my little sister. I like playing basketball with my friends.\n\nWho does Kevin live with?",
+      "choices": [
+        "His grandparents.",
+        "His brother.",
+        "His parents and his little sister.",
+        "His friends."
+      ],
+      "answer": 2,
+      "explain": "短文說 I live in Taichung with my parents and my little sister，所以和爸媽及妹妹同住。(His grandparents) 與 (His brother) 都沒有提到；(His friends) 是一起打籃球的人，不是同住的人。答案是 His parents and his little sister.",
+      "codes": [
+        "B-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-10-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "日常作息",
+      "q": "Linda gets up at 6:30 every day. She eats breakfast at 7:00 and takes the bus to school at 7:20. School starts at 8:00.\n\nHow does Linda go to school?",
+      "choices": [
+        "By bus.",
+        "By bike.",
+        "On foot.",
+        "By MRT."
+      ],
+      "answer": 0,
+      "explain": "文中寫 takes the bus to school，所以搭公車。(By bike)、(On foot)、(By MRT) 文中都沒有提到。答案是 By bus.",
+      "codes": [
+        "B-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-10-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "人物特徵",
+      "q": "My best friend is Peter. He is tall and thin. He has short black hair and wears glasses. He is kind and always helps me with math.\n\nWhich sentence is true about Peter?",
+      "choices": [
+        "He is short.",
+        "He has long hair.",
+        "He is bad at math.",
+        "He wears glasses."
+      ],
+      "answer": 3,
+      "explain": "文中寫 wears glasses，所以他戴眼鏡。(He is short) 文中是 tall；(He has long hair) 文中是 short black hair；(He is bad at math) 他還會幫我學數學，不可能不擅長。答案是 He wears glasses.",
+      "codes": [
+        "B-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-10-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "代名詞指涉",
+      "q": "Amy has two cats, Milk and Coco. Every morning she gives them fresh water and some food. She plays with them after school.\n\nWhat does \"them\" mean in the passage?",
+      "choices": [
+        "Amy's friends.",
+        "Amy's cats.",
+        "Fresh water and food.",
+        "Amy's classmates."
+      ],
+      "answer": 1,
+      "explain": "them 是複數受格，前面最近的複數名詞是 two cats，所以指艾咪的貓。(Amy's friends) 與 (Amy's classmates) 文中沒有出現；(Fresh water and food) 不能「跟牠們玩」。答案是 Amy's cats.",
+      "codes": [
+        "Ae-Ⅳ-5"
+      ]
+    },
+    {
+      "id": "e7-10-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "人物推測",
+      "q": "Tom wakes up at 5:30 every morning. He runs in the park for thirty minutes and then takes a shower. After breakfast, he rides his bike to school. He is never late for class.\n\nWhat kind of person is Tom probably?",
+      "choices": [
+        "Lazy.",
+        "Rude.",
+        "Sleepy.",
+        "Active."
+      ],
+      "answer": 3,
+      "explain": "湯姆每天早起跑步、騎車上學又不遲到，可推測他很有活力。(Lazy) 與他的習慣相反；(Sleepy) 他很早起、不會想睡；(Rude) 文中沒有任何無禮的證據。答案是 Active.",
+      "codes": [
+        "D-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-10-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "主旨",
+      "q": "My name is Emily. There are four people in my family: my father, my mother, my brother, and me. My father is a driver. My mother is a nurse. My brother is in elementary school. We eat dinner together every night and talk about our day.\n\nWhat is the passage mainly about?",
+      "choices": [
+        "Emily's school life.",
+        "Emily's favorite food.",
+        "Emily's family.",
+        "Emily's weekend plan."
+      ],
+      "answer": 2,
+      "explain": "短文介紹家中四個人與他們的工作、一起吃晚餐，主題是艾蜜莉的家人。(Emily's school life)、(Emily's favorite food)、(Emily's weekend plan) 都不是文章的重點。答案是 Emily's family.",
+      "codes": [
+        "B-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-10-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "猜字義",
+      "q": "Mrs. Lin is very generous. She often gives food to her neighbors and shares vegetables from her garden with them. Everyone on the street likes her.\n\nWhat does \"generous\" mean?",
+      "choices": [
+        "Always angry.",
+        "Happy to give and share.",
+        "Very busy.",
+        "Afraid of other people."
+      ],
+      "answer": 1,
+      "explain": "後面說她常把食物分給鄰居、分享菜園的蔬菜，大家都喜歡她，可知 generous 是樂於付出與分享。(Always angry) 與 (Afraid of other people) 和大家喜歡她矛盾；(Very busy) 文中沒有提到忙碌。答案是 Happy to give and share.",
+      "codes": [
+        "D-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-10-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "年齡比較",
+      "q": "Amy is fourteen. Her sister Linda is two years younger. Their brother Jack is older than Amy. He is sixteen.\n\nWhich sentence is true?",
+      "choices": [
+        "Linda is twelve years old.",
+        "Jack is the youngest.",
+        "Amy is older than Jack.",
+        "Linda is older than Amy."
+      ],
+      "answer": 0,
+      "explain": "艾咪十四歲，琳達小兩歲，所以十二歲。(Jack is the youngest) 傑克十六歲，是最年長的；(Amy is older than Jack) 艾咪十四歲比傑克小；(Linda is older than Amy) 琳達比艾咪小。答案是 Linda is twelve years old.",
+      "codes": [
+        "Ae-Ⅳ-5"
+      ]
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「英文閱讀理解」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%8B%B1%E6%96%87%E9%96%B1%E8%AE%80%E7%90%86%E8%A7%A3"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

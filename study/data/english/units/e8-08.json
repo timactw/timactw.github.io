@@ -1,0 +1,281 @@
+{
+  "id": "e8-08",
+  "subject": "english",
+  "grade": 8,
+  "order": 8,
+  "title": "八年級字彙：詞性變化與常見搭配",
+  "codes": [
+    {
+      "code": "Ac-Ⅳ-4",
+      "text": "國中階段所學字詞（能聽、讀、說、寫最基本的 1,200 字詞）"
+    }
+  ],
+  "intro": "這個單元整理八年級常見的字彙變化與搭配：詞性轉換、動詞片語、近義與反義、固定搭配。會考的字彙題常考「句子中該用哪個詞性」與「哪個片語意思最合」，要靠句子結構判斷。",
+  "sections": [
+    {
+      "title": "詞性轉換：看空格在句子裡的位置",
+      "points": [
+        "空格在 **be 動詞後、名詞前**，通常要用形容詞。例：Amy is a **helpful** girl.（艾咪是個樂於助人的女孩。）",
+        "空格修飾動詞，要用副詞（常是形容詞＋-ly）。例：Please open the box **carefully**.（請小心打開這個箱子。）",
+        "空格在 the／a／my 後面當主詞或受詞，要用名詞。例：The **opening** of the new library made us happy.（新圖書館的開幕讓我們很開心。）",
+        "先判斷空格要什麼詞性，再從選項挑對的字形，不要只看中文意思。"
+      ]
+    },
+    {
+      "title": "常見字尾：-er／-ful／-ly／-tion",
+      "points": [
+        "**-er／-or**：做這件事的人。teach → teacher（老師）、visit → visitor（訪客）。例：My uncle is a **farmer**.（我叔叔是農夫。）",
+        "**-ful**：充滿…的（形容詞）。help → helpful（有幫助的）、care → careful（小心的）。例：Be **careful** on the stairs.（在樓梯上要小心。）",
+        "**-ly**：形容詞變副詞。slow → slowly、quiet → quietly。例：He walks **slowly**.（他走得很慢。）注意 friendly（友善的）、lovely（可愛的）是形容詞，不是副詞。",
+        "**-tion**：動詞變名詞。explain → explanation（說明）、inform → information（資訊）。例：We need more **information**.（我們需要更多資訊。）"
+      ]
+    },
+    {
+      "title": "動詞片語與固定搭配",
+      "points": [
+        "**look for**（尋找）、**look at**（看著）、**look like**（看起來像）。例：I am **looking for** my keys.（我在找我的鑰匙。）",
+        "**take care of**（照顧）、**take part in**（參加）、**take off**（脫掉；起飛）。例：Jack **takes care of** his sister after school.（傑克放學後照顧妹妹。）",
+        "**get along with**（與…相處）、**get up**（起床）、**get on**（上車）。例：Linda **gets along with** everyone in her class.（琳達和班上每個人都相處得很好。）",
+        "**搭配詞**要整組記：take a photo（拍照）、make a plan（訂計畫）、do homework（寫功課）、have a cold（感冒）。例：Let's **take** a photo.（我們來拍張照吧。）不說 make a photo。"
+      ]
+    },
+    {
+      "title": "近義、反義與易混字",
+      "points": [
+        "反義字成組記：easy／difficult（容易／困難）、early／late（早／晚）、boring／interesting（無聊／有趣）。例：The test was easy for Mary but **difficult** for me.（這次考試對瑪莉很簡單，對我卻很難。）",
+        "**-ed／-ing 形容詞**：-ing 描述事物帶來的性質，-ed 描述人的感受。The movie is **interesting**.（電影很有趣。）I am **interested** in it.（我對它有興趣。）",
+        "**late／lately**：late 是「晚的、遲到的」，lately 是「最近」；**hard／hardly**：hard 是「努力地」，hardly 是「幾乎不」。例：He worked **hard**.（他很努力工作。）",
+        "遇到近義字題，先看句子前後的語氣（but、because、so 等），再挑最合的那個字。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "-er／-or",
+      "body": "表示人：teacher 老師、visitor 訪客"
+    },
+    {
+      "name": "-ful",
+      "body": "充滿…的：helpful 有幫助的、careful 小心的"
+    },
+    {
+      "name": "-ly",
+      "body": "形容詞變副詞：slowly、carefully；friendly 是形容詞"
+    },
+    {
+      "name": "-tion",
+      "body": "動詞變名詞：explain→explanation、inform→information"
+    },
+    {
+      "name": "look 系列",
+      "body": "look for 尋找、look at 看著、look like 看起來像"
+    },
+    {
+      "name": "take 系列",
+      "body": "take care of 照顧、take part in 參加、take off 脫掉"
+    },
+    {
+      "name": "固定搭配",
+      "body": "take a photo、make a plan、do homework、have a cold"
+    },
+    {
+      "name": "-ed／-ing",
+      "body": "事物用 -ing，人的感受用 -ed"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-08-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "詞性變化",
+      "q": "Amy is a very _____ girl. She always helps others.",
+      "choices": [
+        "help",
+        "helpfully",
+        "helpful",
+        "helping"
+      ],
+      "answer": 2,
+      "explain": "空格在 a very 與名詞 girl 之間，要用形容詞，help 加 -ful 變成 helpful（樂於助人的）。(help) 是動詞或名詞，不能修飾 girl；(helpfully) 是副詞；(helping) 不能表示「樂於助人的」。答案是 helpful。",
+      "codes": [
+        "Ac-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-08-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "動詞片語",
+      "q": "I can't find my pen. Can you help me _____ it?",
+      "choices": [
+        "look for",
+        "look at",
+        "look like",
+        "look after"
+      ],
+      "answer": 0,
+      "explain": "找不到筆，所以請對方幫忙「尋找」，要用 look for。(look at) 是「看著」，筆已經找不到了；(look like) 是「看起來像」；(look after) 是「照顧」，都不合句意。答案是 look for。",
+      "codes": [
+        "Ac-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-08-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "常見搭配",
+      "q": "Let's _____ a photo of the beautiful sunset.",
+      "choices": [
+        "make",
+        "do",
+        "have",
+        "take"
+      ],
+      "answer": 3,
+      "explain": "「拍照」的固定搭配是 take a photo。(make a photo)、(do a photo)、(have a photo) 都不是英文裡的說法。答案是 take。",
+      "codes": [
+        "Ac-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-08-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "詞性變化",
+      "q": "Our teacher gave us a clear _____ of how to use the machine.",
+      "choices": [
+        "explain",
+        "explanation",
+        "explaining",
+        "explained"
+      ],
+      "answer": 1,
+      "explain": "空格在形容詞 clear 之後、of 之前，要用名詞，explain 的名詞是 explanation（說明）。(explain) 是動詞原形；(explaining) 與 (explained) 都是動詞形態，不能當名詞用在這裡。答案是 explanation。",
+      "codes": [
+        "Ac-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-08-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "動詞片語",
+      "q": "Jack's grandmother is sick, so he has to _____ her this week.",
+      "choices": [
+        "take off",
+        "take part in",
+        "take out",
+        "take care of"
+      ],
+      "answer": 3,
+      "explain": "奶奶生病，所以傑克這週要「照顧」她，用 take care of。(take off) 是脫掉；(take part in) 後面接活動，如 take part in a game；(take out) 是拿出來，放在 her 前面也不合語意。答案是 take care of。",
+      "codes": [
+        "Ac-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-08-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "反義與易混字",
+      "q": "Tom didn't arrive on time. In fact, he was _____ for the meeting.",
+      "choices": [
+        "late",
+        "lately",
+        "later",
+        "latest"
+      ],
+      "answer": 0,
+      "explain": "沒有準時到，意思是開會「遲到」，要用形容詞 late 放在 was 之後。(lately) 是副詞「最近」；(later) 是「較晚的、稍後」，不能表示遲到；(latest) 是「最新的」，都不合句意。答案是 late。",
+      "codes": [
+        "Ac-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-08-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "動詞片語",
+      "q": "Linda is friendly, so she _____ everyone in her class.",
+      "choices": [
+        "gets on at",
+        "gets away from",
+        "gets along with",
+        "gets up to"
+      ],
+      "answer": 2,
+      "explain": "因為琳達很友善，所以她和全班每個人「相處融洽」，用 get along with。(gets on at) 不是固定片語；(gets away from) 是「逃離」，與友善語意相反；(gets up to) 搭配的是做某些事（多指調皮），也不合句意。答案是 gets along with。",
+      "codes": [
+        "Ac-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-08-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "詞性變化",
+      "q": "The _____ of the new library made many students happy.",
+      "choices": [
+        "open",
+        "opening",
+        "opened",
+        "opens"
+      ],
+      "answer": 1,
+      "explain": "空格在 The 之後、of 之前，要用名詞，open 的名詞是 opening（開幕）。(open) 是動詞或形容詞；(opened) 是過去式或過去分詞；(opens) 是動詞三單，三者都不能直接放在 The 後當名詞。答案是 opening。",
+      "codes": [
+        "Ac-Ⅳ-4"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年閱讀試題本第 3 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：名詞搭配 knowledge of（依題目內容人工對應）"
+      },
+      {
+        "label": "115 年閱讀試題本第 4 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：副詞字彙（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 2 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：形容詞字彙（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 5 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：形容詞字彙 ready（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 12 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：名詞字彙 traffic（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 3 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：形容詞片語 proud of（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 4 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：動詞字彙 leave（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「國中英文單字」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%9C%8B%E4%B8%AD%E8%8B%B1%E6%96%87%E5%96%AE%E5%AD%97"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "e7-01",
+  "subject": "english",
+  "grade": 7,
+  "order": 1,
+  "title": "名詞、冠詞與數量詞",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：名詞：可數與不可數、複數形、專有名詞；冠詞 a／an／the；數量詞 many／much／some／any／a lot of／both／all）"
+    }
+  ],
+  "intro": "名詞要分可數與不可數，可數名詞還要看單複數；a／an／the 和 many／much／some／any 等數量詞都跟名詞的種類有關。會考常考複數變化、不可數名詞不加 s，以及數量詞和名詞的搭配。",
+  "sections": [
+    {
+      "title": "可數與不可數名詞",
+      "points": [
+        "可數名詞可以一個、兩個地數，單數前面要有 a／an 或 the。例：I have **a** dog.（我有一隻狗。）",
+        "不可數名詞不能直接數，沒有複數形，前面不能加 a／an。常見：water, milk, rice, bread, money, news, homework, furniture, advice, information。例：We need some **water**.（我們需要一些水。）",
+        "不可數名詞要用容器或單位來數：a glass of water（一杯水）、two pieces of bread（兩片麵包）、a bottle of milk（一瓶牛奶）。例：I drink two **glasses of** milk a day.（我一天喝兩杯牛奶。）",
+        "常見錯誤：two **breads**、many **homeworks**、an **advice** 都是錯的，要寫 two pieces of bread、much homework、a piece of advice。"
+      ]
+    },
+    {
+      "title": "名詞的複數變化",
+      "points": [
+        "一般名詞直接加 -s：book → books。例：I have three **books**.（我有三本書。）",
+        "字尾是 s, x, sh, ch 加 -es：box → boxes, watch → watches, bus → buses。例：There are two **buses** here.（這裡有兩輛公車。）",
+        "子音加 y 去 y 加 -ies：baby → babies；母音加 y 直接加 -s：boy → boys。例：The **babies** are sleeping.（嬰兒們在睡覺。）",
+        "字尾 -o：多數加 -es（tomato → tomatoes, potato → potatoes），但 photo → photos, piano → pianos 只加 -s。",
+        "字尾 f／fe 多變 -ves：leaf → leaves, knife → knives。例：Put the **knives** on the table.（把刀子放在桌上。）",
+        "不規則：man → men, woman → women, child → children, foot → feet, tooth → teeth；sheep、fish 單複數同形。例：There are five **sheep** on the hill.（山丘上有五隻羊。）"
+      ]
+    },
+    {
+      "title": "冠詞 a／an／the",
+      "points": [
+        "a 用在**子音音標**開頭的單數可數名詞前，an 用在**母音音標**開頭的前面，看發音不看拼字。例：**an** hour（小時，h 不發音）、**a** university（大學，開頭發 /ju/）。",
+        "第一次提到用 a／an，再次提到或雙方都知道是哪一個，用 the。例：I saw **a** cat. **The** cat was black.（我看到一隻貓。那隻貓是黑色的。）",
+        "世界上唯一的東西用 the：the sun, the moon, the earth。例：**The** moon is bright tonight.（今晚月亮很亮。）",
+        "一日三餐、球類運動、學科前面不加冠詞：have lunch, play basketball；但樂器前面加 the：play **the** piano。",
+        "常見錯誤：an 後面接子音發音、a 後面接母音發音，如 a apple、an book 都是錯的。"
+      ]
+    },
+    {
+      "title": "數量詞的用法",
+      "points": [
+        "**many** 接可數複數，**much** 接不可數，多用在否定句與疑問句。例：How **many** books do you have? / How **much** water do you need?（你有幾本書？／你需要多少水？）",
+        "**a lot of／lots of** 兩種名詞都可接，肯定句常用。例：There are **a lot of** students in the park.（公園裡有很多學生。）",
+        "**some** 用在肯定句與請求、邀請；**any** 用在否定句與一般疑問句。例：I don't have **any** money.（我沒有任何錢。）Would you like **some** tea?（你要不要喝點茶？）",
+        "**a few** 接可數（有一些），**a little** 接不可數（有一點）；去掉 a 變成 few／little 帶否定（幾乎沒有）。例：I have **a little** time.（我有一點時間。）",
+        "**both** 指兩者都，**all** 指三者以上都；both 後接複數動詞。例：**Both** of my parents are teachers.（我父母兩人都是老師。）"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "複數 -es",
+      "body": "字尾 s, x, sh, ch 加 -es；子音加 y 變 -ies；f／fe 多變 -ves"
+    },
+    {
+      "name": "不規則複數",
+      "body": "man–men；woman–women；child–children；foot–feet；tooth–teeth；sheep、fish 不變"
+    },
+    {
+      "name": "a 與 an",
+      "body": "看發音：an hour, an apple；a university, a book"
+    },
+    {
+      "name": "不可數名詞",
+      "body": "water, milk, bread, rice, money, news, homework, furniture, advice 不加 s、不加 a"
+    },
+    {
+      "name": "many 與 much",
+      "body": "many 接可數複數；much 接不可數；肯定句多用 a lot of"
+    },
+    {
+      "name": "some 與 any",
+      "body": "some 用於肯定句；any 用於否定句與疑問句"
+    },
+    {
+      "name": "a few 與 a little",
+      "body": "a few 接可數複數；a little 接不可數"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-01-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "名詞複數形",
+      "q": "There are three _____ on the table.",
+      "choices": [
+        "box",
+        "boxes",
+        "boxs",
+        "a box"
+      ],
+      "answer": 1,
+      "explain": "three 表示數量三個，名詞要用複數；box 字尾是 x，複數加 -es 變 boxes。box 是單數，boxs 拼法錯誤，a box 是單數且前面已有 three，不能再加 a。答案是 boxes",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-01-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "a 與 an",
+      "q": "I eat _____ apple every morning.",
+      "choices": [
+        "a",
+        "some",
+        "many",
+        "an"
+      ],
+      "answer": 3,
+      "explain": "apple 是單數可數名詞，且開頭發母音，前面要用 an。a 用在子音開頭的字前；some 和 many 後面要接複數或不可數名詞，不能接單數 apple。答案是 an",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-01-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "many 與 much",
+      "q": "How _____ water do you drink every day?",
+      "choices": [
+        "much",
+        "many",
+        "few",
+        "a"
+      ],
+      "answer": 0,
+      "explain": "water 是不可數名詞，問「多少」用 How much。many 接可數複數；few 不能放在 How 後面這樣問；a 不能放在不可數的 water 前面。答案是 much",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-01-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "不規則複數",
+      "q": "The _____ are playing in the park.",
+      "choices": [
+        "child",
+        "childrens",
+        "children",
+        "childs"
+      ],
+      "answer": 2,
+      "explain": "are playing 表示主詞是複數，child 的不規則複數是 children。child 是單數；childrens 與 childs 是把規則複數硬加在上面，都是錯誤拼法。答案是 children",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-01-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "some 與 any",
+      "q": "I don't have _____ brothers or sisters.",
+      "choices": [
+        "a",
+        "some",
+        "much",
+        "any"
+      ],
+      "answer": 3,
+      "explain": "句子是否定句（don't have），複數名詞前要用 any。a 不能接複數 brothers；some 通常用在肯定句；much 只能接不可數名詞。答案是 any",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-01-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "數量詞 both",
+      "q": "Tom has two sisters. _____ of them are teachers.",
+      "choices": [
+        "Much",
+        "Both",
+        "A little",
+        "Every"
+      ],
+      "answer": 1,
+      "explain": "只有兩個人，表示「兩人都」要用 Both，後面接複數動詞 are。Much 和 A little 修飾不可數名詞；Every 後面要直接接單數名詞，不能接 of them。答案是 Both",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-01-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "不可數名詞",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "There is a lot of furniture in the room.",
+        "She gave me a good advice.",
+        "We need some informations about the trip.",
+        "There are many rices in the bowl."
+      ],
+      "answer": 0,
+      "explain": "furniture 是不可數名詞，搭配 a lot of、動詞用 is，所以第一句正確。advice 不可數，不能加 a，要說 a piece of advice；information 不可數，不能加 s；rice 不可數，沒有 rices，也不能用 many。答案是 There is a lot of furniture in the room.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-01-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "the 的用法",
+      "q": "_____ sun rises in the east.",
+      "choices": [
+        "A",
+        "An",
+        "The",
+        "Some"
+      ],
+      "answer": 2,
+      "explain": "太陽是世界上獨一無二的東西，前面用 the。a／an 用在不特定的單數可數名詞前；some 表示「一些」，不適合接 sun 這種唯一的東西。答案是 The",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年閱讀試題本第 9 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：數量詞 both（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 14 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：數量詞 most／all（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「可數名詞與不可數名詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%8F%AF%E6%95%B8%E5%90%8D%E8%A9%9E%E8%88%87%E4%B8%8D%E5%8F%AF%E6%95%B8%E5%90%8D%E8%A9%9E"
+    },
+    {
+      "label": "均一教育平台：搜尋「冠詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%86%A0%E8%A9%9E"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

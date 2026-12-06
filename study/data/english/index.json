@@ -5,7 +5,7 @@
  "icon": "🔤",
  "color": "#6a4fc8",
  "status": "ready",
- "blurb": "九年級文法、字彙、閱讀（聽力待下批；七、八年級即將推出）",
+ "blurb": "七、八、九年級文法、字彙、閱讀（聽力待下批）",
  "curriculum": {
   "title": "十二年國教課綱 語文領域—英語文（第四學習階段）",
   "url": "https://www.naer.edu.tw/upload/1/16/doc/812/(發布版)國民中小學暨普通型高級中等學校-語文領域-英語文課程綱要.pdf",
@@ -36,6 +36,214 @@
   }
  ],
  "units": [
+  {
+   "id": "e7-01",
+   "title": "名詞、冠詞與數量詞",
+   "grade": 7,
+   "order": 1,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e7-02",
+   "title": "代名詞與指示詞",
+   "grade": 7,
+   "order": 2,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e7-03",
+   "title": "Be 動詞與一般動詞（現在簡單式）",
+   "grade": 7,
+   "order": 3,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e7-04",
+   "title": "Wh- 問句與疑問詞",
+   "grade": 7,
+   "order": 4,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e7-05",
+   "title": "現在進行式與祈使句",
+   "grade": 7,
+   "order": 5,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e7-06",
+   "title": "介系詞與 there be 句型",
+   "grade": 7,
+   "order": 6,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e7-07",
+   "title": "頻率副詞與副詞用法",
+   "grade": 7,
+   "order": 7,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e7-08",
+   "title": "七年級字彙與詞類辨析",
+   "grade": 7,
+   "order": 8,
+   "codes": [
+    "Ac-Ⅳ-4"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e7-09",
+   "title": "閱讀理解：告示、便條與生活短文",
+   "grade": 7,
+   "order": 9,
+   "codes": [
+    "Ae-Ⅳ-1",
+    "Ae-Ⅳ-4",
+    "Ae-Ⅳ-8"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e7-10",
+   "title": "閱讀理解：人物與日常描述短文",
+   "grade": 7,
+   "order": 10,
+   "codes": [
+    "B-Ⅳ-1",
+    "Ae-Ⅳ-5",
+    "D-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-01",
+   "title": "過去簡單式",
+   "grade": 8,
+   "order": 1,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-02",
+   "title": "過去進行式與時間子句",
+   "grade": 8,
+   "order": 2,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-03",
+   "title": "未來式",
+   "grade": 8,
+   "order": 3,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-04",
+   "title": "助動詞與情態動詞",
+   "grade": 8,
+   "order": 4,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-05",
+   "title": "形容詞的比較級與最高級",
+   "grade": 8,
+   "order": 5,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-06",
+   "title": "不定詞與動名詞",
+   "grade": 8,
+   "order": 6,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-07",
+   "title": "連接詞與副詞子句",
+   "grade": 8,
+   "order": 7,
+   "codes": [
+    "Ad-Ⅳ-1"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-08",
+   "title": "八年級字彙：詞性變化與常見搭配",
+   "grade": 8,
+   "order": 8,
+   "codes": [
+    "Ac-Ⅳ-4"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-09",
+   "title": "閱讀理解：書信、電子郵件與賀卡",
+   "grade": 8,
+   "order": 9,
+   "codes": [
+    "Ae-Ⅳ-4",
+    "B-Ⅳ-4",
+    "D-Ⅳ-3"
+   ],
+   "quizCount": 8
+  },
+  {
+   "id": "e8-10",
+   "title": "閱讀理解：故事與敘事短文",
+   "grade": 8,
+   "order": 10,
+   "codes": [
+    "Ae-Ⅳ-6",
+    "Ae-Ⅳ-8",
+    "D-Ⅳ-2"
+   ],
+   "quizCount": 8
+  },
   {
    "id": "e9-01",
    "title": "現在完成式",

@@ -1,0 +1,249 @@
+{
+  "id": "e7-09",
+  "subject": "english",
+  "grade": 7,
+  "order": 9,
+  "title": "閱讀理解：告示、便條與生活短文",
+  "codes": [
+    {
+      "code": "Ae-Ⅳ-1",
+      "text": "簡易的英文標示"
+    },
+    {
+      "code": "Ae-Ⅳ-4",
+      "text": "簡易賀卡、書信、電子郵件"
+    },
+    {
+      "code": "Ae-Ⅳ-8",
+      "text": "簡易故事及短文的大意"
+    }
+  ],
+  "intro": "這個單元練習讀懂生活中常見的短文：告示、公告、便條、電子郵件與課表。會考閱讀題常考細節、大意與簡單推論，先看問題再回短文找線索最有效。",
+  "sections": [
+    {
+      "title": "看告示與標示的方法",
+      "points": [
+        "先看**標題與第一行**，判斷這是什麼文本：公告（notice）、規則（rules）、便條（note）或邀請（invitation）。例：Library Notice 是圖書館公告。",
+        "留意**時間、地點、數字**：Monday to Saturday（星期一到星期六）、from 9 a.m. to 5 p.m.（從上午九點到下午五點）。",
+        "**No + 動詞-ing** 表示禁止：No parking.（禁止停車。）No eating here.（這裡禁止飲食。）",
+        "**closed** 是關閉、**open** 是營業。The shop is closed on Sunday.（這家店星期天公休。）"
+      ]
+    },
+    {
+      "title": "便條與電子郵件",
+      "points": [
+        "先找**誰寫給誰**：開頭 Dear Mom、Hi Tom 是收信人，結尾的名字是寫信人。例：Dear Mom, I am at the library.（親愛的媽媽，我在圖書館。）",
+        "便條常交代**人在哪裡、何時回來、要對方做什麼**：I will be back at 6.（我六點回來。）Please warm it up.（請把它熱一熱。）",
+        "邀請信常見：on + 日期、at + 時間、at + 地點。The party is on Saturday at 3 p.m.（派對在星期六下午三點。）",
+        "**Please + 原形動詞** 是請求；**by Thursday** 是「在星期四以前」。Please tell me by Thursday.（請在星期四前告訴我。）"
+      ]
+    },
+    {
+      "title": "找細節與判斷大意的策略",
+      "points": [
+        "**細節題**：看問題關鍵字（when、where、who、what），回短文找同一個字或同義說法，再逐項比對選項。",
+        "**大意題**：看開頭一句和結尾一句，選能包含全文的選項，不選只講一小部分的。",
+        "**推論題**：答案不會直接寫出來，但一定有線索支持。例：If it rains, sports day will be on Monday.（如果下雨，運動會改到星期一。）",
+        "小心陷阱：選項常把**短文裡的字詞拿來亂搭**，意思卻不符，一定要整句比對。"
+      ]
+    },
+    {
+      "title": "生活短文常用字",
+      "points": [
+        "時間：**before**（在……之前）、**after**（在……之後）、**until**（直到）。The shop opens at 9 a.m.（商店早上九點開門。）",
+        "數量：**under 10** 是低於十歲；**over** 是超過。Children under 10 must swim with an adult.（十歲以下的孩子要和大人一起游泳。）",
+        "動詞：**bring**（帶來）、**return**（歸還）、**sign**（簽名）。Please bring a water bottle.（請帶一個水壺。）",
+        "**lost and found** 是失物招領。A blue bag was found in Room 305.（三零五教室找到一個藍色背包。）"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "告示用語",
+      "body": "No + V-ing 表示禁止；closed 公休、open 營業"
+    },
+    {
+      "name": "便條三要素",
+      "body": "誰寫給誰、人在哪、何時回來或要做什麼"
+    },
+    {
+      "name": "邀請信",
+      "body": "on 日期、at 時間、at 地點"
+    },
+    {
+      "name": "by 的意思",
+      "body": "by Thursday＝星期四以前"
+    },
+    {
+      "name": "細節題",
+      "body": "先看問題關鍵字，再回短文找同義字"
+    },
+    {
+      "name": "大意題",
+      "body": "選能包含全文的選項，不選只講一小部分的"
+    },
+    {
+      "name": "推論題",
+      "body": "答案不會直接寫出，要靠線索推出"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-09-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "告示細節",
+      "q": "Library Notice\nThe library is open from 9 a.m. to 5 p.m., Monday to Saturday. It is closed on Sunday. You can take out five books for two weeks.\n\nWhen is the library closed?",
+      "choices": [
+        "On Saturday.",
+        "On Sunday.",
+        "On Monday morning.",
+        "On Friday afternoon."
+      ],
+      "answer": 1,
+      "explain": "短文寫 It is closed on Sunday，所以星期天不開。(On Saturday) 錯，星期一到星期六都有開；(On Monday morning) 與 (On Friday afternoon) 也在開放時間內。答案是 On Sunday.",
+      "codes": [
+        "Ae-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-09-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "便條細節",
+      "q": "Mom,\nI went to Jack's house to do homework. I will be back at 6. Dinner is in the fridge. Please warm it up.\nAmy\n\nWhere is Amy now?",
+      "choices": [
+        "At school.",
+        "In the kitchen.",
+        "At the library.",
+        "At Jack's house."
+      ],
+      "answer": 3,
+      "explain": "便條第一句說 I went to Jack's house to do homework，所以艾咪現在在傑克家。(At school)、(In the kitchen)、(At the library) 短文都沒有提到。答案是 At Jack's house.",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e7-09-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "課表細節",
+      "q": "Linda's Monday Schedule\n8:00 Chinese\n9:00 Math\n10:00 Break\n10:20 English\n11:20 P.E.\n12:10 Lunch\n\nWhat does Linda have right after Math on Monday?",
+      "choices": [
+        "A short break.",
+        "English class.",
+        "P.E. class.",
+        "Lunch."
+      ],
+      "answer": 0,
+      "explain": "課表上 9:00 Math 的下一行是 10:00 Break，所以數學課後是休息時間。(English class) 在休息之後；(P.E. class) 與 (Lunch) 更晚。答案是 A short break.",
+      "codes": [
+        "Ae-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-09-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "作者目的",
+      "q": "Hi Tom,\nMy birthday party is on Saturday, May 10, at 3 p.m. at my house. We will eat cake and play games. Please tell me by Thursday if you can come.\nAmy\n\nWhy did Amy write this e-mail?",
+      "choices": [
+        "To say sorry to Tom.",
+        "To ask Tom to buy a cake.",
+        "To invite Tom to her birthday party.",
+        "To tell Tom about a new game."
+      ],
+      "answer": 2,
+      "explain": "信裡寫出派對的日期、時間、地點，還請湯姆告訴她能不能來，目的是邀請。(To say sorry) 信中沒有道歉；(To ask Tom to buy a cake) 蛋糕沒有要湯姆買；(To tell Tom about a new game) 遊戲只是派對活動之一。答案是 To invite Tom to her birthday party.",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e7-09-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "告示推論",
+      "q": "Pool Rules\n1. Take a shower before you swim.\n2. No running.\n3. Children under 10 must swim with an adult.\n4. The pool closes at 8 p.m.\n\nWhich person must swim with an adult?",
+      "choices": [
+        "A 12-year-old girl.",
+        "A 9-year-old boy.",
+        "A 15-year-old boy.",
+        "A 30-year-old man."
+      ],
+      "answer": 1,
+      "explain": "規則三說 under 10（十歲以下）的孩子要和大人一起游泳，九歲男孩符合。(A 12-year-old girl) 與 (A 15-year-old boy) 超過十歲；(A 30-year-old man) 本身就是大人。答案是 A 9-year-old boy.",
+      "codes": [
+        "Ae-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-09-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "便條細節",
+      "q": "Dear Parents,\nOur class will visit the science museum next Friday. The bus leaves at 8:00. Students need to bring lunch and a water bottle. Please sign the paper if your child can join us, and give it back to Ms. Wang by Tuesday.\n\nWhat should parents do?",
+      "choices": [
+        "Take the children to the museum.",
+        "Pay for the bus on Friday.",
+        "Bring lunch to the museum.",
+        "Sign the paper and return it by Tuesday."
+      ],
+      "answer": 3,
+      "explain": "最後一句請家長簽名並在星期二以前交回給王老師。(Take the children to the museum) 搭學校的公車去；(Pay for the bus) 沒提到付費；(Bring lunch) 是學生要做的事，不是家長。答案是 Sign the paper and return it by Tuesday.",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e7-09-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "失物招領",
+      "q": "Lost and Found\nA blue backpack was found in Room 305 on Monday. There is a math book, a pencil box, and a red umbrella in it. If it is yours, please come to the office and tell us what is inside. Then we will give it back to you.\n\nHow can the owner get the backpack back?",
+      "choices": [
+        "By sending an e-mail to the teacher.",
+        "By waiting in Room 305.",
+        "By telling the office what is in it.",
+        "By buying a new one."
+      ],
+      "answer": 2,
+      "explain": "公告說失主要到辦公室說出背包裡有什麼，學校才會歸還。(By sending an e-mail) 與 (By waiting in Room 305) 短文都沒要求；(By buying a new one) 完全不合文意。答案是 By telling the office what is in it.",
+      "codes": [
+        "Ae-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-09-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "條件推論",
+      "q": "Sports Day\nOur school sports day will be on Friday, October 20. If it rains, it will be on Monday, October 23. Students should wear sports clothes and bring a hat. Parents are welcome to watch.\n\nTom's parents want to watch. It rains on Friday, October 20. When should they go to school?",
+      "choices": [
+        "On Monday, October 23.",
+        "On Friday, October 20.",
+        "On Saturday, October 21.",
+        "On Sunday, October 22."
+      ],
+      "answer": 0,
+      "explain": "下雨的話運動會改到星期一十月二十三日，所以家長要那天去。(On Friday, October 20) 是原訂日期，但下雨取消；(On Saturday) 與 (On Sunday) 短文都沒有安排。答案是 On Monday, October 23.",
+      "codes": [
+        "Ae-Ⅳ-8"
+      ]
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「英文閱讀理解」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%8B%B1%E6%96%87%E9%96%B1%E8%AE%80%E7%90%86%E8%A7%A3"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

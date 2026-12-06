@@ -1,0 +1,246 @@
+{
+  "id": "e8-09",
+  "subject": "english",
+  "grade": 8,
+  "order": 9,
+  "title": "閱讀理解：書信、電子郵件與賀卡",
+  "codes": [
+    {
+      "code": "Ae-Ⅳ-4",
+      "text": "簡易賀卡、書信、電子郵件"
+    },
+    {
+      "code": "B-Ⅳ-4",
+      "text": "個人的需求、意願和感受的表達"
+    },
+    {
+      "code": "D-Ⅳ-3",
+      "text": "訊息因果關係的釐清"
+    }
+  ],
+  "intro": "這個單元練習讀書信、電子郵件、明信片與感謝卡，學會抓寫信目的、細節、原因與寫信人的感受。會考的篇章理解常考「這封信為什麼寫」「寫信的人要對方做什麼」與簡單推論。",
+  "sections": [
+    {
+      "title": "書信與電子郵件的結構",
+      "points": [
+        "一封信通常有：稱呼（Dear Amy,）、正文、結尾祝福（Best wishes, / Love,）、署名。**署名**就是寫信人，**稱呼**是收信人。",
+        "題目問 Who wrote the letter? 看結尾署名；問 Who is the letter to? 看開頭 Dear 後面的人。例：Dear Linda, ... Your friend, Amy.（親愛的琳達……你的朋友艾咪敬上。）寫信人是 Amy。",
+        "電子郵件常有 Subject（主旨）一行，先看主旨就能猜到信的內容。例：Subject: Birthday Party（主旨：生日派對）。"
+      ]
+    },
+    {
+      "title": "找出寫信目的",
+      "points": [
+        "常見目的：**invite**（邀請）、**thank**（感謝）、**ask for help／information**（請求協助或詢問）、**apologize**（道歉）、**complain**（抱怨）、**share news**（分享近況）。",
+        "線索句：I'm writing to... / Can you come...? / Thank you for... / I'm sorry that... / I would like to...。例：Thank you for the lovely scarf.（謝謝你送的可愛圍巾。）這是感謝信。",
+        "主旨題的答案要概括整封信的目的，不是只講其中一個細節。選項太小或太大的都先排除。"
+      ]
+    },
+    {
+      "title": "細節、因果與回覆",
+      "points": [
+        "**因果線索**：because、so、since、that's why。例：I can't come because I have to visit my grandmother.（我不能去，因為我必須探望奶奶。）原因在 because 後面。",
+        "**期限與行動**：by Thursday（週四以前）、please reply（請回覆）、bring（帶來）。題目問「要對方做什麼」，就找 please、can you、I hope you 這類句子。",
+        "**邀請與回覆**：邀請信說明時間、地點、活動；回覆信會表達接受（I'd love to come.）或婉拒（I'm sorry I can't.）並說明理由。"
+      ]
+    },
+    {
+      "title": "推論感受與猜字義",
+      "points": [
+        "**感受字詞**：sorry（抱歉）、worried（擔心）、excited（興奮）、happy（高興）、angry（生氣）。看寫信人用的詞與語氣，例：I miss you!（我好想你！）表示思念。",
+        "**推論題**答案要有文章依據，不要憑常識亂猜。例：She wore the scarf to school and her classmates said it looked great.（她把圍巾戴去學校，同學都說好看。）可推知同學喜歡圍巾。",
+        "**猜字義**：看前後句。The scarf keeps my neck warm, and the color is my favorite. 可知 lovely 是正面的稱讚，意思是「很好、可愛的」。",
+        "陷阱：選項裡有文章出現過的字，但意思被改掉（如把 birthday 換成 Christmas），要逐字對照。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "信的結構",
+      "body": "Dear 後是收信人，結尾署名是寫信人"
+    },
+    {
+      "name": "寫信目的",
+      "body": "invite 邀請、thank 感謝、ask 詢問、apologize 道歉、complain 抱怨"
+    },
+    {
+      "name": "因果線索",
+      "body": "because、so、since、that's why"
+    },
+    {
+      "name": "行動線索",
+      "body": "please、can you、I would like to 常表示要對方做的事"
+    },
+    {
+      "name": "邀請回覆",
+      "body": "I'd love to come. 接受；I'm sorry I can't. 婉拒"
+    },
+    {
+      "name": "感受字",
+      "body": "sorry 抱歉、worried 擔心、excited 興奮、angry 生氣"
+    },
+    {
+      "name": "推論題",
+      "body": "答案要有文章依據，不憑空猜"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-09-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "寫信目的",
+      "q": "Hi Linda,\nI'm having a birthday party at my house this Saturday from 2:00 to 5:00 p.m. We will play games and eat cake. Can you come? Please tell me by Thursday.\nYour friend,\nAmy\n\nWhy did Amy write this e-mail?",
+      "choices": [
+        "To thank Linda for a gift",
+        "To invite Linda to a party",
+        "To ask Linda for help with homework",
+        "To say sorry to Linda"
+      ],
+      "answer": 1,
+      "explain": "信中說明派對的時間、活動，並問 Can you come?，目的是邀請琳達參加派對。(To thank Linda for a gift) 信中沒有提到禮物或感謝；(To ask Linda for help with homework) 沒有提到功課；(To say sorry to Linda) 沒有道歉的內容。答案是 To invite Linda to a party。",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-09-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "信件細節",
+      "q": "Hi Linda,\nI'm having a birthday party at my house this Saturday from 2:00 to 5:00 p.m. We will play games and eat cake. Can you come? Please tell me by Thursday.\nYour friend,\nAmy\n\nWhat does Amy want Linda to do by Thursday?",
+      "choices": [
+        "Buy a birthday cake",
+        "Come to her house early",
+        "Call her on Saturday",
+        "Tell her if she can come"
+      ],
+      "answer": 3,
+      "explain": "Please tell me by Thursday 的前一句是 Can you come?，所以是要琳達在週四以前告訴艾咪能不能去。(Buy a birthday cake) 蛋糕沒有說要琳達準備；(Come to her house early) 信裡沒有要求提早到；(Call her on Saturday) 週六是派對當天，不是週四以前要做的事。答案是 Tell her if she can come。",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-09-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "明信片細節",
+      "q": "Hi Mom and Dad,\nWe arrived in Hualien yesterday. The weather is sunny, and the sea is beautiful. This morning we rode bikes along the coast. Tomorrow we will visit a museum if it doesn't rain. I miss you!\nTom\n\nWhat did Tom do this morning?",
+      "choices": [
+        "He rode a bike by the sea.",
+        "He visited a museum.",
+        "He arrived in Hualien.",
+        "He called his parents."
+      ],
+      "answer": 0,
+      "explain": "信中 This morning we rode bikes along the coast，coast 是海岸，所以是在海邊騎腳踏車。(He visited a museum.) 是明天的計畫；(He arrived in Hualien.) 是昨天的事；(He called his parents.) 信中沒有提到打電話。答案是 He rode a bike by the sea.",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-09-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "因果關係",
+      "q": "Dear Amy,\nThank you for inviting me. I'm sorry that I can't come to your party because I have to visit my grandmother in Tainan. She is not feeling well. I hope you have a great time. I'll give you a gift on Monday.\nLove,\nLinda\n\nWhy can't Linda go to the party?",
+      "choices": [
+        "She has a bad cold.",
+        "She doesn't like parties.",
+        "She has to visit her sick grandmother.",
+        "She has to buy a gift in Tainan."
+      ],
+      "answer": 2,
+      "explain": "because 後面就是原因：她必須去台南看奶奶，而且奶奶身體不舒服。(She has a bad cold.) 是奶奶不舒服，不是琳達感冒；(She doesn't like parties.) 信中說希望艾咪玩得開心，沒有不喜歡；(She has to buy a gift in Tainan.) 禮物是星期一再給，與去台南無關。答案是 She has to visit her sick grandmother.",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-09-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "信件推論",
+      "q": "Dear Uncle Ben,\nThank you for the lovely scarf you sent me for my birthday. The color is my favorite, and it keeps my neck warm in the cold weather. I wore it to school today, and my classmates said it looked great. I can't wait to see you at New Year.\nLove,\nKate\n\nWhat can we learn from the card?",
+      "choices": [
+        "Kate bought the scarf by herself.",
+        "Kate got the scarf for Christmas.",
+        "Kate doesn't like the color of the scarf.",
+        "Kate's classmates liked her scarf."
+      ],
+      "answer": 3,
+      "explain": "Kate 說同學都說圍巾好看，所以同學喜歡她的圍巾。(Kate bought the scarf by herself.) 圍巾是叔叔寄的；(Kate got the scarf for Christmas.) 信中說是生日禮物；(Kate doesn't like the color of the scarf.) 她說這個顏色是她的最愛。答案是 Kate's classmates liked her scarf.",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-09-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "寫信人感受",
+      "q": "Dear Amy,\nThank you for inviting me. I'm sorry that I can't come to your party because I have to visit my grandmother in Tainan. She is not feeling well. I hope you have a great time. I'll give you a gift on Monday.\nLove,\nLinda\n\nHow does Linda probably feel?",
+      "choices": [
+        "Sorry and worried",
+        "Angry and bored",
+        "Excited and proud",
+        "Surprised and afraid"
+      ],
+      "answer": 0,
+      "explain": "Linda 說 I'm sorry，表示不能參加覺得抱歉，奶奶身體不舒服，也讓她擔心。(Angry and bored) 信中沒有生氣或無聊的語氣；(Excited and proud) 她無法參加，也沒有值得驕傲的事；(Surprised and afraid) 沒有驚訝或害怕的線索。答案是 Sorry and worried。",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-09-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "寫信目的",
+      "q": "Dear Sir,\nI bought a pair of headphones from your store last week. After two days, the left side stopped working. I would like to change them for a new pair. I have the receipt with me. Please let me know when I can come to the store.\nYours,\nJack Lin\n（receipt 收據）\n\nWhat does Jack want the store to do?",
+      "choices": [
+        "Fix the old headphones for free",
+        "Give him a new pair of headphones",
+        "Give him his money back",
+        "Send him the receipt"
+      ],
+      "answer": 1,
+      "explain": "Jack 說 I would like to change them for a new pair，要求的是換一副新的。(Fix the old headphones for free) 他要的是新的，不是修理；(Give him his money back) 他沒有要求退錢；(Send him the receipt) 收據在他自己手上，是他要帶去店裡的。答案是 Give him a new pair of headphones。",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    },
+    {
+      "id": "e8-09-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "猜字義",
+      "q": "Dear Uncle Ben,\nThank you for the lovely scarf you sent me for my birthday. The color is my favorite, and it keeps my neck warm in the cold weather. I wore it to school today, and my classmates said it looked great. I can't wait to see you at New Year.\nLove,\nKate\n\nWhat does \"lovely\" mean in the card?",
+      "choices": [
+        "Very old",
+        "Very big",
+        "Very nice",
+        "Very cheap"
+      ],
+      "answer": 2,
+      "explain": "後面說顏色是最愛、保暖、同學稱讚，都是正面評價，所以 lovely 是「很棒、可愛的」。(Very old) 與 (Very big) 沒有任何線索，也不像稱讚；(Very cheap) 信中沒有談到價錢，且「便宜」不是感謝時稱讚禮物的語氣。答案是 Very nice。",
+      "codes": [
+        "Ae-Ⅳ-4"
+      ]
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「英文閱讀理解」",
+      "url": "https://www.junyiacademy.org/search?q=%E8%8B%B1%E6%96%87%E9%96%B1%E8%AE%80%E7%90%86%E8%A7%A3"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

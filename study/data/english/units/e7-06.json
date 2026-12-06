@@ -1,0 +1,224 @@
+{
+  "id": "e7-06",
+  "subject": "english",
+  "grade": 7,
+  "order": 6,
+  "title": "介系詞與 there be 句型",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：表示場所與時間的介系詞（in/on/at/under/next to/in front of/between 等）；以 there 為主的引介句）"
+    }
+  ],
+  "intro": "介系詞表示時間與地點，there be 句型用來說「某處有某物」。會考常考 in、on、at 的分辨、方位介系詞，以及 there is/are 的主詞配合、否定疑問和 there be 與 have 的區別。",
+  "sections": [
+    {
+      "title": "時間介系詞 in / on / at",
+      "points": [
+        "**at** + 時刻或一個點：at 7 o'clock、at noon、at night。例：The class begins **at** 8:00.（課八點開始。）",
+        "**on** + 日期、星期、某天的早晚：on May 5th、on Monday、on Sunday morning。例：We have a test **on** Friday.（我們星期五有考試。）",
+        "**in** + 月份、季節、年份、一天中的時段：in June、in summer、in 2024、in the morning。例：It is hot **in** July.（七月很熱。）",
+        "常見錯誤：in Monday、at the morning 都是錯的，要寫 **on** Monday、**in** the morning。"
+      ]
+    },
+    {
+      "title": "地點與方位介系詞",
+      "points": [
+        "**in** 在……裡面，**on** 在……上面（接觸表面），**under** 在……下面。例：The book is **on** the desk.（書在桌上。）",
+        "**in front of** 在……前面、**behind** 在……後面、**next to** 在……旁邊。例：The bank is **next to** the school.（銀行在學校旁邊。）",
+        "**between A and B** 在兩者之間。例：Amy sits **between** Tom and Jack.（Amy 坐在 Tom 和 Jack 中間。）",
+        "**at** 用在較小的定點或活動場所：at home、at school、at the bus stop。例：Dad is **at** home now.（爸爸現在在家。）"
+      ]
+    },
+    {
+      "title": "There be 句型",
+      "points": [
+        "There is + 單數或不可數名詞；There are + 複數名詞。例：**There is** a cat on the sofa.（沙發上有一隻貓。）**There are** two eggs in the bowl.（碗裡有兩顆蛋。）",
+        "不可數名詞用 is：There **is** some milk in the glass.（杯子裡有一些牛奶。）",
+        "主詞是後面的名詞，不是 there。多個名詞時，be 動詞和最靠近的那個名詞一致。",
+        "常見錯誤：There have a park near my house. 錯，要寫 There **is** a park near my house.（我家附近有一座公園。）"
+      ]
+    },
+    {
+      "title": "否定、疑問與 have 的分辨",
+      "points": [
+        "否定：There **isn't** / **aren't**，any 常用在否定句與疑問句。例：There **aren't any** students in the room.（教室裡沒有學生。）",
+        "疑問：**Is there** / **Are there** …? 簡答 Yes, there is. / No, there isn't. 例：**Is there** a bank near here?（這附近有銀行嗎？）",
+        "**there be** 表示「某處存在某物」；**have/has** 表示「某人或某物擁有」。例：Our school **has** a big gym.（我們學校有一座大體育館。）",
+        "兩者不能同時出現：不要寫 There has / There have，也不要寫 Our school there is。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "at / on / in 時間",
+      "body": "at 時刻、on 日期與星期、in 月份季節年份"
+    },
+    {
+      "name": "in the morning",
+      "body": "早上、下午、晚上都用 in：in the morning/afternoon/evening；at night"
+    },
+    {
+      "name": "方位介系詞",
+      "body": "in、on、under、in front of、behind、next to、between"
+    },
+    {
+      "name": "There is / are",
+      "body": "There is + 單數或不可數；There are + 複數"
+    },
+    {
+      "name": "否定與疑問",
+      "body": "There isn't / aren't；Is / Are there …?"
+    },
+    {
+      "name": "there be vs have",
+      "body": "there be 說「有」存在；have 說「擁有」"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-06-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "時間介系詞",
+      "q": "My English class starts _____ 9 o'clock.",
+      "choices": [
+        "in",
+        "on",
+        "at",
+        "of"
+      ],
+      "answer": 2,
+      "explain": "後面是時刻 9 o'clock，要用 at。in 用於月份、年份、一天中的時段；on 用於日期和星期；of 不能表示時間點。答案是 at。例：We have lunch at noon.（我們中午吃午餐。）"
+    },
+    {
+      "id": "e7-06-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "地點介系詞",
+      "q": "A: Where is my ball?\nB: It's _____ the box. Look, you can see it inside.",
+      "choices": [
+        "in",
+        "on",
+        "at",
+        "under"
+      ],
+      "answer": 0,
+      "explain": "B 說球在箱子「裡面」，要用 in。on 是在箱子表面上面；at 用於定點，不是容器內部；under 是在箱子下面，都與「在裡面」不合。答案是 in。"
+    },
+    {
+      "id": "e7-06-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "There be 主詞配合",
+      "q": "There _____ three eggs in the fridge.",
+      "choices": [
+        "is",
+        "has",
+        "have",
+        "are"
+      ],
+      "answer": 3,
+      "explain": "three eggs 是複數名詞，there be 句型要用 There are。is 和複數不一致；has 和 have 都不能與 there 連用。答案是 are。"
+    },
+    {
+      "id": "e7-06-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "時間介系詞",
+      "q": "The Dragon Boat Festival is _____ June this year.",
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "answer": 1,
+      "explain": "June 是月份，月份前用 in。on 用在日期或星期；at 用在時刻；to 不能這樣表示月份。答案是 in。例：My birthday is in June.（我的生日在六月。）"
+    },
+    {
+      "id": "e7-06-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "不可數名詞與 there be",
+      "q": "There _____ some water in the glass.",
+      "choices": [
+        "are",
+        "have",
+        "has",
+        "is"
+      ],
+      "answer": 3,
+      "explain": "water 是不可數名詞，視為單數，所以用 There is。are 與不可數名詞不一致；have 和 has 不能和 there 連用。答案是 is。"
+    },
+    {
+      "id": "e7-06-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "there be 與 have",
+      "q": "Our school _____ a big playground. Many students play there.",
+      "choices": [
+        "has",
+        "there is",
+        "have",
+        "are"
+      ],
+      "answer": 0,
+      "explain": "句子的主詞是 Our school，表示「學校擁有」操場，要用 has。there is 會讓句子出現兩個主詞結構，文法不通；have 與單數主詞不一致；are 不能直接接 a big playground。答案是 has。"
+    },
+    {
+      "id": "e7-06-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "there be 疑問句",
+      "q": "A: _____ any milk in the fridge?\nB: No, there isn't.",
+      "choices": [
+        "Are there",
+        "Is there",
+        "Does there",
+        "There is"
+      ],
+      "answer": 1,
+      "explain": "B 回答 there isn't，可知問句是 Is there …?；milk 是不可數名詞，用 is。Are there 與不可數名詞不一致；Does there 不是正確的句型；There is 是直述句，不能拿來發問。答案是 Is there。"
+    },
+    {
+      "id": "e7-06-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "位置介系詞",
+      "q": "Tom, Amy and Jack are standing in line. Tom is in front of Amy, and Jack is behind her. So Amy is _____ Tom and Jack.",
+      "choices": [
+        "behind",
+        "in front of",
+        "between",
+        "under"
+      ],
+      "answer": 2,
+      "explain": "Tom 在 Amy 前面、Jack 在她後面，所以 Amy 在兩人中間，用 between。behind 表示 Amy 在兩人後面，但 Jack 在她後面，所以不對；in front of 表示 Amy 在兩人前面，但 Tom 在她前面，所以不對；under 是「在下面」，與排隊無關。答案是 between。"
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年閱讀試題本第 6 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：介系詞 with 表特徵（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 13 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：介系詞 above（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「介系詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E4%BB%8B%E7%B3%BB%E8%A9%9E"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

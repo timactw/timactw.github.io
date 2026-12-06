@@ -1,0 +1,251 @@
+{
+  "id": "e8-06",
+  "subject": "english",
+  "grade": 8,
+  "order": 6,
+  "title": "不定詞與動名詞",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：不定詞當主詞與受詞、wh-不定詞片語；動名詞當主詞與受詞（like/enjoy/hate+V-ing）、介詞後接 V-ing）"
+    }
+  ],
+  "intro": "不定詞（to + 原形動詞）和動名詞（V-ing）都能當名詞，放在主詞或受詞的位置。會考重點是哪些動詞後面接 to V、哪些接 V-ing，stop／remember 後面接哪一個意思不同，以及介系詞後面一定接 V-ing。",
+  "sections": [
+    {
+      "title": "不定詞（to + 原形動詞）",
+      "points": [
+        "當**受詞**：want、decide、plan、hope、need、learn、would like 後面接 **to V**。例：I **want to** buy a new phone.（我想買新手機。）",
+        "當**主詞**：To learn English is fun.（學英語很有趣。）日常常用 It is + 形容詞 + to V。例：**It is** easy **to** make friends here.（在這裡交朋友很容易。）",
+        "表示目的：用 to V 說明「為了…」。例：He went to the park **to run**.（他去公園跑步。）",
+        "**wh-不定詞**：疑問詞 + to V，如 how to、what to、where to。例：I don't know **how to** use this machine.（我不知道怎麼使用這台機器。）"
+      ]
+    },
+    {
+      "title": "動名詞（V-ing）",
+      "points": [
+        "當**受詞**：enjoy、finish、mind、practice、keep、give up 後面接 **V-ing**。例：She **enjoys reading** comic books.（她喜歡看漫畫。）",
+        "當**主詞**：Swimming is good for your health.（游泳有益健康。）動名詞當主詞視為單數。",
+        "**介系詞後面**一定接 V-ing：be good at、be interested in、look forward to、thank you for、before／after。例：Thank you for **helping** me.（謝謝你幫我。）",
+        "常用片語：be busy V-ing（忙著做）、It's no use V-ing（做…沒用）、can't help V-ing（忍不住）。例：He is **busy cleaning** his room.（他正忙著打掃房間。）"
+      ]
+    },
+    {
+      "title": "兩者皆可與意思有別的動詞",
+      "points": [
+        "like、love、hate、start、begin 後面接 to V 或 V-ing 意思差不多。例：I like **to swim** / **swimming**.（我喜歡游泳。）",
+        "**stop to V**：停下來去做另一件事；**stop V-ing**：停止正在做的事。例：He stopped **to rest**.（他停下來休息。）He stopped **talking**.（他停止說話。）",
+        "**remember to V**：記得要去做；**remember V-ing**：記得做過。例：Remember **to lock** the door.（記得要鎖門。）I remember **locking** the door.（我記得鎖過門了。）",
+        "forget 的用法與 remember 對應：forget to V（忘了要做）、forget V-ing（忘了做過）。"
+      ]
+    },
+    {
+      "title": "常見錯誤整理",
+      "points": [
+        "enjoy to swim（錯）→ enjoy **swimming**。want going（錯）→ want **to go**。",
+        "介系詞 to 後面要接 V-ing：look forward to **seeing** you。這個 to 是介系詞，不是不定詞的 to。",
+        "mind 後面接 V-ing：Would you mind **closing** the window?（你介意關窗嗎？）",
+        "否定的不定詞：not to V。例：Tom decided **not to go**.（Tom 決定不去。）"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "接 to V 的動詞",
+      "body": "want, decide, plan, hope, need, learn, would like"
+    },
+    {
+      "name": "接 V-ing 的動詞",
+      "body": "enjoy, finish, mind, practice, keep, give up"
+    },
+    {
+      "name": "介系詞後面",
+      "body": "一律接 V-ing：good at, interested in, thank you for"
+    },
+    {
+      "name": "stop 的差別",
+      "body": "stop to V 停下來去做；stop V-ing 停止做"
+    },
+    {
+      "name": "remember 的差別",
+      "body": "remember to V 記得要做；remember V-ing 記得做過"
+    },
+    {
+      "name": "wh-不定詞",
+      "body": "how to、what to、where to + 原形動詞"
+    },
+    {
+      "name": "look forward to",
+      "body": "to 是介系詞，後面接 V-ing"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-06-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "want to V",
+      "q": "Tom wants _____ a doctor in the future.",
+      "choices": [
+        "be",
+        "being",
+        "to be",
+        "is"
+      ],
+      "answer": 2,
+      "explain": "want 後面要接不定詞 to + 原形動詞，所以是 to be。be 少了 to；being 是動名詞，不是 want 的搭配；is 是 be 動詞現在式，不能直接接在 wants 後面。例：I want to be a teacher.（我想當老師。）答案是 to be",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-06-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "enjoy V-ing",
+      "q": "My sister enjoys _____ pop songs in the shower.",
+      "choices": [
+        "singing",
+        "to sing",
+        "sing",
+        "sang"
+      ],
+      "answer": 0,
+      "explain": "enjoy 後面要接動名詞 V-ing，所以是 singing。to sing 是不定詞，enjoy 不接不定詞；sing 是原形；sang 是過去式，都不能直接放在 enjoys 後面。答案是 singing",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-06-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "decide to V",
+      "q": "Mom decided _____ a new TV for the living room.",
+      "choices": [
+        "buying",
+        "buy",
+        "bought",
+        "to buy"
+      ],
+      "answer": 3,
+      "explain": "decide 後面接不定詞 to + 原形動詞，所以是 to buy。buying 是動名詞，decide 不接動名詞；buy 少了 to；bought 是過去式，也不對。答案是 to buy",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-06-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "remember to V",
+      "q": "Please remember _____ the door when you leave. It's very important.",
+      "choices": [
+        "locking",
+        "to lock",
+        "lock",
+        "locked"
+      ],
+      "answer": 1,
+      "explain": "句意是「離開時要記得鎖門」，鎖門還沒發生，要用 remember to V，所以是 to lock。locking 表示記得已經鎖過；lock 少了 to；locked 是過去式，不能放在 remember 後面。答案是 to lock",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-06-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "介系詞後接 V-ing",
+      "q": "Are you good at _____ English songs?",
+      "choices": [
+        "sing",
+        "to sing",
+        "sang",
+        "singing"
+      ],
+      "answer": 3,
+      "explain": "at 是介系詞，後面要接名詞或動名詞，所以是 singing。sing 是原形；to sing 是不定詞；sang 是過去式，都不能放在介系詞後面。例：He is good at drawing.（他很會畫畫。）答案是 singing",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-06-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "stop to V",
+      "q": "I stopped _____ some water because I was thirsty.",
+      "choices": [
+        "to drink",
+        "drinking",
+        "drink",
+        "drank"
+      ],
+      "answer": 0,
+      "explain": "句意是「我停下來去喝水，因為口渴」，用 stop to V 表示停下手邊的事去做另一件事，所以是 to drink。stopped drinking 是停止喝水，與口渴矛盾；drink 少了 to；drank 是過去式，不能這樣放。答案是 to drink",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-06-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "不定詞動名詞辨正",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "He finished to clean the kitchen.",
+        "Would you mind to close the window?",
+        "My dad is busy cooking dinner now.",
+        "I hope seeing you again soon."
+      ],
+      "answer": 2,
+      "explain": "be busy V-ing 是固定用法，所以 busy cooking 正確。finish 後面要接動名詞，不是 to clean；mind 後面也要接動名詞，應為 Would you mind closing；hope 後面接 to V，應為 hope to see。答案是 My dad is busy cooking dinner now.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-06-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "wh-不定詞",
+      "q": "A: Do you know how _____ to the train station?\nB: Sure. Go straight and turn right.",
+      "choices": [
+        "get",
+        "to get",
+        "getting",
+        "got"
+      ],
+      "answer": 1,
+      "explain": "how 後面接不定詞 to + 原形動詞，組成 wh-不定詞片語，所以是 to get。get 少了 to；getting 是動名詞，不能放在 how 後面；got 是過去式，也不合。例：I don't know how to cook.（我不會煮菜。）答案是 to get",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "114 年閱讀試題本第 4 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：enjoy 接動名詞（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「不定詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E4%B8%8D%E5%AE%9A%E8%A9%9E"
+    },
+    {
+      "label": "均一教育平台：搜尋「動名詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E5%8B%95%E5%90%8D%E8%A9%9E"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

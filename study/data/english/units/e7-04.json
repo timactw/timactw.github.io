@@ -1,0 +1,238 @@
+{
+  "id": "e7-04",
+  "subject": "english",
+  "grade": 7,
+  "order": 4,
+  "title": "Wh- 問句與疑問詞",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：WH- 問句：what/who/where/when/why/how/which；how old／what time／how many／how much）"
+    }
+  ],
+  "intro": "Wh- 問句用疑問詞問時間、地點、人物、原因、方式等，回答要對得上問的內容。會考常考疑問詞的選用、how 開頭的片語（how many、how much、how old），以及 what time 與 which 的用法。",
+  "sections": [
+    {
+      "title": "基本疑問詞",
+      "points": [
+        "**what** 問事物：What is this?（這是什麼？）　**who** 問人：Who is that boy?（那個男孩是誰？）",
+        "**where** 問地點：Where do you live?（你住在哪裡？）　**when** 問時間：When is your birthday?（你的生日是什麼時候？）",
+        "**why** 問原因，用 because 回答：Why are you late? — Because I missed the bus.（你為什麼遲到？因為我錯過公車。）",
+        "**how** 問方式或狀況：How do you go to school? — By bike.（你怎麼去上學？騎腳踏車。）"
+      ]
+    },
+    {
+      "title": "How 開頭的問句",
+      "points": [
+        "**how many** + 複數可數名詞：How **many** brothers does Kevin have?（凱文有幾個兄弟？）",
+        "**how much** + 不可數名詞或問價錢：How **much** is this jacket? — It's 800 dollars.（這件夾克多少錢？800 元。）",
+        "**how old** 問年齡：How **old** is your sister? — She is twelve.（你姊姊幾歲？十二歲。）",
+        "**how often** 問頻率、**how long** 問時間長度、**how far** 問距離。例：How **often** do you swim? — Twice a week.（你多常游泳？一週兩次。）"
+      ]
+    },
+    {
+      "title": "What 與 Which 的差異",
+      "points": [
+        "**what time** 問幾點，回答用 at：What time does the movie start? — At 7:30.（電影幾點開始？七點半。）",
+        "**what day** 問星期幾，**what date** 問幾月幾號。例：What day is it today? — It's Friday.（今天星期幾？星期五。）",
+        "**what** 沒有限定範圍；**which** 在已知的幾個選項中選一個。例：**Which** do you like better, tea or milk?（茶和牛奶你比較喜歡哪個？）",
+        "**which of** 後面接範圍：**Which of** these two books is yours?（這兩本書哪一本是你的？）",
+        "**whose** 問誰的：**Whose** bag is this? — It's Amy's.（這是誰的書包？艾咪的。）"
+      ]
+    },
+    {
+      "title": "Wh- 問句的結構與回應",
+      "points": [
+        "一般動詞的 Wh- 問句：疑問詞 + do／does + 主詞 + 原形動詞。例：**Where does** she **work**?（她在哪裡工作？）",
+        "be 動詞的 Wh- 問句：疑問詞 + be + 主詞。例：**Why is** Tina so happy?（蒂娜為什麼這麼開心？）",
+        "問主詞（誰做了這件事）時，疑問詞本身就是主詞，不借助 do／does，動詞用三單。例：**Who plays** the piano?（誰彈鋼琴？）",
+        "回答要對準問的內容：問 Who 答人、問 Where 答地點、問 Why 用 Because 開頭。不用 Yes／No 回答 Wh- 問句。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "疑問詞",
+      "body": "what 事物；who 人；where 地點；when 時間；why 原因；how 方式；which 選一個"
+    },
+    {
+      "name": "how many 與 how much",
+      "body": "how many + 可數複數；how much + 不可數或問價錢"
+    },
+    {
+      "name": "how 片語",
+      "body": "how old 年齡；how often 頻率；how long 長度；how far 距離"
+    },
+    {
+      "name": "what time",
+      "body": "問幾點，答 At + 時刻"
+    },
+    {
+      "name": "which 與 what",
+      "body": "which 在有限選項中選；what 沒有範圍"
+    },
+    {
+      "name": "Wh- 問句結構",
+      "body": "疑問詞 + do／does + 主詞 + 原形動詞；be 動詞則是疑問詞 + be + 主詞"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-04-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "疑問詞 when",
+      "q": "_____ is your birthday? — It's May 5th.",
+      "choices": [
+        "Where",
+        "Who",
+        "Why",
+        "When"
+      ],
+      "answer": 3,
+      "explain": "回答 May 5th 是日期，所以問的是時間，要用 When。Where 問地點；Who 問人；Why 問原因，都無法用日期回答。答案是 When",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-04-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "疑問詞 who",
+      "q": "_____ is that tall boy? — He's my cousin, Ken.",
+      "choices": [
+        "What",
+        "Who",
+        "Where",
+        "When"
+      ],
+      "answer": 1,
+      "explain": "回答是「我的表哥肯」，指的是人，所以問句用 Who。What 問事物；Where 問地點；When 問時間，都對不上這個回答。答案是 Who",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-04-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "疑問詞 how",
+      "q": "_____ do you go to school? — By bike.",
+      "choices": [
+        "How",
+        "What",
+        "Who",
+        "Why"
+      ],
+      "answer": 0,
+      "explain": "By bike 是交通方式，問方式用 How。What 問事物；Who 問人；Why 問原因，答案要用 Because。答案是 How",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-04-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "what time",
+      "q": "_____ does the movie start? — At 7:30.",
+      "choices": [
+        "How",
+        "What day",
+        "What time",
+        "Where"
+      ],
+      "answer": 2,
+      "explain": "回答 At 7:30 是時刻，問幾點要用 What time。How 與 Where 分別問方式與地點；What day 問星期幾，回答應該是 Monday 這類說法。答案是 What time",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-04-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "how many",
+      "q": "_____ brothers does Kevin have? — Two.",
+      "choices": [
+        "How much",
+        "How many",
+        "How old",
+        "How often"
+      ],
+      "answer": 1,
+      "explain": "brothers 是可數複數名詞，回答 Two 是數量，要用 How many。How much 接不可數名詞或問價錢；How old 問年齡；How often 問頻率。答案是 How many",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-04-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "how much",
+      "q": "_____ is this jacket? — It's 800 dollars.",
+      "choices": [
+        "How many",
+        "How long",
+        "How old",
+        "How much"
+      ],
+      "answer": 3,
+      "explain": "回答是價錢，問價錢用 How much。How many 問數量，後面要接可數名詞，沒有 is this jacket 的用法；How long 問長度或時間；How old 問年齡。答案是 How much",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-04-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "which 的用法",
+      "q": "_____ of these two books is yours?",
+      "choices": [
+        "What",
+        "Who",
+        "Which",
+        "Where"
+      ],
+      "answer": 2,
+      "explain": "句中有 of these two books，表示在兩本書中選一本，要用 Which。What 沒有限定範圍，後面不接 of 加範圍；Who 問人；Where 問地點。答案是 Which",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-04-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "疑問詞選用",
+      "q": "Which question can get the answer \"She is my English teacher.\"?",
+      "choices": [
+        "Who is that woman?",
+        "How is that woman?",
+        "Where is that woman?",
+        "Why is that woman?"
+      ],
+      "answer": 0,
+      "explain": "回答說明這個人的身分，所以問題是 Who is that woman?。How is 是問狀況，回答會是 She is fine；Where 問地點，回答要講地方；Why 問原因，回答要用 Because。答案是 Who is that woman?",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": []
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「疑問詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E7%96%91%E5%95%8F%E8%A9%9E"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

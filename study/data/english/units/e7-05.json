@@ -1,0 +1,229 @@
+{
+  "id": "e7-05",
+  "subject": "english",
+  "grade": 7,
+  "order": 5,
+  "title": "現在進行式與祈使句",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：現在進行式的直述、否定、疑問及答句；祈使句的基本句型）"
+    }
+  ],
+  "intro": "現在進行式（be 動詞 + V-ing）談「現在正在做」的事；祈使句用來下指令、勸告或邀請。會考常考 V-ing 拼字、be 動詞與主詞配合、疑問與簡答，以及 Don't、Let's 的句型。",
+  "sections": [
+    {
+      "title": "現在進行式的形式",
+      "points": [
+        "肯定句：主詞 + **am / is / are** + V-ing。例：Tom **is reading** a book now.（Tom 現在正在看書。）",
+        "否定句：be 動詞後面加 **not**。例：They **aren't playing** baseball.（他們不是在打棒球。）",
+        "疑問句：把 be 動詞移到句首，簡答也用 be 動詞。例：**Are** you **sleeping**? — No, I'm not.（你在睡覺嗎？不，我沒有。）",
+        "常見錯誤：漏掉 be 動詞（She reading. 錯）或把 be 動詞和一般動詞混用（She is reads. 錯），要寫成 She **is reading**.（她正在看書。）",
+        "常搭配的時間詞：now、right now、at the moment，還有句首的 Look! 和 Listen!。例：Listen! The baby **is crying**.（聽！小嬰兒在哭。）"
+      ]
+    },
+    {
+      "title": "V-ing 的拼字規則",
+      "points": [
+        "一般動詞直接加 -ing：play → play**ing**、eat → eat**ing**。例：The kids are **eating** lunch.（孩子們正在吃午餐。）",
+        "字尾是不發音的 e：去 e 再加 -ing，如 write → writ**ing**、make → mak**ing**。例：Mom is **making** a cake.（媽媽正在做蛋糕。）",
+        "一個母音加一個子音結尾的短音節：重複字尾再加 -ing，如 run → run**ning**、sit → sit**ting**、swim → swim**ming**。例：The boy is **running**.（男孩正在跑步。）",
+        "字尾 ie 要變 y 再加 -ing：lie → l**ying**、die → d**ying**。"
+      ]
+    },
+    {
+      "title": "不能用進行式的動詞",
+      "points": [
+        "表示狀態、感覺、擁有的動詞通常不用進行式：know、like、love、want、have（有）、need、see（看見）。例：I **know** the answer.（我知道答案。）不寫 I am knowing。",
+        "動作動詞才用進行式，如 play、read、eat、sleep。例：He **is sleeping** now.（他現在在睡覺。）",
+        "分辨：習慣用現在簡單式，正在進行用進行式。例：I **play** tennis every Sunday.（我每個星期天打網球。）I **am playing** tennis now.（我現在正在打網球。）"
+      ]
+    },
+    {
+      "title": "祈使句",
+      "points": [
+        "肯定祈使句：直接用原形動詞開頭，省略主詞 you。例：**Open** the door, please.（請把門打開。）",
+        "否定祈使句：**Don't** + 原形動詞。例：**Don't run** in the hallway.（不要在走廊上跑。）",
+        "有 be 動詞時用 **Be**，否定用 **Don't be**。例：**Be** quiet. / **Don't be** late.（請安靜。／不要遲到。）",
+        "邀請對方一起做：**Let's** + 原形動詞（否定 Let's not + 原形動詞）。例：**Let's go** to the park.（我們去公園吧。）",
+        "常見錯誤：Don't to run、Not run、Let's to go 都是錯的，不要在原形動詞前加 to。"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "進行式公式",
+      "body": "主詞 + am/is/are + V-ing"
+    },
+    {
+      "name": "去 e 加 -ing",
+      "body": "make → making、write → writing、take → taking"
+    },
+    {
+      "name": "重複字尾",
+      "body": "run → running、sit → sitting、swim → swimming"
+    },
+    {
+      "name": "ie 變 y",
+      "body": "lie → lying、die → dying"
+    },
+    {
+      "name": "不用進行式",
+      "body": "know、like、love、want、need、have（有）"
+    },
+    {
+      "name": "否定祈使句",
+      "body": "Don't + 原形動詞；Don't be + 形容詞"
+    },
+    {
+      "name": "邀請句型",
+      "body": "Let's + 原形動詞（Let's not + 原形動詞）"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-05-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "現在進行式形式",
+      "q": "Look! The children _____ in the park now.",
+      "choices": [
+        "play",
+        "are playing",
+        "is playing",
+        "playing"
+      ],
+      "answer": 1,
+      "explain": "句首有 Look! 和 now，表示「正在進行」，要用 be 動詞 + V-ing；主詞 The children 是複數，be 動詞用 are。play 是現在簡單式，不合「正在」；is playing 的 be 動詞與複數主詞不一致；playing 缺少 be 動詞。答案是 are playing。"
+    },
+    {
+      "id": "e7-05-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "V-ing 拼字",
+      "q": "My brother is _____ a letter to his friend.",
+      "choices": [
+        "writeing",
+        "writting",
+        "writed",
+        "writing"
+      ],
+      "answer": 3,
+      "explain": "write 字尾是不發音的 e，加 -ing 時要去掉 e，變成 writing。writeing 沒有去 e；writting 多重複了 t（只有短音節如 sit 才重複字尾）；writed 是過去式的錯誤寫法，而且 is 後面要接 V-ing。答案是 writing。例：She is writing an email.（她正在寫電子郵件。）"
+    },
+    {
+      "id": "e7-05-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "否定祈使句",
+      "q": "_____ run in the hallway. It's dangerous.",
+      "choices": [
+        "Don't",
+        "Doesn't",
+        "Not",
+        "Aren't"
+      ],
+      "answer": 0,
+      "explain": "祈使句的否定是 Don't + 原形動詞，這裡要勸人不要在走廊跑。Doesn't 只用在第三人稱單數主詞的一般句；Not run 不是正確的祈使句形式；Aren't 後面不能直接接原形動詞 run。答案是 Don't。"
+    },
+    {
+      "id": "e7-05-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "現在進行式疑問句",
+      "q": "A: _____ your sister watching TV?\nB: No, she isn't. She is doing her homework.",
+      "choices": [
+        "Does",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "answer": 2,
+      "explain": "B 的簡答用 isn't，可知問句用 be 動詞；主詞 your sister 是第三人稱單數，所以用 Is。Does 和 Do 後面要接原形動詞，不能接 watching；Are 與單數主詞不一致。答案是 Is。"
+    },
+    {
+      "id": "e7-05-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "Let's 句型",
+      "q": "It's sunny today. _____ go to the beach!",
+      "choices": [
+        "Let",
+        "Let's",
+        "Let we",
+        "Let's to"
+      ],
+      "answer": 1,
+      "explain": "邀請對方一起做某事用 Let's + 原形動詞。Let 單獨使用缺少 us 的縮寫；Let we 的代名詞應為受格 us；Let's to go 在原形動詞前多加了 to。答案是 Let's。例：Let's play basketball.（我們來打籃球吧。）"
+    },
+    {
+      "id": "e7-05-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "不用進行式的動詞",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "We are knowing his name.",
+        "She is wanting some water.",
+        "My dog is sleeping under the table.",
+        "He is liking comic books."
+      ],
+      "answer": 2,
+      "explain": "know、want、like 是表示狀態或感覺的動詞，一般不用進行式，所以 are knowing、is wanting、is liking 都不自然。sleep 是動作動詞，可以用進行式表示正在睡。答案是 My dog is sleeping under the table."
+    },
+    {
+      "id": "e7-05-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "否定祈使句 be",
+      "q": "The baby is sleeping. _____ so loud, please.",
+      "choices": [
+        "Be not",
+        "Not be",
+        "Don't",
+        "Don't be"
+      ],
+      "answer": 3,
+      "explain": "祈使句中 be 動詞要用原形 be，否定時寫成 Don't be + 形容詞。Be not 和 Not be 都不是現代英語的正確否定祈使句；只寫 Don't 的話，後面接 so loud 缺少動詞。答案是 Don't be。"
+    },
+    {
+      "id": "e7-05-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "現在進行式疑問句",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "What does Jack doing now?",
+        "What is Jack doing now?",
+        "What Jack is doing now?",
+        "What is Jack do now?"
+      ],
+      "answer": 1,
+      "explain": "疑問詞問句的順序是：疑問詞 + be 動詞 + 主詞 + V-ing。does 後面不能接 doing；What Jack is doing 是直述句語序，不能拿來直接發問；What is Jack do 的 do 要改成 doing。答案是 What is Jack doing now?"
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年閱讀試題本第 19 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：現在進行式（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 11 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：祈使句 make sure（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「現在進行式」",
+      "url": "https://www.junyiacademy.org/search?q=%E7%8F%BE%E5%9C%A8%E9%80%B2%E8%A1%8C%E5%BC%8F"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

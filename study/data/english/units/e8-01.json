@@ -1,0 +1,266 @@
+{
+  "id": "e8-01",
+  "subject": "english",
+  "grade": 8,
+  "order": 1,
+  "title": "過去簡單式",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：過去式：be 動詞的過去簡單式、規則與不規則動詞的過去式及其否定、疑問、答句）"
+    }
+  ],
+  "intro": "過去簡單式用來說已經結束的事。會考常考 be 動詞的 was／were、動詞過去式的拼法與不規則變化，以及 did 的否定句與疑問句，還有 yesterday、last week、ago 等過去時間詞。",
+  "sections": [
+    {
+      "title": "be 動詞的過去式：was / were",
+      "points": [
+        "I、he、she、it 與單數名詞用 **was**；you、we、they 與複數名詞用 **were**。Tom **was** at home.（湯姆在家。）They **were** tired.（他們很累。）",
+        "否定：was not＝**wasn't**，were not＝**weren't**。I **wasn't** in the classroom.（我不在教室。）",
+        "疑問：Was／Were 放句首。**Were** you at school yesterday?（你昨天在學校嗎？）Yes, I **was**.（是，我在。）",
+        "句中有 was／were 就**不再加 did**。✗ Did you were sick? ✓ Were you sick?（你生病了嗎？）"
+      ]
+    },
+    {
+      "title": "規則動詞的 -ed 拼法",
+      "points": [
+        "一般動詞加 **-ed**：play → played、watch → watched。She **watched** TV last night.（她昨晚看電視。）",
+        "字尾是 e 只加 **-d**：like → liked、live → lived。",
+        "**子音＋y** 去 y 加 -ied：study → studied、cry → cried；**母音＋y** 直接加 -ed：play → played。",
+        "**短母音＋單子音** 重複字尾再加 -ed：stop → stopped、plan → planned。He **stopped** at the door.（他在門口停下來。）"
+      ]
+    },
+    {
+      "title": "常用不規則動詞",
+      "points": [
+        "go → **went**、have → **had**、see → **saw**、eat → **ate**、make → **made**、buy → **bought**。I **went** to the market.（我去了市場。）",
+        "come → **came**、take → **took**、write → **wrote**、sing → **sang**、get → **got**、say → **said**。",
+        "不規則動詞要**逐個背**，不能加 -ed。✗ goed、✗ buyed、✗ maked。",
+        "read 過去式拼法不變，但唸成 /rɛd/。I **read** a book last night.（我昨晚讀了一本書。）"
+      ]
+    },
+    {
+      "title": "did 的否定句與疑問句",
+      "points": [
+        "否定：**did not（didn't）＋原形動詞**。She **didn't go** to school yesterday.（她昨天沒去上學。）✗ didn't went。",
+        "疑問：**Did ＋ 主詞 ＋ 原形動詞？** **Did** you **eat** breakfast?（你吃早餐了嗎？）簡答 Yes, I **did**. / No, I **didn't**.",
+        "疑問詞問句：疑問詞 ＋ did ＋ 主詞 ＋ 原形。**Where did** you **buy** the bag?（你在哪裡買那個包包？）助動詞 did 已經表示過去，動詞用原形。",
+        "要確定句子只有**一個**表示過去的地方：did 後面動詞不再變化。"
+      ]
+    },
+    {
+      "title": "過去時間詞",
+      "points": [
+        "常見：**yesterday**（昨天）、**last night／week／year**、**two days ago**（兩天前）、**in 2020**、**just now**（剛才）。",
+        "I met Linda **three days ago**.（我三天前遇到琳達。）",
+        "出現明確的過去時間詞，就用過去簡單式，不用現在式或現在完成式。✗ I have gone there last Sunday.",
+        "**when** 問過去的時間時也用過去式：When did the concert begin?（演唱會什麼時候開始？）"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "be 過去式",
+      "body": "I/he/she/it → was；you/we/they → were"
+    },
+    {
+      "name": "否定縮寫",
+      "body": "wasn't、weren't、didn't"
+    },
+    {
+      "name": "-ed 拼法",
+      "body": "e 結尾加 d；子音＋y 變 ied；短母音＋單子音重複字尾"
+    },
+    {
+      "name": "不規則動詞",
+      "body": "go-went、have-had、see-saw、eat-ate、make-made、buy-bought、come-came"
+    },
+    {
+      "name": "did 句型",
+      "body": "did＋原形：Did you…？／didn't＋原形"
+    },
+    {
+      "name": "過去時間詞",
+      "body": "yesterday、last…、…ago、in＋過去年份、just now"
+    },
+    {
+      "name": "易錯",
+      "body": "didn't went、goed、Did you were 都是錯的"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-01-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "be 動詞過去式",
+      "q": "Tom _____ at home last night.",
+      "choices": [
+        "is",
+        "was",
+        "were",
+        "be"
+      ],
+      "answer": 1,
+      "explain": "last night 是過去時間，主詞 Tom 是單數第三人稱，be 動詞用 was。(is) 是現在式；(were) 用在複數或 you；(be) 是原形，不能直接當動詞。答案是 was。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-01-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "不規則過去式",
+      "q": "Amy _____ to the night market with her mother yesterday.",
+      "choices": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "answer": 3,
+      "explain": "yesterday 表示過去，go 的過去式是不規則的 went。(go) 與 (goes) 是現在式；(going) 少了助動詞 be，不能單獨當動詞。答案是 went。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-01-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "did 否定句",
+      "q": "We _____ TV last night because we had a lot of homework.",
+      "choices": [
+        "didn't watch",
+        "don't watch",
+        "didn't watched",
+        "not watched"
+      ],
+      "answer": 0,
+      "explain": "last night 表示過去，因為功課多所以沒看電視，用 didn't ＋原形動詞。(don't watch) 是現在式；(didn't watched) 動詞沒有改回原形；(not watched) 缺少助動詞 did。答案是 didn't watch。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-01-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "-ed 拼法",
+      "q": "The baby _____ loudly when the dog barked.",
+      "choices": [
+        "cryed",
+        "crys",
+        "cried",
+        "cries"
+      ],
+      "answer": 2,
+      "explain": "when the dog barked 表示過去，cry 字尾是子音加 y，要去 y 加 ied。(cryed) 拼字錯誤；(crys) 與 (cries) 不是過去式。答案是 cried。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-01-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "過去式句型判斷",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "Linda didn't go to school yesterday because she was sick.",
+        "Linda didn't went to school yesterday because she was sick.",
+        "Linda wasn't go to school yesterday because she was sick.",
+        "Linda not go to school yesterday because she was sick."
+      ],
+      "answer": 0,
+      "explain": "didn't 後面接原形 go，because 後面 was sick 也用過去式，整句正確。(didn't went) 重複標示過去；(wasn't go) be 動詞後不能接原形動詞；(not go) 缺少助動詞 didn't。答案是 Linda didn't go to school yesterday because she was sick.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-01-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "was 與不規則動詞",
+      "q": "A: Where were you last Sunday?\nB: I _____ at my grandma's house. We _____ dumplings together.",
+      "choices": [
+        "am / make",
+        "was / made",
+        "were / maked",
+        "was / make"
+      ],
+      "answer": 1,
+      "explain": "last Sunday 是過去，I 搭配 was；make 的過去式是不規則的 made。(am / make) 是現在式；(were / maked) 主詞 I 不能用 were，maked 也不存在；(was / make) 第二個動詞沒有改成過去式。答案是 was / made。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-01-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "過去疑問句",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "Where did you bought the bag?",
+        "What time did the movie started?",
+        "How did Jack broke his leg?",
+        "When did the concert begin?"
+      ],
+      "answer": 3,
+      "explain": "疑問詞後用 did 加主詞，動詞要用原形，When did the concert begin? 正確。(bought)、(started)、(broke) 在 did 之後都應改回原形：buy、start、break。答案是 When did the concert begin?",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-01-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "否定句與不規則動詞",
+      "q": "Yesterday was Linda's birthday. Her friends _____ a birthday song for her, but she _____ know about the party until she opened the door.",
+      "choices": [
+        "sing / didn't",
+        "singed / didn't",
+        "sang / didn't",
+        "sang / doesn't"
+      ],
+      "answer": 2,
+      "explain": "Yesterday 表示過去，sing 的過去式是不規則的 sang；後面否定要用 didn't ＋原形 know。(sing / didn't) 第一個空沒改成過去式；(singed / didn't) 把 sing 加 -ed 是錯的；(sang / doesn't) 第二個空是現在式，與過去時間不合。答案是 sang / didn't。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年閱讀試題本第 17 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：過去簡單式（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 19 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：過去式動詞連接（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 21 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：過去簡單式（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「過去式」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%81%8E%E5%8E%BB%E5%BC%8F"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

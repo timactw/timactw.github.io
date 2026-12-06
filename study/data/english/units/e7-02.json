@@ -1,0 +1,260 @@
+{
+  "id": "e7-02",
+  "subject": "english",
+  "grade": 7,
+  "order": 2,
+  "title": "代名詞與指示詞",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：代名詞：人稱、受格、所有格、所有格代名詞、反身代名詞、one/ones；指示詞 this/that/these/those）"
+    }
+  ],
+  "intro": "代名詞依「在句子裡的位置」有主格、受格、所有格、所有格代名詞與反身代名詞等形式；指示詞則看距離與單複數。會考常考選對格、mine／yours 的用法，以及 one／ones 與 this／these 的分辨。",
+  "sections": [
+    {
+      "title": "人稱代名詞的格",
+      "points": [
+        "主格放在動詞前當主詞：I, you, he, she, it, we, they。例：**She** is my sister.（她是我姊姊。）",
+        "受格放在動詞或介系詞後面：me, you, him, her, it, us, them。例：Please help **me**.（請幫我。）Look at **them**.（看他們。）",
+        "所有格後面一定要接名詞：my, your, his, her, its, our, their。例：This is **my** bag.（這是我的書包。）",
+        "常見錯誤：Linda and **me** went home（錯）→ Linda and **I** went home；Give it to **he**（錯）→ Give it to **him**。"
+      ]
+    },
+    {
+      "title": "所有格代名詞與反身代名詞",
+      "points": [
+        "所有格代名詞＝所有格＋名詞，自己就能當名詞用：mine, yours, his, hers, ours, theirs。例：My bag is old. **Yours** is new.（我的書包很舊，你的是新的。）",
+        "所有格代名詞後面不接名詞：This pen is **mine**（對）；This pen is **mine pen**（錯）。",
+        "反身代名詞：myself, yourself, himself, herself, itself, ourselves, yourselves, themselves。注意單數是 -self，複數是 -selves。",
+        "主詞和受詞是同一個人時用反身代名詞。例：Be careful, or you will hurt **yourself**.（小心點，不然你會傷到自己。）",
+        "by oneself 表示「獨自」。例：He did his homework **by himself**.（他自己一個人做功課。）"
+      ]
+    },
+    {
+      "title": "one、ones 與 it",
+      "points": [
+        "one 代替前面提過的**單數可數**名詞，不特指是哪一個；ones 代替複數。例：I don't like this shirt. Do you have a bigger **one**?（我不喜歡這件襯衫，你有大一點的嗎？）",
+        "it 代替前面提過的**特定**那一個東西。例：I bought a hat yesterday. I like **it** very much.（我昨天買了一頂帽子，我很喜歡它。）",
+        "形容詞後面接 ones 代替複數名詞。例：I like the red shoes better than the blue **ones**.（我喜歡紅鞋勝過藍鞋。）",
+        "不可數名詞不能用 one 代替，直接重複名詞或用 some。"
+      ]
+    },
+    {
+      "title": "指示詞 this、that、these、those",
+      "points": [
+        "this（這個）與 these（這些）指**近處**；that（那個）與 those（那些）指**遠處**。例：**This** is my book, and **that** is yours.（這是我的書，那是你的。）",
+        "單數用 this／that，複數用 these／those，動詞要跟著變。例：**These** are my friends. / **Those** are birds.（這些是我的朋友。／那些是鳥。）",
+        "打電話介紹自己用 This is ...，問對方用 Who is this?，不能說 Who are you?。例：Hello, **this is** Tom.（喂，我是湯姆。）",
+        "指示詞後面接名詞時當形容詞：this boy, those girls。例：**Those** shoes are expensive.（那些鞋子很貴。）"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "人稱代名詞",
+      "body": "主格 I/he/she/they；受格 me/him/her/them；所有格 my/his/her/their"
+    },
+    {
+      "name": "所有格代名詞",
+      "body": "mine, yours, his, hers, ours, theirs；後面不接名詞"
+    },
+    {
+      "name": "反身代名詞",
+      "body": "myself, yourself, himself, herself, itself；複數 ourselves, yourselves, themselves"
+    },
+    {
+      "name": "one 與 ones",
+      "body": "one 代替單數可數名詞；ones 代替複數可數名詞"
+    },
+    {
+      "name": "指示詞",
+      "body": "this／these 指近處；that／those 指遠處；單複數要配合"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-02-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "代名詞主格",
+      "q": "Amy is my friend. _____ is very kind.",
+      "choices": [
+        "Her",
+        "Him",
+        "She",
+        "He"
+      ],
+      "answer": 2,
+      "explain": "空格是句子的主詞，Amy 是女生，要用主格 She。Her 是受格或所有格；Him 與 He 都是男生。答案是 She",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-02-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "代名詞受格",
+      "q": "Please help _____. I can't open the door.",
+      "choices": [
+        "me",
+        "I",
+        "my",
+        "mine"
+      ],
+      "answer": 0,
+      "explain": "help 是動詞，後面接受詞，要用受格 me。I 是主格，不能放在動詞後當受詞；my 後面要接名詞；mine 是所有格代名詞，不能當被幫助的對象。答案是 me",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-02-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "所有格代名詞",
+      "q": "This is Tom's bike. It is _____.",
+      "choices": [
+        "he",
+        "him",
+        "hers",
+        "his"
+      ],
+      "answer": 3,
+      "explain": "Tom 是男生，「是他的」要用所有格代名詞 his。he 是主格，him 是受格，兩者都不能表示擁有；hers 是「她的」，性別不對。答案是 his",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-02-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "所有格代名詞",
+      "q": "My bag is old. _____ is new.",
+      "choices": [
+        "Your",
+        "Yours",
+        "You",
+        "Yourself"
+      ],
+      "answer": 1,
+      "explain": "後面沒有名詞，要用所有格代名詞 Yours，意思是 your bag。Your 後面必須接名詞；You 是主格，不表示所有；Yourself 是反身代名詞。答案是 Yours",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-02-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "反身代名詞",
+      "q": "Be careful, Jack! Don't hurt _____.",
+      "choices": [
+        "yourself",
+        "you",
+        "your",
+        "yours"
+      ],
+      "answer": 0,
+      "explain": "動作的對象就是主詞（你）自己，要用反身代名詞 yourself。you 會變成傷害別人；your 後面要接名詞；yours 是「你的東西」，語意不通。答案是 yourself",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-02-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "指示詞",
+      "q": "Look at _____ birds over there. They are so beautiful.",
+      "choices": [
+        "this",
+        "that",
+        "those",
+        "it"
+      ],
+      "answer": 2,
+      "explain": "birds 是複數，over there 表示遠處，要用 those。this 與 that 都是單數，不能接複數 birds；it 不是指示詞，不能放在名詞前。答案是 those",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-02-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "one 與 ones",
+      "q": "I don't like the red shirts. I like the blue _____.",
+      "choices": [
+        "one",
+        "ones",
+        "it",
+        "them"
+      ],
+      "answer": 1,
+      "explain": "要代替前面的複數名詞 shirts，且前面有形容詞 blue，用 ones。one 只代替單數；it 與 them 是代名詞，不能放在形容詞 blue 後面。答案是 ones",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e7-02-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "代名詞綜合",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "Linda and me went to the zoo yesterday.",
+        "Him and his sister are in the same class.",
+        "This pen is my, and that one is your.",
+        "Those are not our seats. Ours are in the front row."
+      ],
+      "answer": 3,
+      "explain": "最後一句 Those are not our seats. Ours are in the front row. 所有格與所有格代名詞都用對。第一句主詞要用 I，不能用 me；第二句主詞要用 He，不能用 Him；第三句 my 與 your 後面都沒有名詞，應該改成 mine 與 yours。答案是 Those are not our seats. Ours are in the front row.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "115 年閱讀試題本第 12 題",
+        "url": "https://drive.google.com/file/d/1pzRZpkZEBg4x7GNTAIrdfGJCxNSKgok-/view",
+        "note": "考點：代名詞 her（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 8 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：不定代名詞 the other（依題目內容人工對應）"
+      },
+      {
+        "label": "114 年閱讀試題本第 17 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：所有格代名詞與動詞一致（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 6 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：代名詞 it 的指涉（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 20 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：反身代名詞（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「代名詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E4%BB%A3%E5%90%8D%E8%A9%9E"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

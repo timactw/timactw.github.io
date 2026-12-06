@@ -1,0 +1,252 @@
+{
+  "id": "e8-07",
+  "subject": "english",
+  "grade": 8,
+  "order": 7,
+  "title": "連接詞與副詞子句",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：對等連接詞 and/but/or/so；not only…but also；原因子句 because；條件子句 if（不含假設語氣）；程度子句 so…that；時間子句）"
+    }
+  ],
+  "intro": "這個單元學怎麼用連接詞把句子接起來，包括 and／but／or／so、because、if、so…that、both／either／neither 與時間子句。會考的語法題常考「該選哪個連接詞」與「if 子句用現在式代替未來式」。",
+  "sections": [
+    {
+      "title": "對等連接詞：and、but、or、so",
+      "points": [
+        "**and** 表示「並且」，把相似的事連在一起。例：Amy likes music **and** dancing.（艾咪喜歡音樂和跳舞。）",
+        "**but** 表示「但是」，前後意思相反。例：The bag is nice, **but** it is too expensive.（這個包包很好看，但太貴了。）",
+        "**or** 表示「或者」，用在選擇；放在祈使句後面表示「否則」。例：Hurry up, **or** you will be late.（快一點，不然你會遲到。）",
+        "**so** 表示「所以」，後面接結果。例：It was cold, **so** I wore a coat.（天氣很冷，所以我穿了外套。）"
+      ]
+    },
+    {
+      "title": "because 與 so 不能同時用",
+      "points": [
+        "**because**（因為）接原因，**so**（所以）接結果，兩個擇一，不能放在同一個句子裡。",
+        "正確：Tom was sick, **so** he stayed home.（湯姆生病了，所以他待在家。）正確：Tom stayed home **because** he was sick.（湯姆因為生病而待在家。）",
+        "常見錯誤：× Because Tom was sick, so he stayed home.（中式英文，because 和 so 重複。）",
+        "because 子句放前面時用逗點隔開：**Because** it rained, we stayed inside.（因為下雨，我們待在室內。）"
+      ]
+    },
+    {
+      "title": "if 條件句與時間子句",
+      "points": [
+        "**if**（如果）引導條件，**if 子句裡用現在式代替未來式**，主要子句才用 will。例：If it **rains** tomorrow, we **will stay** home.（如果明天下雨，我們就待在家。）",
+        "常見錯誤：× If it will rain tomorrow, …。if 子句不要放 will。",
+        "時間子句 **when**（當…時）、**before**（在…之前）、**after**（在…之後）、**while**（當…的同時）也一樣，未來的事用現在式。例：I will call you when I **get** home.（我到家時會打給你。）",
+        "if 子句也可以放後面，不用逗點：We will go hiking if the weather is good.（如果天氣好，我們就去健行。）"
+      ]
+    },
+    {
+      "title": "so…that、not only…but also 與 both/either/neither",
+      "points": [
+        "**so + 形容詞／副詞 + that + 子句**：「太…以至於…」。例：The soup was **so** hot **that** I couldn't drink it.（湯太燙了，我沒辦法喝。）不要寫成 such hot that。",
+        "**not only A but also B**：不但 A 而且 B，A 與 B 詞性、形式要對稱。例：Sandy **not only** sings well **but also** dances well.（珊蒂不但唱得好，而且舞也跳得好。）",
+        "**both A and B**（兩者都）接複數動詞；**either A or B**（二選一）與 **neither A nor B**（兩者都不）的動詞看靠近的主詞。例：**Neither** Amy **nor** Jack **knows** the answer.（艾咪和傑克都不知道答案。）",
+        "易錯點：neither…nor 本身已經是否定，動詞不要再加 not。× Neither Amy nor Jack doesn't know."
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "四個對等連接詞",
+      "body": "and 並且、but 但是、or 或者／否則、so 所以"
+    },
+    {
+      "name": "because vs so",
+      "body": "because 接原因，so 接結果，不能同句並用"
+    },
+    {
+      "name": "if 條件句",
+      "body": "if 子句用現在式，主要子句用 will＋原形"
+    },
+    {
+      "name": "時間子句",
+      "body": "when／before／after／while 後面，未來事用現在式"
+    },
+    {
+      "name": "so…that",
+      "body": "so＋形容詞或副詞＋that＋子句：太…以致於…"
+    },
+    {
+      "name": "not only…but also",
+      "body": "不但…而且…，前後詞性要對稱"
+    },
+    {
+      "name": "both／either／neither",
+      "body": "both…and 兩者都；either…or 二選一；neither…nor 兩者皆不"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e8-07-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "so 與 but",
+      "q": "Tom was very tired, _____ he went to bed early.",
+      "choices": [
+        "but",
+        "so",
+        "or",
+        "if"
+      ],
+      "answer": 1,
+      "explain": "前句是原因（很累），後句是結果（早睡），要用表示「所以」的連接詞。(but) 表示轉折，語意不合；(or) 表示選擇；(if) 引導條件，放在這裡句子不通順。答案是 so。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-07-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "because 與 so",
+      "q": "I stayed at home _____ it was raining.",
+      "choices": [
+        "so",
+        "but",
+        "or",
+        "because"
+      ],
+      "answer": 3,
+      "explain": "空格後的 it was raining 是留在家裡的原因，要用 because（因為）。(so) 接結果，會變成「我待在家所以下雨」，語意顛倒；(but) 與 (or) 也不合語意。答案是 because。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-07-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "時間子句",
+      "q": "Please wash your hands _____ you eat.",
+      "choices": [
+        "before",
+        "because",
+        "but",
+        "or"
+      ],
+      "answer": 0,
+      "explain": "洗手要在吃東西之前，用 before（在…之前）。(because) 表示原因，「因為你吃」不通；(but) 與 (or) 也無法連接這兩件事。答案是 before。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-07-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "so…that",
+      "q": "The bag was _____ heavy that Linda could not carry it.",
+      "choices": [
+        "such",
+        "too",
+        "so",
+        "very"
+      ],
+      "answer": 2,
+      "explain": "that 子句表示結果，句型是 so + 形容詞 + that。(such) 要接名詞片語，如 such a heavy bag；(too) 不和 that 子句搭配，要用 too heavy to carry；(very) 之後不能接 that 表結果。答案是 so。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-07-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "neither…nor",
+      "q": "_____ Amy nor Jack knows the answer, so they asked the teacher.",
+      "choices": [
+        "Neither",
+        "Either",
+        "Both",
+        "Not"
+      ],
+      "answer": 0,
+      "explain": "句中有 nor，要和 neither 配成 neither…nor（兩人都不）。(Either) 要配 or；(Both) 要配 and；(Not) 沒有 not…nor 這種搭配。答案是 Neither。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-07-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "not only 句型",
+      "q": "Sandy not only sings well but also _____ well.",
+      "choices": [
+        "dance",
+        "danced",
+        "dancing",
+        "dances"
+      ],
+      "answer": 3,
+      "explain": "not only…but also 前後要對稱，前面是 sings（現在式、第三人稱單數），後面也要用 dances。(dance) 漏了三單 s；(danced) 變成過去式，與 sings 不一致；(dancing) 缺少動詞形態，句子不成立。答案是 dances。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-07-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "祈使句＋or",
+      "q": "Dan's mother said to him, \"Take an umbrella _____ you will get wet.\"",
+      "choices": [
+        "and",
+        "or",
+        "so",
+        "if"
+      ],
+      "answer": 1,
+      "explain": "祈使句後面接 or 表示「否則」，意思是「帶傘，不然你會淋濕」。(and) 表示「並且」，變成帶傘就會淋濕，語意相反；(so) 與 (if) 放在這裡文法與語意都不通。答案是 or。",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    },
+    {
+      "id": "e8-07-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "if 條件句",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "If it will be sunny tomorrow, we will go hiking.",
+        "We will go hiking if it will be sunny tomorrow.",
+        "If it is sunny tomorrow, we will go hiking.",
+        "If it is sunny tomorrow, we go will hiking."
+      ],
+      "answer": 2,
+      "explain": "if 條件句裡，未來的事要用現在式，主要子句才用 will。兩句含 will be sunny 的都在 if 子句裡用了 will，錯誤；最後一句 go will hiking 語序顛倒。答案是 If it is sunny tomorrow, we will go hiking.",
+      "codes": [
+        "Ad-Ⅳ-1"
+      ]
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "114 年閱讀試題本第 15 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：讓步連接詞 although（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 14 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：連接詞 but（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「連接詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%80%A3%E6%8E%A5%E8%A9%9E"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}

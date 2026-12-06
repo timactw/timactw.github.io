@@ -1,0 +1,229 @@
+{
+  "id": "e7-07",
+  "subject": "english",
+  "grade": 7,
+  "order": 7,
+  "title": "頻率副詞與副詞用法",
+  "codes": [
+    {
+      "code": "Ad-Ⅳ-1",
+      "text": "國中階段所學的文法句型（附錄六「國民中學英語文基礎文法句構參考表」：副詞：時間副詞、地方副詞、頻率副詞、情態副詞；too 與 either 的用法）"
+    }
+  ],
+  "intro": "頻率副詞說明做一件事「多常發生」，副詞則修飾動詞、形容詞或整個句子。會考常考頻率副詞的位置、形容詞變副詞的規則，以及 too 與 either 的分辨。",
+  "sections": [
+    {
+      "title": "頻率副詞與位置",
+      "points": [
+        "由高到低：**always**（總是）、**usually**（通常）、**often**（常常）、**sometimes**（有時）、**never**（從不）。例：I **sometimes** walk to school.（我有時走路上學。）",
+        "放在 **be 動詞之後**：He **is always** kind.（他總是很親切。）",
+        "放在 **一般動詞之前**：Amy **often plays** the piano.（Amy 常彈鋼琴。）主詞是第三人稱單數時，動詞要加 s。",
+        "never 本身已是否定，不要再加 not。例：He **never eats** breakfast.（他從不吃早餐。）不能寫 He doesn't never eat。",
+        "問頻率用 **How often**，回答可用頻率副詞或 once / twice / three times a week。例：How often do you swim? — **Twice a week**.（你多久游一次泳？一週兩次。）"
+      ]
+    },
+    {
+      "title": "形容詞變副詞",
+      "points": [
+        "多數形容詞加 **-ly**：slow → slowly、careful → carefully、quiet → quietly。例：Please speak **slowly**.（請說慢一點。）",
+        "字尾是子音 + y，改 y 為 i 再加 ly：easy → easily、happy → happily。例：He won the game **easily**.（他輕鬆贏了比賽。）",
+        "特殊：good（形容詞）→ **well**（副詞）。例：Jack plays the piano **well**.（Jack 鋼琴彈得很好。）",
+        "hard、fast、late 形容詞與副詞同形：She studies **hard**.（她很用功。）而 hardly 的意思是「幾乎不」，不要混淆。"
+      ]
+    },
+    {
+      "title": "副詞的功能與位置",
+      "points": [
+        "修飾一般動詞：放在動詞後或受詞後。例：She sings **beautifully**.（她唱得很好聽。）",
+        "修飾形容詞或其他副詞：放在被修飾的字前面。例：The soup is **very** hot.（湯非常燙。）",
+        "時間與地點副詞：now、today、here、there。例：Come **here**, please.（請過來這裡。）",
+        "注意：副詞不能放在 be 動詞後當補語；be 動詞後面要接形容詞。例：The music is **loud**.（音樂很大聲。）不能寫 loudly。"
+      ]
+    },
+    {
+      "title": "too 與 either",
+      "points": [
+        "**too** 用在肯定句，放句尾，前面常加逗號。例：I like cats, and Amy likes cats, **too**.（我喜歡貓，Amy 也喜歡貓。）",
+        "**either** 用在否定句，也放句尾。例：I don't like snakes, and Tom doesn't like them, **either**.（我不喜歡蛇，Tom 也不喜歡。）",
+        "常見錯誤：否定句用 too（I don't like it, too. 錯）或肯定句用 either。",
+        "also 放在句中（be 動詞後、一般動詞前）：I **also** like cats.（我也喜歡貓。）"
+      ]
+    }
+  ],
+  "mustKnow": [
+    {
+      "name": "頻率副詞",
+      "body": "always > usually > often > sometimes > never"
+    },
+    {
+      "name": "位置口訣",
+      "body": "be 之後，一般動詞之前"
+    },
+    {
+      "name": "加 -ly",
+      "body": "slow → slowly、careful → carefully"
+    },
+    {
+      "name": "y 變 i 加 ly",
+      "body": "easy → easily、happy → happily"
+    },
+    {
+      "name": "good / well",
+      "body": "形容詞 good，副詞 well"
+    },
+    {
+      "name": "同形字",
+      "body": "hard、fast、late 形容詞副詞同形；hardly = 幾乎不"
+    },
+    {
+      "name": "too / either",
+      "body": "too 用於肯定句，either 用於否定句，皆放句尾"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "e7-07-q01",
+      "level": 1,
+      "tier": "basic",
+      "concept": "頻率副詞位置",
+      "q": "Tom _____ late for school. He always arrives on time.",
+      "choices": [
+        "is never",
+        "never is",
+        "never be",
+        "never are"
+      ],
+      "answer": 0,
+      "explain": "頻率副詞放在 be 動詞之後，主詞 Tom 是第三人稱單數，用 is never。never is 位置顛倒；never be 缺少合適的動詞形式；never are 與單數主詞不一致。答案是 is never。"
+    },
+    {
+      "id": "e7-07-q02",
+      "level": 1,
+      "tier": "basic",
+      "concept": "頻率副詞位置",
+      "q": "My mother _____ coffee in the morning.",
+      "choices": [
+        "often drink",
+        "is often drink",
+        "often drinks",
+        "often drinking"
+      ],
+      "answer": 2,
+      "explain": "頻率副詞放在一般動詞前，主詞 My mother 是第三人稱單數，動詞要加 s，所以用 often drinks。often drink 動詞少了 s；is often drink 同時有 be 動詞和一般動詞；often drinking 不是現在簡單式。答案是 often drinks。"
+    },
+    {
+      "id": "e7-07-q03",
+      "level": 1,
+      "tier": "basic",
+      "concept": "形容詞變副詞",
+      "q": "He answered the question _____.",
+      "choices": [
+        "correct",
+        "correctly",
+        "correction",
+        "corrected"
+      ],
+      "answer": 1,
+      "explain": "修飾動詞 answered 要用副詞，correct 加 -ly 變成 correctly。correct 是形容詞；correction 是名詞；corrected 是動詞過去式。答案是 correctly。"
+    },
+    {
+      "id": "e7-07-q04",
+      "level": 2,
+      "tier": "exam",
+      "concept": "too 與 either",
+      "q": "Amy can't speak French, and I can't _____.",
+      "choices": [
+        "too",
+        "also",
+        "neither",
+        "either"
+      ],
+      "answer": 3,
+      "explain": "否定句句尾表示「也不」要用 either。too 用在肯定句；also 位置在句中，不放在否定句尾；neither 本身已有否定意思，不能與 can't 一起用。答案是 either。"
+    },
+    {
+      "id": "e7-07-q05",
+      "level": 2,
+      "tier": "exam",
+      "concept": "How often 回答",
+      "q": "A: How often does Mr. Lin go jogging?\nB: _____.",
+      "choices": [
+        "Three times a week",
+        "For three weeks",
+        "Three weeks ago",
+        "At three o'clock"
+      ],
+      "answer": 0,
+      "explain": "How often 問的是頻率，回答要說多少次，Three times a week 是「一週三次」。For three weeks 是一段時間；Three weeks ago 是過去的時間點；At three o'clock 是時刻，都不是頻率。答案是 Three times a week。"
+    },
+    {
+      "id": "e7-07-q06",
+      "level": 2,
+      "tier": "exam",
+      "concept": "good 與 well",
+      "q": "Jack plays the piano very _____.",
+      "choices": [
+        "good",
+        "goodly",
+        "well",
+        "best"
+      ],
+      "answer": 2,
+      "explain": "修飾動詞 plays 要用副詞，good 的副詞是 well。good 是形容詞；goodly 不是常用字；best 是最高級，前面不能放 very。答案是 well。"
+    },
+    {
+      "id": "e7-07-q07",
+      "level": 3,
+      "tier": "exam",
+      "concept": "hard 與 hardly",
+      "q": "Amy studied _____ for the test, so she got a good score.",
+      "choices": [
+        "hardly",
+        "hardy",
+        "hardness",
+        "hard"
+      ],
+      "answer": 3,
+      "explain": "studied hard 是「很用功」，與後面「得到好成績」相符。hardly 的意思是「幾乎不」，會讓句意矛盾；hardy 是形容詞（強壯的）；hardness 是名詞（硬度），都不能修飾動詞。答案是 hard。"
+    },
+    {
+      "id": "e7-07-q08",
+      "level": 3,
+      "tier": "exam",
+      "concept": "too 與 either",
+      "q": "Which sentence is correct?",
+      "choices": [
+        "I don't like snakes, too.",
+        "I don't like snakes, either.",
+        "I like snakes, either.",
+        "I don't like snakes, neither."
+      ],
+      "answer": 1,
+      "explain": "否定句句尾表示「也不」用 either。I don't like snakes, too 在否定句用 too，錯；I like snakes, either 在肯定句用 either，錯；I don't like snakes, neither 重複否定，錯。答案是 I don't like snakes, either."
+    }
+  ],
+  "past": {
+    "items": [
+      {
+        "label": "114 年閱讀試題本第 13 題",
+        "url": "https://drive.google.com/file/d/1Or0bC16Jn2hA0uAF2zrryHoY46ywIQjK/view",
+        "note": "考點：副詞 perhaps（依題目內容人工對應）"
+      },
+      {
+        "label": "113 年閱讀試題本第 8 題",
+        "url": "https://drive.google.com/file/d/1ZU8SG-4jdV1DGvPzpgzoi_hhRiD4NT3S/view",
+        "note": "考點：副詞 still（依題目內容人工對應）"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "均一教育平台：搜尋「頻率副詞」",
+      "url": "https://www.junyiacademy.org/search?q=%E9%A0%BB%E7%8E%87%E5%89%AF%E8%A9%9E"
+    },
+    {
+      "label": "教育部因材網（用學校帳號登入，找對應單元）",
+      "url": "https://adl.edu.tw/HomePage/home/"
+    }
+  ]
+}
